@@ -3,7 +3,7 @@
     {
       "id": "test-issue-2",
       "createdAt": "2026-12-10T20:52:34Z",
-      "updatedAt": "2026-12-10T20:52:54.118Z",
+      "updatedAt": "2026-12-10T20:55:31.147Z",
       "project": "Snoozeless",
       "titel": "Hooks",
       "hook": "A: Ik merk dat het onze hele relatie kapotmaakt als ik zo weinig slaap.\n\nB: Ik sliep op de bank. Niet omdat we ruzie hadden, maar omdat hij zo hard snurkte.",
@@ -11,7 +11,7 @@
       "format": "video",
       "hypothese": "Ik verwacht dat de eerste hook de hoogste hook rate gaat hebben omdat het mensen meteen aanspreekt op hun grootste angst, hun relatie kwijt raakte. Hook 2 klinkt toch wat minder realistisch.\nHook A haalt een hogere hook rate (3-sec views / impressies) dan hook B, omdat hij direct de emotionele schade noemt. Ik noem een winnaar bij minimaal 20 procentpunt verschil na ±2.000 impressies per variant. De winnaar wordt de basis voor 3 nieuwe varianten.",
       "bron": "Script: We slapen eindelijk weer samen",
-      "status": "idee",
+      "status": "live",
       "resultaat": {
         "tekst": "",
         "spend": null,
