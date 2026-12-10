@@ -12,7 +12,8 @@
     "mock": "tsx scripts/mock/generate-mock-data.ts",
     "fetch": "tsx scripts/run-all.ts",
     "fetch:youtube": "tsx scripts/fetch-youtube.ts",
-    "fetch:news": "tsx scripts/fetch-news.ts"
+    "fetch:news": "tsx scripts/fetch-news.ts",
+    "fetch:trendtrack": "tsx scripts/fetch-trendtrack.ts"
   },
   "dependencies": {
     "marked": "^15.0.12",

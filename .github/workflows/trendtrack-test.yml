@@ -1,0 +1,44 @@
+# Eenmalige, hele kleine TrendTrack-test (ca. 6 credits): 3 brandtrackers + 3 ads.
+# Schrijft alleen data/trendtrack/test-result.json en raakt je ads-data niet aan.
+# Starten: tabblad Actions → trendtrack-test → Run workflow.
+name: trendtrack-test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      - name: Kleine test
+        env:
+          TRENDTRACK_API_KEY: ${{ secrets.TRENDTRACK_API_KEY }}
+        run: |
+          if [ -z "$TRENDTRACK_API_KEY" ]; then
+            echo "::error::Geen secret TRENDTRACK_API_KEY gevonden. Voeg die eerst toe (zie README)."
+            exit 1
+          fi
+          npx tsx scripts/fetch-trendtrack.ts --test
+
+      - name: Resultaat opslaan
+        if: always()
+        run: |
+          git config user.name "trendtracker-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/trendtrack/ || true
+          if ! git diff --cached --quiet; then
+            git commit -m "trendtrack: testresultaat"
+            git pull --rebase
+            git push
+          fi

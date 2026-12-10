@@ -10,10 +10,12 @@
   },
   "trendtrack": {
     "baseUrl": "https://api.trendtrack.io",
-    "dailyMaxRequests": 15,
+    "dailyRunEnabled": false,
+    "dailyMaxRequests": 30,
     "dailyMaxAds": 200,
     "perBrandtrackerLimit": 10,
     "workspaceTopAdsLimit": 25,
+    "refreshDays": 7,
     "query": {
       "enabled": false,
       "limit": 25,
@@ -21,7 +23,7 @@
       "sortBy": "longestRunning",
       "search": []
     },
-    "_uitleg": "Credits zijn beperkt: 1 ad uit /ads/query kost 1,5 credit, 1 ad uit brandtrackers/top-ads kost 1 credit. dailyMaxAds is de harde bovengrens per dag."
+    "_uitleg": "Credits zijn beperkt. Kosten per rij: 1 credit voor brandtrackers (lijst en top-ads) en workspace top-ads, 1,5 credit voor /ads/query. dailyMaxAds = harde bovengrens aan opgehaalde rijen per dag. dailyRunEnabled = false: de dagelijkse run slaat TrendTrack over. refreshDays: een brandtracker zonder nieuwe ads wordt toch elke zoveel dagen ververst."
   },
   "longRunnerMinDays": 30,
   "newAdsWindowDays": 1

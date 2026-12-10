@@ -7,7 +7,7 @@ import { readMeta } from "./lib/meta.ts";
 const SCRIPTS = [
   { name: "YouTube", file: "scripts/fetch-youtube.ts" },
   { name: "Nieuws", file: "scripts/fetch-news.ts" },
-  // TrendTrack volgt in fase 4
+  { name: "TrendTrack", file: "scripts/fetch-trendtrack.ts" },
 ];
 
 const tsxCli = path("node_modules", "tsx", "dist", "cli.mjs");

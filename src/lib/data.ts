@@ -28,6 +28,10 @@ export const youtube = one<YoutubeFile>(import.meta.glob("/data/youtube.json", {
 export const news = one<NewsFile>(import.meta.glob("/data/news.json", { eager: true, import: "default" }), { updatedAt: now, mode: "mock", items: [] });
 export const swipe = one<SwipeFile>(import.meta.glob("/data/swipe.json", { eager: true, import: "default" }), { items: [] });
 export const meta = one<MetaFile | null>(import.meta.glob("/data/meta.json", { eager: true, import: "default" }), null);
+export const brandtrackers = one<{ brandtrackers: { id: string; name: string; facebookPageId: string; activeAds?: number }[] }>(
+  import.meta.glob("/data/trendtrack/brandtrackers.json", { eager: true, import: "default" }),
+  { brandtrackers: [] },
+).brandtrackers;
 
 // ---------- watchlist-koppeling ----------
 export interface WatchMatch {
@@ -37,9 +41,11 @@ export interface WatchMatch {
   competitorOf?: string;
 }
 
+const byTracker = new Map<string, WatchMatch>();
 const byPage = new Map<string, WatchMatch>();
 const byName = new Map<string, WatchMatch>();
 function register(b: WatchBrand, m: WatchMatch) {
+  if (b.trendtrackBrandtrackerId) byTracker.set(b.trendtrackBrandtrackerId, m);
   if (b.facebookPageId) byPage.set(b.facebookPageId, m);
   byName.set(b.name.toLowerCase().trim(), m);
 }
@@ -52,8 +58,12 @@ for (const g of watchlist.groups) {
   }
 }
 
-export function matchWatch(ad: Pick<Ad, "facebookPageId" | "brand">): WatchMatch | undefined {
-  return (ad.facebookPageId && byPage.get(ad.facebookPageId)) || byName.get(ad.brand.toLowerCase().trim());
+export function matchWatch(ad: Pick<Ad, "facebookPageId" | "brand" | "brandtrackerId">): WatchMatch | undefined {
+  return (
+    (ad.brandtrackerId && byTracker.get(ad.brandtrackerId)) ||
+    (ad.facebookPageId && byPage.get(ad.facebookPageId)) ||
+    byName.get(ad.brand.toLowerCase().trim())
+  );
 }
 
 // ---------- verrijkte ads ----------

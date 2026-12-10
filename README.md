@@ -143,6 +143,32 @@ Wat je kunt doen:
 3. **TrendTrack geeft `insufficient_credits`:** je credits zijn op. Verlaag `dailyMaxAds` in `config/settings.json` of wacht tot je maandtegoed weer aangevuld is.
 4. **TrendTrack geeft `invalid_api_key`:** de key in GitHub Secrets klopt niet (meer). Maak in TrendTrack een nieuwe en vervang het secret `TRENDTRACK_API_KEY`.
 
+## TrendTrack (ads)
+
+**Key toevoegen (eenmalig):**
+1. TrendTrack → workspace-instellingen → **API** → maak een API-key aan (de publieke API moet aan staan voor je workspace).
+2. GitHub → je repo → **Settings** → **Secrets and variables** → **Actions** → **New repository secret**.
+3. Name: `TRENDTRACK_API_KEY`, Secret: plak de key → **Add secret**.
+
+**Eerst testen:** Actions → **trendtrack-test** → Run workflow. Kost ca. 6 credits (3 brandtrackers + 3 ads) en raakt je ads-data niet aan. Het resultaat staat in `data/trendtrack/test-result.json`.
+
+**Dagelijkse run aanzetten:** zet in `config/settings.json` bij `trendtrack` → `"dailyRunEnabled": true`.
+
+**Credits in de hand houden** (`config/settings.json` → `trendtrack`):
+
+| Instelling | Betekenis |
+|---|---|
+| `dailyMaxAds` | Harde bovengrens aan opgehaalde rijen per dag (standaard 200) |
+| `dailyMaxRequests` | Maximaal aantal API-aanroepen per dag |
+| `perBrandtrackerLimit` | Aantal top-ads per brandtracker (standaard 10) |
+| `workspaceTopAdsLimit` | Top-ads van je hele workspace (0 = uit) |
+| `refreshDays` | Brandtrackers zonder nieuwe ads worden toch elke zoveel dagen ververst |
+| `query.enabled` | Extra zoekopdracht via `/ads/query` (duurder: 1,5 credit per ad) |
+
+Kosten: 1 credit per rij voor brandtrackers en top-ads, 1,5 per ad uit de zoekopdracht. Mislukte of lege requests kosten niets. Met de standaardinstellingen is het maximum 200 credits per dag (~6.000 per maand); in de praktijk minder, omdat alleen brandtrackers met nieuwe ads worden opgehaald. Verbruik per dag staat in `data/ads/history/` en op de pagina **Bronnen**.
+
+**Merk koppelen:** na de eerste run staan je brandtrackers met hun ID op de pagina **Bronnen**. Kopieer de ID naar `trendtrackBrandtrackerId` bij het merk in `config/watchlist.json`.
+
 ## Geheimen (API-keys)
 
 - De TrendTrack-key staat **alleen** in GitHub Secrets (`TRENDTRACK_API_KEY`), nooit in een bestand in de repo.

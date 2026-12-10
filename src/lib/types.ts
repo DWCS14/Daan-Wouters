@@ -168,6 +168,8 @@ export interface SettingsConfig {
   github: { owner: string; repo: string };
   trendtrack: {
     baseUrl: string;
+    dailyRunEnabled: boolean;
+    refreshDays: number;
     dailyMaxRequests: number;
     dailyMaxAds: number;
     perBrandtrackerLimit: number;

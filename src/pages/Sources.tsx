@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { githubUrl, meta, sources, tags, watchlist } from "../lib/data";
+import { brandtrackers, githubUrl, meta, sources, tags, watchlist } from "../lib/data";
 import { fmtDateTime } from "../lib/format";
 import { Card, ExtLink, PageHeader, Section } from "../components/ui";
 
@@ -89,6 +89,29 @@ export default function Sources() {
             </Card>
           ))}
         </div>
+      </Section>
+
+      <Section title={`TrendTrack-brandtrackers (${brandtrackers.length})`}>
+        <Card>
+          {brandtrackers.length ? (
+            <ul className="divide-y divide-[var(--line)]">
+              {brandtrackers.map((b) => {
+                const linked = watchlist.groups.some((g) => g.brands.some((w) => w.trendtrackBrandtrackerId === b.id || (w.concurrenten ?? []).some((c) => c.trendtrackBrandtrackerId === b.id)));
+                return (
+                  <Row key={b.id}>
+                    <span>{b.name}{b.activeAds != null ? <span className="ml-2 text-xs text-[var(--ink-2)]">{b.activeAds} actieve ads</span> : null}</span>
+                    <span className="flex items-center gap-3 text-xs text-[var(--ink-2)]">
+                      <code className="select-all">{b.id}</code>
+                      <span>{linked ? "in watchlist" : "niet in watchlist"}</span>
+                    </span>
+                  </Row>
+                );
+              })}
+            </ul>
+          ) : (
+            <p className="px-4 py-3 text-sm text-[var(--ink-2)]">Verschijnt na de eerste TrendTrack-run. Kopieer dan de ID naar <code>trendtrackBrandtrackerId</code> in <code>config/watchlist.json</code> om een merk te koppelen.</p>
+          )}
+        </Card>
       </Section>
 
       <Section title="Tags (hook-types en angles)" action={<EditLink file="config/tags.json" />}>
