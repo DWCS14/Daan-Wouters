@@ -181,6 +181,8 @@ roas: 2,4
 les: herkenbare ochtendsituatie werkt beter dan een vraag
 ```
 
+Je kunt zo ook `titel:`, `project:`, `hook:`, `angle:`, `format:`, `hypothese:` en `bron:` aanpassen.
+
 GitHub reageert met ✅ en wat er is aangepast. Bij `afgerond` of `geschrapt` gaat het issue vanzelf dicht; zet je de status later terug, dan gaat het weer open. Een reactie zonder zulke regels (bijv. "top!") wordt genegeerd.
 
 Goed om te weten:
@@ -188,6 +190,26 @@ Goed om te weten:
 - De voorbeeldtests verdwijnen bij je eerste echte test.
 - Project kies je uit de groep "Eigen projecten" in `config/watchlist.json`, of "algemeen".
 - Iets fout? Bewerk `data/tests.json` op GitHub.
+
+## Projectpagina's
+
+Elk merk in de groep **"Eigen projecten"** (`config/watchlist.json`) krijgt een eigen pagina. Je vindt ze in het menu onder **Projecten** (op je telefoon achteraan in de menubalk) en via **Projectpagina →** op de Watchlist.
+
+Per project zie je:
+- **Tests**: lopende tests, en afgeronde tests met hun les. Met de knop **+ Test voor …** is het project al ingevuld.
+- **Concurrenten**: per concurrent de nieuwe ads van de laatste 14 dagen en de long-runners.
+- **Eigen ads** van het merk (zodra die er zijn).
+- **Swipes** van dit merk, van een concurrent, of uit dezelfde niche.
+- **In de briefings**: elke regel uit een briefing waarin de projectnaam voorkomt.
+
+Is iets leeg, dan staat er wat je moet invullen. Meestal is dat in `config/watchlist.json`:
+- `niche` (nu nog "TODO") → nodig om swipes uit dezelfde niche te tonen;
+- `website`;
+- `concurrenten`: naam en liefst een `facebookPageId` (zie "Een merk toevoegen").
+
+Een nieuw eigen project toevoegen = een merk toevoegen aan de groep "Eigen projecten". De pagina, het menu-item en de keuze in het testformulier* komen er dan vanzelf bij.
+
+\* Het testformulier zelf (`.github/ISSUE_TEMPLATE/test.yml`) moet je nu nog met de hand bijwerken; in fase 3 komt daar een script voor.
 
 ## Swipe file: zelf ads opslaan
 

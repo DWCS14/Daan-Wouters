@@ -113,7 +113,7 @@ export function mentionsOf(needle: string): { date: string; text: string }[] {
   const out: { date: string; text: string }[] = [];
   for (const b of briefings) {
     for (const line of b.body.split("\n")) {
-      if (line.toLowerCase().includes(n)) out.push({ date: b.date, text: line.replace(/^[-*\d.\s]+/, "").trim() });
+      if (line.toLowerCase().includes(n)) out.push({ date: b.date, text: line.replace(/^\s*(?:[-*+]|\d+\.)\s+/, "").trim() });
     }
   }
   return out;
@@ -143,6 +143,15 @@ export function githubUrl(path: string): string | null {
 
 /** Namen uit de groep "Eigen projecten" in config/watchlist.json. */
 export const projectNames: string[] = watchlist.groups.find((g) => g.name === "Eigen projecten")?.brands.map((b) => b.name) ?? [];
+
+/** "Dynamic Voetbal" → "dynamic-voetbal" (voor de URL /project/:id). */
+export function slugify(name: string): string {
+  return name.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+}
+/** Link naar de projectpagina, of null als het geen eigen project is. */
+export function projectPath(name: string): string | null {
+  return projectNames.includes(name) ? `/project/${slugify(name)}` : null;
+}
 
 export interface TestPrefill {
   titel?: string;

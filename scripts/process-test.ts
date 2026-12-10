@@ -13,6 +13,8 @@
 //       roas: 2,4
 //       les: herkenbare ochtendsituatie werkt beter dan een vraag
 //
+// Ook titel, project, hook, angle, format, hypothese en bron zijn zo aan te passen.
+//
 // Schrijft voor de workflow: changed, reply, close (true/false).
 import { readFileSync } from "node:fs";
 import { TEST_STATUSES, type TestItem, type TestsFile, type TestStatus, type WatchlistConfig, type TagsConfig } from "../src/lib/types.ts";
@@ -58,7 +60,8 @@ function angleFrom(choice: string): string {
   return hit ? hit.name : choice === "Anders" ? "" : choice.trim();
 }
 
-const KEYS = ["status", "resultaat", "spend", "ctr", "cpa", "roas", "les"] as const;
+const KEYS = ["status", "resultaat", "spend", "ctr", "cpa", "roas", "les", "titel", "project", "hook", "angle", "format", "hypothese", "bron"] as const;
+const MULTILINE: Key[] = ["resultaat", "les", "hook", "hypothese"];
 type Key = (typeof KEYS)[number];
 
 /** Leest "sleutel: waarde"-regels uit een reactie. Regels zonder sleutel horen bij de vorige tekst. */
@@ -77,7 +80,7 @@ export function parseComment(body: string): Partial<Record<Key, string>> {
     } else if (!last && toStatus(line)) {
       out.status = line; // reactie is alleen een statuswoord, bijv. "live"
       last = "status";
-    } else if (last === "resultaat" || last === "les") {
+    } else if (last && MULTILINE.includes(last)) {
       out[last] = `${out[last]}\n${line}`.trim();
     }
   }
@@ -96,7 +99,8 @@ const file = readJson<TestsFile>("data/tests.json", { items: [] });
 const now = new Date().toISOString();
 const HELP =
   "**Bijwerken?** Reageer op dit issue met alleen een status (`idee`, `gemaakt`, `live`, `afgerond` of `geschrapt`), " +
-  "of met regels zoals:\n\n```\nstatus: afgerond\nresultaat: POV won op hookrate\nspend: 450\nctr: 1,9\ncpa: 11,20\nroas: 2,4\nles: wat je hiervan leert\n```";
+  "of met regels zoals:\n\n```\nstatus: afgerond\nresultaat: POV won op hookrate\nspend: 450\nctr: 1,9\ncpa: 11,20\nroas: 2,4\nles: wat je hiervan leert\n```\n\n" +
+  "Ook aan te passen: `titel:`, `project:`, `hook:`, `angle:`, `format:`, `hypothese:` en `bron:`.";
 
 if (!ev.comment) {
   // ---------- nieuw issue ----------
@@ -150,6 +154,17 @@ if (!ev.comment) {
       if (c[k] !== undefined) { item.resultaat[k] = toNumber(c[k]!); changes.push(`${k.toUpperCase()} ${item.resultaat[k] ?? "leeg"}`); }
     }
     if (c.les !== undefined) { item.les = c.les.slice(0, 2000); changes.push("les"); }
+    if (c.titel) { item.titel = c.titel.slice(0, 140); changes.push(`titel → "${item.titel}"`); }
+    if (c.project !== undefined) { item.project = projectFrom(c.project); changes.push(`project → ${item.project}`); }
+    if (c.hook !== undefined) { item.hook = c.hook.slice(0, 500); changes.push("hook"); }
+    if (c.angle !== undefined) { item.angle = angleFrom(c.angle); changes.push(`angle → ${item.angle || "leeg"}`); }
+    if (c.format !== undefined) {
+      const f = c.format.trim().toLowerCase();
+      item.format = ["video", "image", "carousel", "ugc"].includes(f) ? f : "";
+      changes.push(`format → ${item.format || "leeg"}`);
+    }
+    if (c.hypothese !== undefined) { item.hypothese = c.hypothese.slice(0, 2000); changes.push("hypothese"); }
+    if (c.bron !== undefined) { item.bron = c.bron.slice(0, 200); changes.push("bron"); }
     item.updatedAt = now;
     writeJson("data/tests.json", file);
     console.log(`Test ${id} bijgewerkt: ${changes.join(", ")}`);

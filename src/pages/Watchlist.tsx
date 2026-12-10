@@ -1,4 +1,5 @@
-import { ads, settings, watchlist, type EnrichedAd } from "../lib/data";
+import { Link } from "react-router-dom";
+import { ads, projectPath, settings, watchlist, type EnrichedAd } from "../lib/data";
 import { daysSince } from "../lib/format";
 import type { WatchBrand } from "../lib/types";
 import { adLibraryUrlForPage } from "../../scripts/lib/trendtrack";
@@ -63,6 +64,9 @@ function BrandCard({ b, competitorOf }: { b: WatchBrand; competitorOf?: string }
         <ExtLink href={adLibraryUrlForPage(b.facebookPageId ?? "", b.name)}>Ad Library</ExtLink>
         <ExtLink href="https://app.trendtrack.io/">TrendTrack</ExtLink>
         {b.website && <ExtLink href={`https://${b.website.replace(/^https?:\/\//, "")}`}>Website</ExtLink>}
+        {!competitorOf && projectPath(b.name) && (
+          <Link to={projectPath(b.name)!} className="ml-auto font-medium text-[var(--accent)] hover:underline">Projectpagina →</Link>
+        )}
       </div>
     </Card>
   );

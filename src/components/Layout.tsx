@@ -1,6 +1,6 @@
 import { NavLink, Outlet, useLocation } from "react-router-dom";
 import { useEffect } from "react";
-import { isMock, lastUpdated, mockParts, settings } from "../lib/data";
+import { isMock, lastUpdated, mockParts, projectNames, settings, slugify } from "../lib/data";
 import { fmtDateTime, relative } from "../lib/format";
 import { toggleTheme, useIsDark } from "../lib/theme";
 
@@ -15,6 +15,8 @@ const NAV = [
   { to: "/nieuws", label: "Nieuws", icon: "M4 4h13v16H6a2 2 0 01-2-2zm13 4h3v10a2 2 0 01-2 2M8 8h5M8 12h5M8 16h3" },
   { to: "/bronnen", label: "Bronnen", icon: "M4 6h16M4 12h16M4 18h10" },
 ];
+
+const PROJECTS = projectNames.map((name) => ({ to: `/project/${slugify(name)}`, label: name }));
 
 function Icon({ d }: { d: string }) {
   return (
@@ -73,6 +75,23 @@ export default function Layout() {
             </NavLink>
           ))}
         </nav>
+        {PROJECTS.length > 0 && (
+          <nav className="mt-6 flex flex-col gap-0.5 px-3" aria-label="Projecten">
+            <div className="px-3 pb-1 text-[11px] font-medium uppercase tracking-wide text-[var(--ink-2)]">Projecten</div>
+            {PROJECTS.map((n) => (
+              <NavLink
+                key={n.to}
+                to={n.to}
+                className={({ isActive }) =>
+                  `flex items-center gap-3 rounded-lg px-3 py-1.5 text-sm ${isActive ? "bg-[var(--surface-2)] font-medium text-[var(--ink)]" : "text-[var(--ink-2)] hover:bg-[var(--surface-2)] hover:text-[var(--ink)]"}`
+                }
+              >
+                <span className="grid size-[18px] place-items-center"><span className="size-1.5 rounded-full bg-current" /></span>
+                {n.label}
+              </NavLink>
+            ))}
+          </nav>
+        )}
         <div className="mt-auto flex items-center justify-between border-t border-[var(--line)] px-5 py-4">
           <div className="text-xs text-[var(--ink-2)]" title={fmtDateTime(lastUpdated)}>
             Bijgewerkt
@@ -97,6 +116,18 @@ export default function Layout() {
               key={n.to}
               to={n.to}
               end={n.to === "/"}
+              className={({ isActive }) =>
+                `whitespace-nowrap rounded-full px-3 py-1.5 text-sm ${isActive ? "bg-[var(--ink)] text-[var(--surface)]" : "text-[var(--ink-2)]"}`
+              }
+            >
+              {n.label}
+            </NavLink>
+          ))}
+          {PROJECTS.length > 0 && <span className="my-1.5 w-px shrink-0 bg-[var(--line)]" aria-hidden />}
+          {PROJECTS.map((n) => (
+            <NavLink
+              key={n.to}
+              to={n.to}
               className={({ isActive }) =>
                 `whitespace-nowrap rounded-full px-3 py-1.5 text-sm ${isActive ? "bg-[var(--ink)] text-[var(--surface)]" : "text-[var(--ink-2)]"}`
               }
