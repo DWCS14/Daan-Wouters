@@ -10,7 +10,7 @@ Een persoonlijke website die elke dag automatisch bijhoudt wat er speelt in Meta
 
 De site is statisch: hij leest alleen JSON-bestanden uit de map `data/`. Er draaien geen AI-kosten in de site.
 
-> **Status:** YouTube, nieuws, het swipe-file-formulier en de plek voor de briefing werken. Nog te doen: TrendTrack koppelen (de ads zijn voorbeelddata) en de geplande Claude-taak voor de briefing instellen.
+> **Status:** YouTube, nieuws, de dagelijkse briefing, het swipe-file-formulier en de pagina Tests werken. Nog te doen: TrendTrack koppelen (de ads zijn voorbeelddata).
 
 ---
 
@@ -157,6 +157,37 @@ De taak zet elke ochtend een bestand `data/briefings/JJJJ-MM-DD.md` in de repo. 
 **Vermeldingen per expert:** op de pagina **Experts** zie je per X-account en LinkedIn-persoon in welke briefings ze genoemd zijn. Dat werkt omdat de briefing X-accounts als `@handle` en LinkedIn-personen met hun volledige naam schrijft, precies zoals in `config/sources.json`.
 
 **Briefing klopt niet of ontbreekt?** Kijk in Claude bij de runs van de geplande taak. Een briefing met fouten kun je op GitHub gewoon bewerken of verwijderen in `data/briefings/`.
+
+## Tests: van idee tot les
+
+Op de pagina **Tests** staan je creative-tests in kolommen per status: **idee → gemaakt → live → afgerond** (en **geschrapt**, verborgen tot je erop klikt). Bovenaan staat de rij **Lessen**: afgeronde tests waar je een les bij hebt geschreven, nieuwste eerst.
+
+**Test toevoegen**
+- Klik op **+ Test toevoegen** (pagina Tests), of op **→ Maak test** achter een punt onder "Om te testen" in de briefing. Die tweede vult titel, project, hook, angle, format, hypothese en bron al zoveel mogelijk voor je in: controleer het even.
+- Klik op GitHub op **Create**. Binnen ±1 minuut staat de test in `data/tests.json` en reageert GitHub met ✅. Het issue blijft open zolang de test loopt.
+
+**Test bijwerken (ook op je telefoon)**
+Klik bij een test op **Bijwerken**: je komt bij het issue. Plaats daar een reactie:
+- alleen een status is genoeg: `gemaakt`, `live`, `afgerond` of `geschrapt`;
+- of meerdere regels tegelijk (elke regel is optioneel):
+
+```
+status: afgerond
+resultaat: POV won op hookrate
+spend: 450
+ctr: 1,9
+cpa: 11,20
+roas: 2,4
+les: herkenbare ochtendsituatie werkt beter dan een vraag
+```
+
+GitHub reageert met ✅ en wat er is aangepast. Bij `afgerond` of `geschrapt` gaat het issue vanzelf dicht; zet je de status later terug, dan gaat het weer open. Een reactie zonder zulke regels (bijv. "top!") wordt genegeerd.
+
+Goed om te weten:
+- Alleen issues en reacties van jou (de eigenaar) worden verwerkt.
+- De voorbeeldtests verdwijnen bij je eerste echte test.
+- Project kies je uit de groep "Eigen projecten" in `config/watchlist.json`, of "algemeen".
+- Iets fout? Bewerk `data/tests.json` op GitHub.
 
 ## Swipe file: zelf ads opslaan
 

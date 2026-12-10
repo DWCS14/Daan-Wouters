@@ -20,3 +20,8 @@ export default function Markdown({ source }: { source: string }) {
   const html = useMemo(() => md.parse(source) as string, [source]);
   return <div className="prose-brief" dangerouslySetInnerHTML={{ __html: html }} />;
 }
+
+/** Eén regel markdown (vet, links, code) als HTML, met dezelfde veiligheidsregels. */
+export function renderInline(text: string): string {
+  return md.parseInline(text) as string;
+}

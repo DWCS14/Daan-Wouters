@@ -8,6 +8,7 @@ import Dashboard from "./pages/Dashboard";
 import Watchlist from "./pages/Watchlist";
 import Explorer from "./pages/Explorer";
 import Swipe from "./pages/Swipe";
+import Tests from "./pages/Tests";
 import Experts from "./pages/Experts";
 import News from "./pages/News";
 import Sources from "./pages/Sources";
@@ -22,6 +23,7 @@ createRoot(document.getElementById("root")!).render(
           <Route path="watchlist" element={<Watchlist />} />
           <Route path="ads" element={<Explorer />} />
           <Route path="swipe" element={<Swipe />} />
+          <Route path="tests" element={<Tests />} />
           <Route path="experts" element={<Experts />} />
           <Route path="nieuws" element={<News />} />
           <Route path="bronnen" element={<Sources />} />

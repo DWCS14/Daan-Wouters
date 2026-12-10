@@ -34,14 +34,14 @@ export function Empty({ children }: { children: ReactNode }) {
   return <div className="rounded-2xl border border-dashed border-[var(--line)] px-4 py-8 text-center text-sm text-[var(--ink-2)]">{children}</div>;
 }
 
-const FORMAT_DOT: Record<string, string> = { video: "#257de0", image: "#f47230", carousel: "#00b894", unknown: "#9c9c9c" };
+const FORMAT_DOT: Record<string, string> = { video: "#257de0", image: "#f47230", carousel: "#00b894", ugc: "#8e6bd8", unknown: "#9c9c9c" };
 
 export function FormatBadge({ type }: { type: string }) {
   const key = type in FORMAT_DOT ? type : "unknown";
   return (
     <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-[var(--surface-2)] px-2 py-0.5 text-xs font-medium">
       <span className="size-2 rounded-full" style={{ background: FORMAT_DOT[key] }} />
-      {MEDIA_LABEL[key] ?? type}
+      {key === "ugc" ? "UGC" : (MEDIA_LABEL[key] ?? type)}
     </span>
   );
 }

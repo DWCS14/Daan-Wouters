@@ -2,7 +2,7 @@
 // dus na elke dagelijkse run (nieuwe JSON → push → deploy) staat de nieuwe data online.
 
 import type {
-  Ad, AdsFile, MetaFile, NewsFile, SettingsConfig, SourcesConfig, SwipeFile, TagsConfig, WatchBrand,
+  Ad, AdsFile, MetaFile, NewsFile, SettingsConfig, SourcesConfig, SwipeFile, TagsConfig, TestsFile, WatchBrand,
   WatchlistConfig, YoutubeFile,
 } from "./types";
 import { tagText } from "./tagging";
@@ -27,6 +27,7 @@ const adsFile = one<AdsFile>(import.meta.glob("/data/ads/ads.json", { eager: tru
 export const youtube = one<YoutubeFile>(import.meta.glob("/data/youtube.json", { eager: true, import: "default" }), { updatedAt: now, mode: "mock", videos: [] });
 export const news = one<NewsFile>(import.meta.glob("/data/news.json", { eager: true, import: "default" }), { updatedAt: now, mode: "mock", items: [] });
 export const swipe = one<SwipeFile>(import.meta.glob("/data/swipe.json", { eager: true, import: "default" }), { items: [] });
+export const tests = one<TestsFile>(import.meta.glob("/data/tests.json", { eager: true, import: "default" }), { items: [] });
 export const meta = one<MetaFile | null>(import.meta.glob("/data/meta.json", { eager: true, import: "default" }), null);
 export const brandtrackers = one<{ brandtrackers: { id: string; name: string; facebookPageId: string; activeAds?: number }[] }>(
   import.meta.glob("/data/trendtrack/brandtrackers.json", { eager: true, import: "default" }),
@@ -125,6 +126,7 @@ export const mockParts = [
   news.mode === "mock" && "nieuws",
   swipe.items.some((s) => s.mock) && "swipe file",
   briefings.some((b) => b.data.voorbeeld === true) && "briefing",
+  tests.items.some((t) => t.mock) && "tests",
 ].filter(Boolean) as string[];
 export const isMock = mockParts.length > 0;
 
@@ -137,4 +139,25 @@ export function githubUrl(path: string): string | null {
   const { owner, repo } = settings.github;
   if (!owner || !repo) return null;
   return `https://github.com/${owner}/${repo}/${path}`;
+}
+
+/** Namen uit de groep "Eigen projecten" in config/watchlist.json. */
+export const projectNames: string[] = watchlist.groups.find((g) => g.name === "Eigen projecten")?.brands.map((b) => b.name) ?? [];
+
+export interface TestPrefill {
+  titel?: string;
+  project?: string;
+  hook?: string;
+  angle?: string;
+  format?: string;
+  hypothese?: string;
+  bron?: string;
+}
+
+/** Link naar het testformulier op GitHub, zoveel mogelijk vooringevuld. */
+export function newTestUrl(p: TestPrefill = {}): string | null {
+  const q = new URLSearchParams({ template: "test.yml" });
+  if (p.titel) q.set("title", `[Test] ${p.titel}`);
+  for (const [k, v] of Object.entries(p)) if (v) q.set(k, v);
+  return githubUrl(`issues/new?${q.toString()}`);
 }

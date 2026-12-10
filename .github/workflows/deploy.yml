@@ -7,7 +7,7 @@ on:
   push:
     branches: [main]
   workflow_run:
-    workflows: [fetch-data, swipe]
+    workflows: [fetch-data, swipe, tests]
     types: [completed]
   workflow_dispatch:
 

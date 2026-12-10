@@ -1,15 +1,17 @@
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { ads, briefings, lastUpdated, news, youtube } from "../lib/data";
 import { daysSince, fmtDate, fmtDateTime, relative } from "../lib/format";
 import AdCard from "../components/AdCard";
-import Markdown from "../components/Markdown";
+import Markdown, { renderInline } from "../components/Markdown";
+import { splitTestSection } from "../lib/briefingTests";
 import Thumb from "../components/Thumb";
 import { Card, Empty, ExtLink, MockTag, PageHeader, Section } from "../components/ui";
 
 export default function Today() {
   const [idx, setIdx] = useState(0);
   const brief = briefings[idx];
+  const split = useMemo(() => (brief ? splitTestSection(brief.body, brief.date) : null), [brief]);
 
   // Nieuwe ads bij watchlist-merken: laatste 2 dagen; als dat leeg is, laatste 7 dagen.
   const watchAds = ads.filter((a) => a.watch).sort((a, b) => b.firstSeenAt.localeCompare(a.firstSeenAt));
@@ -50,7 +52,36 @@ export default function Today() {
                 </select>
               )}
             </div>
-            <Markdown source={brief.body} />
+            {split ? (
+              <>
+                <Markdown source={split.before} />
+                <div className="prose-brief">
+                  <h2>{split.heading}</h2>
+                  <ul>
+                    {split.ideas.map((it, i) => (
+                      <li key={i}>
+                        <input type="checkbox" disabled />
+                        <span dangerouslySetInnerHTML={{ __html: renderInline(it.raw) }} />{" "}
+                        {it.url && (
+                          <a
+                            href={it.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="ml-1 inline-block whitespace-nowrap rounded-md border border-[var(--line)] bg-[var(--surface)] px-2 py-0.5 text-xs font-medium !no-underline hover:border-[var(--accent)]"
+                            title="Opent het testformulier op GitHub, al ingevuld"
+                          >
+                            → Maak test
+                          </a>
+                        )}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+                {split.after.trim() && <Markdown source={split.after} />}
+              </>
+            ) : (
+              <Markdown source={brief.body} />
+            )}
           </>
         ) : (
           <Empty>Nog geen briefing. Die verschijnt hier zodra de geplande Claude-taak er een in <code>data/briefings/</code> zet.</Empty>

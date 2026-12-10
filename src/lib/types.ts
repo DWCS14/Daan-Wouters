@@ -101,6 +101,39 @@ export interface SwipeFile {
   items: SwipeItem[];
 }
 
+export const TEST_STATUSES = ["idee", "gemaakt", "live", "afgerond", "geschrapt"] as const;
+export type TestStatus = (typeof TEST_STATUSES)[number];
+export const TEST_FORMATS = ["video", "image", "carousel", "ugc"] as const;
+
+/** Eén creative-test: van idee tot les. Opgeslagen in data/tests.json. */
+export interface TestItem {
+  id: string;
+  createdAt: string;
+  updatedAt: string;
+  project: string; // naam uit "Eigen projecten" in config/watchlist.json, of "algemeen"
+  titel: string;
+  hook: string;
+  angle: string; // naam uit config/tags.json (angles), of leeg
+  format: string; // video | image | carousel | ugc
+  hypothese: string;
+  bron: string; // bijv. "briefing 2026-12-10", "swipe issue-1" of "eigen idee"
+  status: TestStatus;
+  resultaat: {
+    tekst: string;
+    spend: number | null;
+    ctr: number | null;
+    cpa: number | null;
+    roas: number | null;
+  };
+  les: string;
+  issueNumber: number | null;
+  mock?: boolean;
+}
+
+export interface TestsFile {
+  items: TestItem[];
+}
+
 export type SourceStatus = "ok" | "error" | "mock" | "skipped";
 
 export interface MetaFile {
