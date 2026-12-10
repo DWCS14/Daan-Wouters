@@ -10,7 +10,7 @@ Een persoonlijke website die elke dag automatisch bijhoudt wat er speelt in Meta
 
 De site is statisch: hij leest alleen JSON-bestanden uit de map `data/`. Er draaien geen AI-kosten in de site.
 
-> **Status:** fase 2. YouTube en nieuws zijn echt; ads (TrendTrack), swipe file en briefing zijn nog voorbeelddata.
+> **Status:** YouTube, nieuws en het swipe-file-formulier werken. Ads (TrendTrack, nog niet gekoppeld) en de briefing zijn nog voorbeelddata.
 
 ---
 
@@ -143,7 +143,21 @@ Wat je kunt doen:
 3. **TrendTrack geeft `insufficient_credits`:** je credits zijn op. Verlaag `dailyMaxAds` in `config/settings.json` of wacht tot je maandtegoed weer aangevuld is.
 4. **TrendTrack geeft `invalid_api_key`:** de key in GitHub Secrets klopt niet (meer). Maak in TrendTrack een nieuwe en vervang het secret `TRENDTRACK_API_KEY`.
 
+## Swipe file: zelf ads opslaan
+
+1. Klik op de site (pagina **Swipe file**) op **+ Ad toevoegen**. Je komt op een GitHub-formulier (werkt ook op je telefoon; je moet ingelogd zijn op GitHub).
+2. Vul merk, link, format, hook en eventueel angle, niche en notities in. Een screenshot sleep of plak je in het vak **Screenshot** (op je telefoon: tik erin en kies een foto).
+3. Klik **Submit new issue**. Binnen ±1 minuut zet een GitHub Action de ad in `data/swipe.json`, sluit het issue met een ✅-reactie, en een paar minuten later staat hij op de site.
+
+Goed om te weten:
+- Alleen issues van jou (de eigenaar van de repo) worden verwerkt. Opent iemand anders een issue, dan gebeurt er niets.
+- De voorbeeld-swipes verdwijnen automatisch bij je eerste echte swipe.
+- Een swipe aanpassen of verwijderen: bewerk `data/swipe.json` op GitHub.
+- Omdat de repo openbaar is, zijn je screenshots ook openbaar.
+
 ## TrendTrack (ads)
+
+> **Status:** nog niet gekoppeld; de site toont voorbeeld-ads. Koppelen kan later met de stappen hieronder.
 
 **Key toevoegen (eenmalig):**
 1. TrendTrack → workspace-instellingen → **API** → maak een API-key aan (de publieke API moet aan staan voor je workspace).

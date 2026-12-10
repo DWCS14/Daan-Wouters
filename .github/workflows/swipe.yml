@@ -1,0 +1,53 @@
+# Zet een nieuw issue "Nieuwe ad voor swipe file" om naar data/swipe.json en sluit het issue.
+# Veiligheid: alleen issues van de eigenaar van de repo worden verwerkt
+# (de repo is openbaar, dus anderen kunnen ook issues openen).
+name: swipe
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: swipe
+  cancel-in-progress: false
+
+jobs:
+  add:
+    if: >-
+      github.event.issue.user.login == github.repository_owner &&
+      github.event.issue.state == 'open' &&
+      (contains(github.event.issue.labels.*.name, 'swipe') || startsWith(github.event.issue.title, '[Swipe]'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      - name: Swipe toevoegen
+        run: npx tsx scripts/add-swipe.ts
+
+      - name: Opslaan
+        run: |
+          git config user.name "trendtracker-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/swipe.json
+          git commit -m "swipe: #${{ github.event.issue.number }}"
+          git pull --rebase
+          git push
+
+      - name: Issue afsluiten
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NR: ${{ github.event.issue.number }}
+        run: |
+          gh label create swipe --color 257de0 --description "Swipe file" --force || true
+          gh issue edit "$NR" --add-label swipe || true
+          gh issue close "$NR" --comment "✅ Toegevoegd aan je swipe file. Over een paar minuten staat hij op de site."

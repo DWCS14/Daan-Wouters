@@ -1,0 +1,66 @@
+name: Nieuwe ad voor swipe file
+description: Sla een ad op die je zelf gespot hebt. Wordt automatisch toegevoegd aan de site.
+title: "[Swipe] "
+labels: ["swipe"]
+body:
+  - type: input
+    id: merk
+    attributes:
+      label: Merk
+      placeholder: bijv. AG1
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: Ad Library-URL of andere link naar de ad.
+      placeholder: https://www.facebook.com/ads/library/?id=...
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Sleep een afbeelding hierheen of plak hem (Ctrl+V). Op je telefoon tik je hier en kies je een foto.
+  - type: dropdown
+    id: format
+    attributes:
+      label: Format
+      options:
+        - Video
+        - Image
+        - Carousel
+        - Anders
+    validations:
+      required: true
+  - type: textarea
+    id: hook
+    attributes:
+      label: Hook
+      description: De eerste zin of wat er in de eerste 3 seconden gebeurt.
+    validations:
+      required: true
+  - type: dropdown
+    id: angle
+    attributes:
+      label: Angle
+      options:
+        - Pijnpunt
+        - Transformatie / resultaat
+        - Social proof
+        - Prijs / korting / aanbieding
+        - Urgentie / schaarste
+        - Garantie / risk-free trial
+        - Autoriteit / expert
+        - Founder-story
+        - UGC
+        - Anders
+  - type: input
+    id: niche
+    attributes:
+      label: Niche
+      placeholder: bijv. supplements
+  - type: textarea
+    id: notities
+    attributes:
+      label: Notities
+      description: Waarom valt deze ad op? Wat wil je ervan lenen?
