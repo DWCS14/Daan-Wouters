@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { ads, briefings, lastUpdated, news, youtube } from "../lib/data";
+import { ads, briefings, githubUrl, lastUpdated, news, tests, youtube } from "../lib/data";
+import { sameTitle } from "../lib/match";
 import { daysSince, fmtDate, fmtDateTime, relative } from "../lib/format";
 import AdCard from "../components/AdCard";
 import Markdown, { renderInline } from "../components/Markdown";
@@ -62,7 +63,20 @@ export default function Today() {
                       <li key={i}>
                         <input type="checkbox" disabled />
                         <span dangerouslySetInnerHTML={{ __html: renderInline(it.raw) }} />{" "}
-                        {it.url && (
+                        {(() => {
+                          const t = tests.items.find((x) => !x.mock && x.issueNumber != null && x.project === it.project && sameTitle(x.titel, it.titel));
+                          return t ? (
+                            <a
+                              href={githubUrl(`issues/${t.issueNumber}`) ?? "#"}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="ml-1 inline-block whitespace-nowrap rounded-md bg-[var(--surface-2)] px-2 py-0.5 text-xs font-medium !no-underline"
+                              title="Van dit idee is al een test gemaakt"
+                            >
+                              ✓ Test #{t.issueNumber} · {t.status}
+                            </a>
+                          ) : null;
+                        })() ?? (it.url && (
                           <a
                             href={it.url}
                             target="_blank"
@@ -72,7 +86,7 @@ export default function Today() {
                           >
                             → Maak test
                           </a>
-                        )}
+                        ))}
                       </li>
                     ))}
                   </ul>

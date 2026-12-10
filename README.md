@@ -10,7 +10,7 @@ Een persoonlijke website die elke dag automatisch bijhoudt wat er speelt in Meta
 
 De site is statisch: hij leest alleen JSON-bestanden uit de map `data/`. Er draaien geen AI-kosten in de site.
 
-> **Status:** YouTube, nieuws, de dagelijkse briefing, het swipe-file-formulier en de pagina Tests werken. Nog te doen: TrendTrack koppelen (de ads zijn voorbeelddata).
+> **Status:** YouTube, nieuws, de dagelijkse briefing, het swipe-file-formulier en de pagina Tests werken. Nog te doen: de nieuwe briefing-instructies (weekrecap + test-ideeën) in de geplande taak plakken, en TrendTrack koppelen (de ads zijn voorbeelddata).
 
 ---
 
@@ -159,9 +159,25 @@ De taak zet elke ochtend een bestand `data/briefings/JJJJ-MM-DD.md` in de repo. 
 
 **Briefing klopt niet of ontbreekt?** Kijk in Claude bij de runs van de geplande taak. Een briefing met fouten kun je op GitHub gewoon bewerken of verwijderen in `data/briefings/`.
 
+## Weekrecap en LinkedIn-concept (vrijdag)
+
+Elke **vrijdag** schrijft de geplande Claude-taak naast de briefing een weekrecap: `data/recaps/JJJJ-Www.md` (bijv. `2026-W50.md`). Daarin staan:
+- de **3 lessen van de week**, uit briefings, swipes en tests (afgeronde tests met een les gaan voor);
+- de **tests** die deze week zijn bijgewerkt;
+- een **LinkedIn-concept** in het Engels: maximaal 1.300 tekens, persoonlijke leer-toon, hooguit 3 hashtags. Exacte bedragen (spend, CPA, ROAS) van je projecten komen er niet in.
+
+Op de pagina **Recaps** kies je de week. Rechts staat het LinkedIn-concept met een teller (rood boven 1.300 tekens) en de knop **Kopieer tekst**. Lees het concept altijd na voordat je post.
+
+De voorbeeldrecap verdwijnt zodra de eerste echte recap er is.
+
+> Gebruik je de geplande taak al? Plak dan de nieuwe versie van `BRIEFING_INSTRUCTIONS.md` (alles onder de streep) opnieuw in de taak, anders doet hij de recap en de test-ideeën nog niet.
+
 ## Tests: van idee tot les
 
 Op de pagina **Tests** staan je creative-tests in kolommen per status: **idee → gemaakt → live → afgerond** (en **geschrapt**, verborgen tot je erop klikt). Bovenaan staat de rij **Lessen**: afgeronde tests waar je een les bij hebt geschreven, nieuwste eerst.
+
+**Test-ideeën uit de briefing**
+De geplande taak zet elke ochtend de punten onder "Om te testen" ook als **idee** in `data/tests.json` (zonder dubbele). Zo'n idee heeft nog geen issue: klik bij de test op **Oppakken →** om er een te maken. Het idee wordt dan die test (geen dubbele kaart), en daarna werk je hem bij zoals hieronder. In de briefing staat bij een punt waarvan al een test is: **✓ Test #nummer**.
 
 **Test toevoegen**
 - Klik op **+ Test toevoegen** (pagina Tests), of op **→ Maak test** achter een punt onder "Om te testen" in de briefing. Die tweede vult titel, project, hook, angle, format, hypothese en bron al zoveel mogelijk voor je in: controleer het even.

@@ -108,6 +108,40 @@ const allBriefings: Briefing[] = Object.entries(briefingFiles)
 const realBriefings = allBriefings.filter((b) => b.data.voorbeeld !== true);
 export const briefings: Briefing[] = realBriefings.length ? realBriefings : allBriefings;
 
+// ---------- weekrecaps ----------
+export interface Recap {
+  week: string; // bijv. 2026-W50
+  van: string;
+  tot: string;
+  voorbeeld: boolean;
+  body: string; // markdown zonder het LinkedIn-concept
+  linkedin: string; // platte tekst van het LinkedIn-concept, of ""
+}
+
+const recapFiles = import.meta.glob("/data/recaps/*.md", { eager: true, query: "?raw", import: "default" }) as Record<string, string>;
+const allRecaps: Recap[] = Object.entries(recapFiles)
+  .map(([path, raw]) => {
+    const { data, body } = parseFrontmatter(raw);
+    const lines = body.split("\n");
+    const start = lines.findIndex((l) => /^##\s+LinkedIn/i.test(l.trim()));
+    let end = start === -1 ? -1 : lines.findIndex((l, i) => i > start && /^##?\s/.test(l));
+    if (end === -1) end = lines.length;
+    const linkedin = start === -1 ? "" : lines.slice(start + 1, end).join("\n").replace(/^```\w*\n?|\n?```$/g, "").trim();
+    const rest = start === -1 ? body : [...lines.slice(0, start), ...lines.slice(end)].join("\n");
+    return {
+      week: String(data.week ?? path.split("/").pop()!.replace(/\.md$/, "")),
+      van: String(data.van ?? ""),
+      tot: String(data.tot ?? ""),
+      voorbeeld: data.voorbeeld === true,
+      body: rest.trim().replace(/^#\s+.*\n+/, "").trim(),
+      linkedin,
+    };
+  })
+  .sort((a, b) => b.week.localeCompare(a.week));
+// Zodra er een echte recap is, verdwijnt de voorbeeldrecap uit beeld.
+const realRecaps = allRecaps.filter((r) => !r.voorbeeld);
+export const recaps: Recap[] = realRecaps.length ? realRecaps : allRecaps;
+
 export function mentionsOf(needle: string): { date: string; text: string }[] {
   const n = needle.toLowerCase();
   const out: { date: string; text: string }[] = [];
@@ -127,6 +161,7 @@ export const mockParts = [
   swipe.items.some((s) => s.mock) && "swipe file",
   briefings.some((b) => b.data.voorbeeld === true) && "briefing",
   tests.items.some((t) => t.mock) && "tests",
+  recaps.some((r) => r.voorbeeld) && "weekrecap",
 ].filter(Boolean) as string[];
 export const isMock = mockParts.length > 0;
 

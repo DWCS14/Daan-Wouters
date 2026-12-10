@@ -3,6 +3,8 @@ import { newTestUrl, projectNames, tags } from "./data";
 
 export interface TestIdea {
   raw: string; // tekst van het punt (markdown)
+  titel: string;
+  project: string;
   url: string | null; // link naar het vooringevulde formulier
 }
 
@@ -34,6 +36,8 @@ export function ideaFromLine(text: string, briefingDate: string): TestIdea {
   const titel = short.charAt(0).toUpperCase() + short.slice(1);
   return {
     raw: text,
+    titel,
+    project: project ?? "algemeen",
     url: newTestUrl({
       titel,
       project: project ?? "algemeen",

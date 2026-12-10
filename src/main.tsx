@@ -10,6 +10,7 @@ import Explorer from "./pages/Explorer";
 import Swipe from "./pages/Swipe";
 import Tests from "./pages/Tests";
 import Project from "./pages/Project";
+import Recaps from "./pages/Recaps";
 import Experts from "./pages/Experts";
 import News from "./pages/News";
 import Sources from "./pages/Sources";
@@ -26,6 +27,7 @@ createRoot(document.getElementById("root")!).render(
           <Route path="swipe" element={<Swipe />} />
           <Route path="tests" element={<Tests />} />
           <Route path="project/:id" element={<Project />} />
+          <Route path="recaps" element={<Recaps />} />
           <Route path="experts" element={<Experts />} />
           <Route path="nieuws" element={<News />} />
           <Route path="bronnen" element={<Sources />} />

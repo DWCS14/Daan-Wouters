@@ -11,6 +11,7 @@ const NAV = [
   { to: "/ads", label: "Ads-explorer", icon: "M11 19a8 8 0 100-16 8 8 0 000 16zm10 2l-4.3-4.3" },
   { to: "/swipe", label: "Swipe file", icon: "M19 21l-7-5-7 5V5a2 2 0 012-2h10a2 2 0 012 2z" },
   { to: "/tests", label: "Tests", icon: "M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 006 21h12a1.7 1.7 0 001.5-2.5L14 9V3M7 15h10" },
+  { to: "/recaps", label: "Recaps", icon: "M8 2v4M16 2v4M3 9h18M5 4h14a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V6a2 2 0 012-2zm3 10h5" },
   { to: "/experts", label: "Experts", icon: "M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 11a4 4 0 100-8 4 4 0 000 8zm14 10v-2a4 4 0 00-3-3.9M16 3.1a4 4 0 010 7.8" },
   { to: "/nieuws", label: "Nieuws", icon: "M4 4h13v16H6a2 2 0 01-2-2zm13 4h3v10a2 2 0 01-2 2M8 8h5M8 12h5M8 16h3" },
   { to: "/bronnen", label: "Bronnen", icon: "M4 6h16M4 12h16M4 18h10" },

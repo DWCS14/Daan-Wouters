@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { angleIdFor, githubUrl, hookIdsFor, projectPath } from "../lib/data";
+import { angleIdFor, githubUrl, hookIdsFor, newTestUrl, projectPath } from "../lib/data";
 import { fmtDate, fmtNumber } from "../lib/format";
 import type { TestItem, TestStatus } from "../lib/types";
 import { ExtLink, FormatBadge, MockTag, TagChip } from "./ui";
@@ -66,7 +66,17 @@ export default function TestCard({ t }: { t: Row }) {
       <Metrics t={t} />
       <div className="mt-auto flex flex-wrap justify-between gap-x-3 gap-y-1 pt-1 text-xs text-[var(--ink-2)]">
         <span className="truncate" title={t.bron}>Bron: {t.bron || "–"}</span>
-        {issue && <ExtLink href={issue}>Bijwerken</ExtLink>}
+        {issue ? (
+          <ExtLink href={issue}>Bijwerken</ExtLink>
+        ) : (
+          !t.mock && (
+            <span title="Dit idee komt uit de briefing en heeft nog geen issue. Maak er een aan om het bij te werken.">
+              <ExtLink href={newTestUrl({ titel: t.titel, project: t.project, hook: t.hook, hook_type: t.hookType, angle: t.angle, format: t.format ? (t.format === "ugc" ? "UGC" : t.format[0]!.toUpperCase() + t.format.slice(1)) : "", hypothese: t.hypothese, bron: t.bron }) ?? "#"}>
+                Oppakken →
+              </ExtLink>
+            </span>
+          )
+        )}
       </div>
     </article>
   );

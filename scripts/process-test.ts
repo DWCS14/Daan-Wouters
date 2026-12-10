@@ -19,6 +19,7 @@
 import { readFileSync } from "node:fs";
 import { TEST_STATUSES, type TestItem, type TestsFile, type TestStatus, type WatchlistConfig, type TagsConfig } from "../src/lib/types.ts";
 import { readJson, writeJson } from "./lib/io.ts";
+import { sameTitle } from "../src/lib/match.ts";
 import { parseIssueForm, setOutput, tagNameFrom } from "./lib/issueform.ts";
 
 interface GhIssue { number: number; title: string; body: string | null; created_at: string; state: string }
@@ -122,8 +123,15 @@ if (!ev.comment) {
     les: "",
     issueNumber: issue.number,
   };
+  // Was dit al een idee uit de briefing (zonder issue)? Dan wordt dat idee deze test, niet een dubbele.
+  const idea = file.items.find((t) => !t.mock && t.issueNumber == null && t.project === item.project && sameTitle(t.titel, item.titel));
+  if (idea) {
+    item.createdAt = idea.createdAt;
+    if (!f["bron"]) item.bron = idea.bron;
+    console.log(`Gekoppeld aan bestaand idee ${idea.id}`);
+  }
   // voorbeeldtests verdwijnen zodra je eerste echte test binnenkomt
-  const items = file.items.filter((t) => !t.mock && t.id !== id);
+  const items = file.items.filter((t) => !t.mock && t.id !== id && t !== idea);
   items.push(item);
   items.sort((a, b) => b.createdAt.localeCompare(a.createdAt));
   writeJson("data/tests.json", { items } satisfies TestsFile);

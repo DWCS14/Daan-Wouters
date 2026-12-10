@@ -23,6 +23,8 @@ Bepaal eerst de datum van vandaag in Nederlandse tijd (JJJJ-MM-DD). Lees dan:
 | `data/news.json` | Nieuws (`items[]`); neem alleen items van de afgelopen 24 uur, relevant voor Meta ads. |
 | `data/swipe.json` | Ads die Daan zelf heeft opgeslagen: gebruik ze als inspiratie voor "Om te testen". |
 | `data/briefings/` | De briefings van de afgelopen 7 dagen: herhaal geen inzichten die daar al staan, tenzij er iets veranderd is. |
+| `data/tests.json` | Daans creative-tests (`items[]`) met `status` (idee/gemaakt/live/afgerond/geschrapt), `resultaat` en `les`. Gebruik afgeronde tests en hun lessen; stel geen test voor die al bestaat. |
+| `data/recaps/` | Eerdere weekrecaps (alleen nodig op vrijdag, zie stap 5). |
 
 Als de ads echt zijn (geen mock), analyseer dan:
 1. Nieuwe ads van het afgelopen etmaal bij watchlist-merken (eerst eigen projecten en concurrenten).
@@ -98,17 +100,101 @@ Schrijfregels:
 - "Om te testen" bevat 2–4 ideeën, minstens één voor elk eigen project als daar aanleiding voor is.
 - Zet geen `voorbeeld: true` in de frontmatter (dat is alleen voor de voorbeeldbriefing).
 
-## Stap 4 – Controleer en commit
+## Stap 4 – Zet de test-ideeën in data/tests.json
+
+Voeg elk punt onder "Om te testen" toe aan `data/tests.json` als nieuwe test met status `idee`, zodat Daan het terugziet op de pagina **Tests**.
+
+- **Geen dubbele items.** Sla een punt over als er al een test is (welke status dan ook) voor hetzelfde project met dezelfde of vrijwel dezelfde titel of hetzelfde idee. Draai je opnieuw voor dezelfde dag, kijk dan ook naar `id`'s die al met `test-briefing-<vandaag>-` beginnen.
+- Staan er alleen voorbeeldtests in (`"mock": true`), verwijder die dan. Echte tests (zonder `mock`) laat je altijd staan.
+- Verander **niets** aan bestaande tests.
+- Voeg nieuwe items **bovenaan** `items` toe, in precies dit formaat (alle velden verplicht):
+
+```json
+{
+  "id": "test-briefing-JJJJ-MM-DD-1",
+  "createdAt": "JJJJ-MM-DDT07:30:00+01:00",
+  "updatedAt": "JJJJ-MM-DDT07:30:00+01:00",
+  "project": "Snoozeless",
+  "titel": "Korte titel, max. 80 tekens",
+  "hook": "De letterlijke hook-tekst als die in het punt staat, anders leeg",
+  "hookType": "Naam uit config/tags.json → hooks, of leeg",
+  "angle": "Naam uit config/tags.json → angles, of leeg",
+  "format": "video",
+  "hypothese": "De volledige tekst van het punt, zonder markdown",
+  "bron": "briefing JJJJ-MM-DD",
+  "status": "idee",
+  "resultaat": { "tekst": "", "spend": null, "ctr": null, "cpa": null, "roas": null },
+  "les": "",
+  "issueNumber": null
+}
+```
+
+- `project`: precies een naam uit de groep "Eigen projecten" in `config/watchlist.json`, of `"algemeen"`.
+- `titel`: gebruik voor de titel dezelfde woorden als het begin van het punt in de briefing (zonder de projectnaam), zodat de site test en briefingpunt aan elkaar kan koppelen.
+- `format`: `video`, `image`, `carousel`, `ugc` of `""`.
+- Nummer de `id` per dag door: `-1`, `-2`, enz.
+- Het bestand moet geldige JSON blijven (2 spaties inspringing, geen komma na het laatste item).
+
+## Stap 5 – Alleen op vrijdag: de weekrecap
+
+Is het vandaag **vrijdag** (Nederlandse tijd), schrijf dan daarnaast `data/recaps/JJJJ-Www.md`, met het ISO-weeknummer van vandaag, altijd 2 cijfers (bijv. `2026-W50.md`).
+
+Gebruik de briefings van maandag t/m vandaag, `data/swipe.json` (swipes met `createdAt` deze week) en `data/tests.json` (tests met `updatedAt` deze week, vooral afgeronde tests met een `les`).
+
+Exact dit formaat:
+
+````markdown
+---
+week: JJJJ-Www
+van: JJJJ-MM-DD
+tot: JJJJ-MM-DD
+---
+
+# Weekrecap JJJJ-Www
+
+## 3 lessen van deze week
+
+1. **Korte kop.** Eén of twee zinnen: wat Daan deze week geleerd heeft en waarom het ertoe doet. (bron: briefing JJJJ-MM-DD / test "titel" / swipe Merk)
+2. **Korte kop.** ...
+3. **Korte kop.** ...
+
+## Tests deze week
+
+- Titel (Project): status, en de les als die er is.
+
+## LinkedIn-concept
+
+Hier de post in het Engels, als gewone tekst.
+````
+
+Regels voor de recap:
+- De 3 lessen gaan over wat er **deze week** is gebeurd. Geef afgeronde tests met een les voorrang boven algemene inzichten uit briefings.
+- "Tests deze week": alleen tests met `updatedAt` deze week. Geen? Schrijf "Geen tests bijgewerkt deze week."
+- **LinkedIn-concept** (altijd de laatste sectie):
+  - Engels, **maximaal 1.300 tekens** (tel na, inclusief spaties).
+  - Persoonlijke leer-toon in de ik-vorm: wat Daan als junior creative strategist deze week leerde. Begin met een sterke eerste zin (hook); geen "I'm excited to share".
+  - Korte alinea's, gescheiden door een lege regel. Gewone tekst: geen markdown, geen vet, geen koppen. Een eenvoudige opsomming met "–" mag.
+  - Maximaal 3 hashtags, allemaal op de laatste regel, of geen.
+  - Noem geen exacte spend-, CPA- of ROAS-bedragen van eigen projecten (relatieve verschillen zoals "38% more" mogen wel).
+- Geen `voorbeeld: true` in de frontmatter. Bestaat het bestand voor deze week al, overschrijf het dan.
+
+## Stap 6 – Controleer en commit
 
 Controleer vóór het committen:
-- [ ] Bestandsnaam en `date:` zijn allebei de datum van vandaag.
+- [ ] Bestandsnaam en `date:` van de briefing zijn allebei de datum van vandaag.
 - [ ] De frontmatter begint en eindigt met een regel `---`, en `bronnen:` staat op één regel.
 - [ ] Alle zes secties staan erin, in de juiste volgorde.
 - [ ] Elke X-vermelding staat als `@handle` zoals in sources.json; elke LinkedIn-vermelding met de volledige naam.
 - [ ] Geen verzonnen cijfers, posts of links.
+- [ ] `data/tests.json` is geldige JSON, zonder dubbele tests, en bestaande tests zijn onveranderd.
+- [ ] Op vrijdag: de recap heeft de juiste weekbestandsnaam en de drie secties, en het LinkedIn-concept is ≤ 1.300 tekens.
 
-Commit dan **alleen** dit ene bestand naar `main`, met als bericht: `briefing: JJJJ-MM-DD`. Wijzig geen andere bestanden. Bestaat het bestand voor vandaag al, overschrijf het dan.
+Commit dan in **één commit** naar `main`:
+- elke dag: `data/briefings/JJJJ-MM-DD.md`, en `data/tests.json` als je ideeën hebt toegevoegd;
+- op vrijdag ook: `data/recaps/JJJJ-Www.md`.
 
-Na de commit bouwt GitHub de site vanzelf opnieuw; binnen een paar minuten staat de briefing op de pagina **Vandaag** van https://dwcs14.github.io/Daan-Wouters/.
+Bericht: `briefing: JJJJ-MM-DD` (op vrijdag: `briefing: JJJJ-MM-DD + weekrecap JJJJ-Www`). Wijzig geen andere bestanden. Bestaat de briefing voor vandaag al, overschrijf hem dan.
 
-Sluit af met een antwoord van twee regels: of het gelukt is, en de drie koppen van de Top 3.
+Na de commit bouwt GitHub de site vanzelf opnieuw. Binnen een paar minuten staat de briefing op **Vandaag**, staan de nieuwe ideeën op **Tests** en op vrijdag de recap op **Recaps** van https://dwcs14.github.io/Daan-Wouters/.
+
+Sluit af met een kort antwoord: of het gelukt is, de drie koppen van de Top 3, hoeveel test-ideeën je hebt toegevoegd, en op vrijdag de drie lessen van de week.
