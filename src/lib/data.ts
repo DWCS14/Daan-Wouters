@@ -96,13 +96,16 @@ export interface Briefing {
 }
 
 const briefingFiles = import.meta.glob("/data/briefings/*.md", { eager: true, query: "?raw", import: "default" }) as Record<string, string>;
-export const briefings: Briefing[] = Object.entries(briefingFiles)
+const allBriefings: Briefing[] = Object.entries(briefingFiles)
   .map(([path, raw]) => {
     const { data, body } = parseFrontmatter(raw);
     const fromName = path.split("/").pop()!.replace(/\.md$/, "");
     return { date: String(data.date ?? fromName), data, body };
   })
   .sort((a, b) => b.date.localeCompare(a.date));
+// Zodra er een echte briefing is, verdwijnen de voorbeeldbriefingen uit beeld.
+const realBriefings = allBriefings.filter((b) => b.data.voorbeeld !== true);
+export const briefings: Briefing[] = realBriefings.length ? realBriefings : allBriefings;
 
 export function mentionsOf(needle: string): { date: string; text: string }[] {
   const n = needle.toLowerCase();

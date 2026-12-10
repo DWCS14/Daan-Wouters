@@ -10,7 +10,7 @@ Een persoonlijke website die elke dag automatisch bijhoudt wat er speelt in Meta
 
 De site is statisch: hij leest alleen JSON-bestanden uit de map `data/`. Er draaien geen AI-kosten in de site.
 
-> **Status:** YouTube, nieuws en het swipe-file-formulier werken. Ads (TrendTrack, nog niet gekoppeld) en de briefing zijn nog voorbeelddata.
+> **Status:** YouTube, nieuws, het swipe-file-formulier en de plek voor de briefing werken. Nog te doen: TrendTrack koppelen (de ads zijn voorbeelddata) en de geplande Claude-taak voor de briefing instellen.
 
 ---
 
@@ -142,6 +142,21 @@ Wat je kunt doen:
 2. **Een kanaal/feed bestaat niet meer:** zet in `config/sources.json` bij die bron `"enabled": false`.
 3. **TrendTrack geeft `insufficient_credits`:** je credits zijn op. Verlaag `dailyMaxAds` in `config/settings.json` of wacht tot je maandtegoed weer aangevuld is.
 4. **TrendTrack geeft `invalid_api_key`:** de key in GitHub Secrets klopt niet (meer). Maak in TrendTrack een nieuwe en vervang het secret `TRENDTRACK_API_KEY`.
+
+## Dagelijkse briefing (Claude)
+
+De briefing op de pagina **Vandaag** wordt geschreven door een geplande taak in Claude (valt onder je abonnement, geen extra kosten in de site).
+
+**Instellen (eenmalig):**
+1. Maak in Claude een geplande taak die elke dag om **07:30** draait.
+2. Geef de taak toegang tot de GitHub-repo **DWCS14/Daan-Wouters** (met schrijfrechten) en webzoeken.
+3. Plak als opdracht alles uit `BRIEFING_INSTRUCTIONS.md` onder de streep.
+
+De taak zet elke ochtend een bestand `data/briefings/JJJJ-MM-DD.md` in de repo. Daarna bouwt de site zich vanzelf opnieuw en staat de briefing op **Vandaag** (oudere briefings kies je in het keuzemenu rechtsboven de briefing). Zodra de eerste echte briefing er is, verdwijnt de voorbeeldbriefing uit beeld.
+
+**Vermeldingen per expert:** op de pagina **Experts** zie je per X-account en LinkedIn-persoon in welke briefings ze genoemd zijn. Dat werkt omdat de briefing X-accounts als `@handle` en LinkedIn-personen met hun volledige naam schrijft, precies zoals in `config/sources.json`.
+
+**Briefing klopt niet of ontbreekt?** Kijk in Claude bij de runs van de geplande taak. Een briefing met fouten kun je op GitHub gewoon bewerken of verwijderen in `data/briefings/`.
 
 ## Swipe file: zelf ads opslaan
 
