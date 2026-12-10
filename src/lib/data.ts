@@ -157,6 +157,7 @@ export interface TestPrefill {
   titel?: string;
   project?: string;
   hook?: string;
+  hook_type?: string;
   angle?: string;
   format?: string;
   hypothese?: string;
@@ -169,4 +170,23 @@ export function newTestUrl(p: TestPrefill = {}): string | null {
   if (p.titel) q.set("title", `[Test] ${p.titel}`);
   for (const [k, v] of Object.entries(p)) if (v) q.set(k, v);
   return githubUrl(`issues/new?${q.toString()}`);
+}
+
+// ---------- tags uit formulieren ----------
+const tagIdByName = (list: { id: string; name: string }[]) => new Map(list.flatMap((t) => [[t.name.toLowerCase(), t.id], [t.id.toLowerCase(), t.id]]));
+const hookIdByName = tagIdByName(tags.hooks);
+const angleIdByName = tagIdByName(tags.angles);
+
+/** Hook-types van een swipe of test: de gekozen hook-type uit het formulier, anders automatisch uit de hook-tekst. */
+export function hookIdsFor(hookText: string, hookType?: string): string[] {
+  const chosen = hookType ? hookIdByName.get(hookType.trim().toLowerCase()) : undefined;
+  return chosen ? [chosen] : tagText(hookText, tags.hooks);
+}
+/** Angle-naam (of id) → tag-id, of "" als hij niet in tags.json staat. */
+export function angleIdFor(angle: string): string {
+  return angleIdByName.get(angle.trim().toLowerCase()) ?? "";
+}
+/** Hook-type-naam (of id) → tag-id, of "". */
+export function hookIdFor(name: string): string {
+  return hookIdByName.get(name.trim().toLowerCase()) ?? "";
 }

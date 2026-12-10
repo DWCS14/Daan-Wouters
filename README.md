@@ -35,6 +35,7 @@ Handige opdrachten (in de terminal, in deze map):
 | `npm run fetch` | Alle bronnen nu ophalen (zelfde als de dagelijkse run) |
 | `npm run fetch:youtube` / `npm run fetch:news` | Eén bron ophalen |
 | `npm run mock` | Voorbeelddata opnieuw maken (overschrijft nooit echte data) |
+| `npm run sync-forms` | Keuzelijsten in de GitHub-formulieren bijwerken uit tags.json en watchlist.json |
 
 ---
 
@@ -207,14 +208,24 @@ Is iets leeg, dan staat er wat je moet invullen. Meestal is dat in `config/watch
 - `website`;
 - `concurrenten`: naam en liefst een `facebookPageId` (zie "Een merk toevoegen").
 
-Een nieuw eigen project toevoegen = een merk toevoegen aan de groep "Eigen projecten". De pagina, het menu-item en de keuze in het testformulier* komen er dan vanzelf bij.
+Een nieuw eigen project toevoegen = een merk toevoegen aan de groep "Eigen projecten". De pagina, het menu-item en de keuze in de formulieren komen er dan vanzelf bij (zie "Keuzelijsten in de formulieren").
 
-\* Het testformulier zelf (`.github/ISSUE_TEMPLATE/test.yml`) moet je nu nog met de hand bijwerken; in fase 3 komt daar een script voor.
+## Keuzelijsten in de formulieren
+
+De keuzelijsten **hook-type**, **angle** en **project** in het swipe- en testformulier komen uit `config/tags.json` en `config/watchlist.json`. GitHub-formulieren zijn vaste bestanden, dus die worden opnieuw gemaakt door een script:
+
+- **Automatisch:** pas je `tags.json` of `watchlist.json` aan (ook via de GitHub-website), dan werkt de workflow **sync-forms** binnen ±1 minuut de formulieren bij.
+- **Met de hand:** `npm run sync-forms`, of op GitHub: Actions → **sync-forms** → Run workflow.
+- **Controle:** bij elke deploy wordt gekeken of de formulieren nog kloppen. Zo niet, dan zie je bij de deploy-run een gele waarschuwing "Formulieren verouderd". De site wordt gewoon gebouwd.
+
+Iets aan een formulier zelf veranderen (tekst, volgorde, nieuw veld)? Doe dat in `scripts/sync-forms.ts`, niet in de `.yml`-bestanden in `.github/ISSUE_TEMPLATE`: die worden overschreven.
+
+Oude swipes en tests met vrije tekst (bijv. een angle die niet in tags.json staat) blijven gewoon werken: die tekst wordt getoond zoals hij is.
 
 ## Swipe file: zelf ads opslaan
 
 1. Klik op de site (pagina **Swipe file**) op **+ Ad toevoegen**. Je komt op een GitHub-formulier (werkt ook op je telefoon; je moet ingelogd zijn op GitHub).
-2. Vul merk, link, format, hook en eventueel angle, niche en notities in. Een screenshot sleep of plak je in het vak **Screenshot** (op je telefoon: tik erin en kies een foto).
+2. Vul merk en hook-tekst in en kies het format. Kies daarnaast als je wilt het **project** waarvoor de ad inspiratie is, het **hook-type** en de **angle** (uit je tags), en vul link, niche en notities in. Met een project staat de swipe ook op die projectpagina. Een screenshot sleep of plak je in het vak **Screenshot** (op je telefoon: tik erin en kies een foto).
 3. Klik **Submit new issue**. Binnen ±1 minuut zet een GitHub Action de ad in `data/swipe.json`, sluit het issue met een ✅-reactie, en een paar minuten later staat hij op de site.
 
 Goed om te weten:

@@ -1,72 +1,89 @@
-name: Nieuwe creative-test
-description: Leg een test-idee vast. Bijwerken (status, resultaat, les) doe je later met een reactie op het issue.
+# GEGENEREERD door scripts/sync-forms.ts uit config/tags.json en config/watchlist.json.
+# Niet met de hand aanpassen: draai `npm run sync-forms` (of laat GitHub het doen).
+name: "Nieuwe creative-test"
+description: "Leg een test-idee vast. Bijwerken (status, resultaat, les) doe je later met een reactie op het issue."
 title: "[Test] "
 labels: ["test"]
 body:
   - type: input
     id: titel
     attributes:
-      label: Titel
-      description: Korte naam voor de test.
-      placeholder: bijv. POV-hook vs. vraag-hook in UGC
+      label: "Titel"
+      description: "Korte naam voor de test."
+      placeholder: "bijv. POV-hook vs. vraag-hook in UGC"
     validations:
       required: true
   - type: dropdown
     id: project
     attributes:
-      label: Project
+      label: "Project"
       options:
-        - algemeen
-        - Snoozeless
-        - Hears
-        - Dynamic Voetbal
+        - "algemeen"
+        - "Snoozeless"
+        - "Hears"
+        - "Dynamic Voetbal"
+  - type: dropdown
+    id: hook_type
+    attributes:
+      label: "Hook-type"
+      options:
+        - "Vraag"
+        - "Statistiek / getal"
+        - "POV"
+        - "Stop scrolling"
+        - "Testimonial / review"
+        - "Probleem-uitspraak"
+        - "Nieuwsgierigheid"
+        - "Vergelijking (vs.)"
+        - "Us vs. them"
+        - "Anders"
   - type: textarea
     id: hook
     attributes:
-      label: Hook
-      description: De openingszin of wat er in de eerste 3 seconden gebeurt.
+      label: "Hook-tekst"
+      description: "De openingszin of wat er in de eerste 3 seconden gebeurt."
   - type: dropdown
     id: angle
     attributes:
-      label: Angle
+      label: "Angle"
       options:
-        - Pijnpunt
-        - Transformatie / resultaat
-        - Social proof
-        - Prijs / korting / aanbieding
-        - Urgentie / schaarste
-        - Garantie / risk-free trial
-        - Autoriteit / expert
-        - Founder-story
-        - UGC
-        - Anders
+        - "Pijnpunt"
+        - "Transformatie / resultaat"
+        - "Social proof"
+        - "Prijs / korting / aanbieding"
+        - "Urgentie / schaarste"
+        - "Garantie / risk-free trial"
+        - "Autoriteit / expert"
+        - "Founder-story"
+        - "UGC"
+        - "Anders"
   - type: dropdown
     id: format
     attributes:
-      label: Format
+      label: "Format"
       options:
-        - Video
-        - Image
-        - Carousel
-        - UGC
+        - "Video"
+        - "Image"
+        - "Carousel"
+        - "UGC"
   - type: textarea
     id: hypothese
     attributes:
-      label: Hypothese
-      description: Wat verwacht je, en waarom?
-      placeholder: Een POV-opening voelt herkenbaarder en verlaagt de CPA.
+      label: "Hypothese"
+      description: "Wat verwacht je, en waarom?"
+      placeholder: "Een POV-opening voelt herkenbaarder en verlaagt de CPA."
   - type: input
     id: bron
     attributes:
-      label: Bron
-      description: Waar komt het idee vandaan?
-      placeholder: briefing 2026-12-10 · swipe issue-1 · eigen idee
+      label: "Bron"
+      description: "Waar komt het idee vandaan?"
+      placeholder: "briefing 2026-12-10 · swipe issue-1 · eigen idee"
   - type: dropdown
     id: status
     attributes:
-      label: Status
+      label: "Status"
       options:
-        - idee
-        - gemaakt
-        - live
+        - "idee"
+        - "gemaakt"
+        - "live"
       default: 0

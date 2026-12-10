@@ -1,0 +1,48 @@
+# Werkt de keuzelijsten in de GitHub-formulieren (swipe.yml en test.yml) automatisch bij
+# zodra je config/tags.json of config/watchlist.json aanpast (bijv. een nieuw project of tag).
+# Kan ook met de hand gestart worden: Actions → sync-forms → Run workflow.
+name: sync-forms
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - config/tags.json
+      - config/watchlist.json
+      - scripts/sync-forms.ts
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-forms
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      - name: Formulieren genereren
+        run: npx tsx scripts/sync-forms.ts
+
+      - name: Opslaan (alleen als er iets veranderd is)
+        run: |
+          if git diff --quiet -- .github/ISSUE_TEMPLATE; then
+            echo "Formulieren waren al up-to-date."
+            exit 0
+          fi
+          git config user.name "trendtracker-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .github/ISSUE_TEMPLATE
+          git commit -m "formulieren bijgewerkt uit tags.json/watchlist.json"
+          git pull --rebase
+          git push

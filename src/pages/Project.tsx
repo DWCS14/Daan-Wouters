@@ -106,7 +106,7 @@ export default function Project() {
   const swipes = swipe.items
     .filter((s) => {
       const b = s.brand.toLowerCase();
-      return b === p.name.toLowerCase() || compNames.has(b) || (niche && s.niche.toLowerCase() === niche.toLowerCase());
+      return s.project === p.name || b === p.name.toLowerCase() || compNames.has(b) || (niche && s.niche.toLowerCase() === niche.toLowerCase());
     })
     .sort((a, b) => b.createdAt.localeCompare(a.createdAt));
 
@@ -196,7 +196,7 @@ export default function Project() {
           </div>
         ) : (
           <Hint>
-            Nog geen swipes voor {p.name}. Swipes verschijnen hier als het merk {p.name} is, een van de concurrenten, of
+            Nog geen swipes voor {p.name}. Kies bij het opslaan van een swipe het project "{p.name}". Swipes verschijnen hier ook als het merk {p.name} is, een van de concurrenten, of
             {niche ? <> de niche "{niche}" heeft</> : <> dezelfde niche heeft (vul eerst de niche in, in <code>config/watchlist.json</code>)</>}.
           </Hint>
         )}

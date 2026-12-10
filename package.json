@@ -13,7 +13,8 @@
     "fetch": "tsx scripts/run-all.ts",
     "fetch:youtube": "tsx scripts/fetch-youtube.ts",
     "fetch:news": "tsx scripts/fetch-news.ts",
-    "fetch:trendtrack": "tsx scripts/fetch-trendtrack.ts"
+    "fetch:trendtrack": "tsx scripts/fetch-trendtrack.ts",
+    "sync-forms": "tsx scripts/sync-forms.ts"
   },
   "dependencies": {
     "marked": "^15.0.12",

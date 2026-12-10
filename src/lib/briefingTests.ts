@@ -26,6 +26,8 @@ export function ideaFromLine(text: string, briefingDate: string): TestIdea {
   // langste citaat is meestal de hook ("Winner" is eerder een verwijzing)
   const quotes = [...rest.matchAll(/["“„]([^"”]{3,200})["”]/g)].map((q) => q[1]!);
   const hook = quotes.sort((a, b) => b.length - a.length)[0] ?? "";
+  const low = rest.toLowerCase();
+  const hookType = tags.hooks.find((h) => low.includes(h.name.toLowerCase()))?.name ?? "";
   const angle = tags.angles.find((a) => rest.toLowerCase().includes(a.name.toLowerCase()))?.name ?? "";
   const first = rest.split(/(?<=[.!?])\s|:\s/)[0] ?? rest;
   const short = first.length > 80 ? `${first.slice(0, 77).trimEnd()}…` : first.replace(/[.]$/, "");
@@ -36,6 +38,7 @@ export function ideaFromLine(text: string, briefingDate: string): TestIdea {
       titel,
       project: project ?? "algemeen",
       hook,
+      hook_type: hookType,
       angle,
       format: guessFormat(rest),
       hypothese: rest,

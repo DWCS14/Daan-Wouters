@@ -27,3 +27,11 @@ export async function setOutput(name: string, value: string): Promise<void> {
   const delim = `EOF_${Math.random().toString(36).slice(2)}`;
   appendFileSync(file, `${name}<<${delim}\n${value}\n${delim}\n`);
 }
+
+/** Zoekt een tag op naam of id (hoofdletterongevoelig). "Anders"/leeg → "". Onbekend → de tekst zelf (oude vrije invoer). */
+export function tagNameFrom(value: string, list: { id: string; name: string }[]): string {
+  const v = value.trim();
+  if (!v || v.toLowerCase() === "anders") return "";
+  const low = v.toLowerCase();
+  return list.find((t) => t.name.toLowerCase() === low || t.id.toLowerCase() === low)?.name ?? v;
+}

@@ -19,7 +19,7 @@
 import { readFileSync } from "node:fs";
 import { TEST_STATUSES, type TestItem, type TestsFile, type TestStatus, type WatchlistConfig, type TagsConfig } from "../src/lib/types.ts";
 import { readJson, writeJson } from "./lib/io.ts";
-import { parseIssueForm, setOutput } from "./lib/issueform.ts";
+import { parseIssueForm, setOutput, tagNameFrom } from "./lib/issueform.ts";
 
 interface GhIssue { number: number; title: string; body: string | null; created_at: string; state: string }
 interface GhEvent { issue: GhIssue; comment?: { body: string; created_at: string } }
@@ -55,12 +55,10 @@ function projectFrom(choice: string, ...texts: string[]): string {
   return projects.find((p) => all.includes(p.toLowerCase())) ?? "algemeen";
 }
 
-function angleFrom(choice: string): string {
-  const hit = tags.angles.find((a) => a.name.toLowerCase() === choice.trim().toLowerCase());
-  return hit ? hit.name : choice === "Anders" ? "" : choice.trim();
-}
+const angleFrom = (choice: string) => tagNameFrom(choice, tags.angles);
+const hookTypeFrom = (choice: string) => tagNameFrom(choice, tags.hooks);
 
-const KEYS = ["status", "resultaat", "spend", "ctr", "cpa", "roas", "les", "titel", "project", "hook", "angle", "format", "hypothese", "bron"] as const;
+const KEYS = ["status", "resultaat", "spend", "ctr", "cpa", "roas", "les", "titel", "project", "hook", "hooktype", "angle", "format", "hypothese", "bron"] as const;
 const MULTILINE: Key[] = ["resultaat", "les", "hook", "hypothese"];
 type Key = (typeof KEYS)[number];
 
@@ -72,8 +70,8 @@ export function parseComment(body: string): Partial<Record<Key, string>> {
   for (const raw of lines) {
     const line = raw.trim();
     if (!line) continue;
-    const m = line.match(/^\**([a-zA-Z]+)\**\s*[:=]\s*(.*)$/);
-    const key = m?.[1]?.toLowerCase() as Key | undefined;
+    const m = line.match(/^\**([a-zA-Z-]+)\**\s*[:=]\s*(.*)$/);
+    const key = m?.[1]?.toLowerCase().replace(/-/g, "") as Key | undefined; // "hook-type" → "hooktype"
     if (m && key && (KEYS as readonly string[]).includes(key)) {
       out[key] = m[2]!.trim();
       last = key;
@@ -100,7 +98,7 @@ const now = new Date().toISOString();
 const HELP =
   "**Bijwerken?** Reageer op dit issue met alleen een status (`idee`, `gemaakt`, `live`, `afgerond` of `geschrapt`), " +
   "of met regels zoals:\n\n```\nstatus: afgerond\nresultaat: POV won op hookrate\nspend: 450\nctr: 1,9\ncpa: 11,20\nroas: 2,4\nles: wat je hiervan leert\n```\n\n" +
-  "Ook aan te passen: `titel:`, `project:`, `hook:`, `angle:`, `format:`, `hypothese:` en `bron:`.";
+  "Ook aan te passen: `titel:`, `project:`, `hook:`, `hook-type:`, `angle:`, `format:`, `hypothese:` en `bron:`.";
 
 if (!ev.comment) {
   // ---------- nieuw issue ----------
@@ -111,9 +109,10 @@ if (!ev.comment) {
     id,
     createdAt: issue.created_at,
     updatedAt: now,
-    project: projectFrom(f["project"] || "", titel, f["hook"] || "", f["hypothese"] || ""),
+    project: projectFrom(f["project"] || "", titel, f["hook-tekst"] ?? f["hook"] ?? "", f["hypothese"] || ""),
     titel,
-    hook: (f["hook"] || "").slice(0, 500),
+    hook: (f["hook-tekst"] ?? f["hook"] ?? "").slice(0, 500),
+    hookType: hookTypeFrom(f["hook-type"] || ""),
     angle: angleFrom(f["angle"] || ""),
     format: ["video", "image", "carousel", "ugc"].includes(format) ? format : "",
     hypothese: (f["hypothese"] || "").slice(0, 2000),
@@ -157,6 +156,7 @@ if (!ev.comment) {
     if (c.titel) { item.titel = c.titel.slice(0, 140); changes.push(`titel → "${item.titel}"`); }
     if (c.project !== undefined) { item.project = projectFrom(c.project); changes.push(`project → ${item.project}`); }
     if (c.hook !== undefined) { item.hook = c.hook.slice(0, 500); changes.push("hook"); }
+    if (c.hooktype !== undefined) { item.hookType = hookTypeFrom(c.hooktype); changes.push(`hook-type → ${item.hookType || "leeg"}`); }
     if (c.angle !== undefined) { item.angle = angleFrom(c.angle); changes.push(`angle → ${item.angle || "leeg"}`); }
     if (c.format !== undefined) {
       const f = c.format.trim().toLowerCase();

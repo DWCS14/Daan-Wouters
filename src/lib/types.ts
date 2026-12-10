@@ -89,9 +89,11 @@ export interface SwipeItem {
   link: string;
   screenshotUrl: string;
   format: MediaType | string;
-  hook: string;
+  hook: string; // hook-tekst
+  hookType?: string; // naam uit config/tags.json (hooks), of leeg / oude vrije tekst
   angle: string;
   niche: string;
+  project?: string; // eigen project waarvoor dit inspiratie is, of leeg
   notes: string;
   issueNumber: number | null;
   mock?: boolean;
@@ -112,7 +114,8 @@ export interface TestItem {
   updatedAt: string;
   project: string; // naam uit "Eigen projecten" in config/watchlist.json, of "algemeen"
   titel: string;
-  hook: string;
+  hook: string; // hook-tekst
+  hookType?: string; // naam uit config/tags.json (hooks), of leeg
   angle: string; // naam uit config/tags.json (angles), of leeg
   format: string; // video | image | carousel | ugc
   hypothese: string;

@@ -1,66 +1,94 @@
-name: Nieuwe ad voor swipe file
-description: Sla een ad op die je zelf gespot hebt. Wordt automatisch toegevoegd aan de site.
+# GEGENEREERD door scripts/sync-forms.ts uit config/tags.json en config/watchlist.json.
+# Niet met de hand aanpassen: draai `npm run sync-forms` (of laat GitHub het doen).
+name: "Nieuwe ad voor swipe file"
+description: "Sla een ad op die je zelf gespot hebt. Wordt automatisch toegevoegd aan de site."
 title: "[Swipe] "
 labels: ["swipe"]
 body:
   - type: input
     id: merk
     attributes:
-      label: Merk
-      placeholder: bijv. AG1
+      label: "Merk"
+      placeholder: "bijv. AG1"
     validations:
       required: true
+  - type: dropdown
+    id: project
+    attributes:
+      label: "Project"
+      description: "Voor welk eigen project is dit inspiratie?"
+      options:
+        - "Geen project"
+        - "Snoozeless"
+        - "Hears"
+        - "Dynamic Voetbal"
+      default: 0
   - type: input
     id: link
     attributes:
-      label: Link
-      description: Ad Library-URL of andere link naar de ad.
-      placeholder: https://www.facebook.com/ads/library/?id=...
+      label: "Link"
+      description: "Ad Library-URL of andere link naar de ad."
+      placeholder: "https://www.facebook.com/ads/library/?id=..."
   - type: textarea
     id: screenshot
     attributes:
-      label: Screenshot
-      description: Sleep een afbeelding hierheen of plak hem (Ctrl+V). Op je telefoon tik je hier en kies je een foto.
+      label: "Screenshot"
+      description: "Sleep een afbeelding hierheen of plak hem (Ctrl+V). Op je telefoon tik je hier en kies je een foto."
   - type: dropdown
     id: format
     attributes:
-      label: Format
+      label: "Format"
       options:
-        - Video
-        - Image
-        - Carousel
-        - Anders
+        - "Video"
+        - "Image"
+        - "Carousel"
+        - "Anders"
     validations:
       required: true
+  - type: dropdown
+    id: hook_type
+    attributes:
+      label: "Hook-type"
+      options:
+        - "Vraag"
+        - "Statistiek / getal"
+        - "POV"
+        - "Stop scrolling"
+        - "Testimonial / review"
+        - "Probleem-uitspraak"
+        - "Nieuwsgierigheid"
+        - "Vergelijking (vs.)"
+        - "Us vs. them"
+        - "Anders"
   - type: textarea
     id: hook
     attributes:
-      label: Hook
-      description: De eerste zin of wat er in de eerste 3 seconden gebeurt.
+      label: "Hook-tekst"
+      description: "De eerste zin of wat er in de eerste 3 seconden gebeurt."
     validations:
       required: true
   - type: dropdown
     id: angle
     attributes:
-      label: Angle
+      label: "Angle"
       options:
-        - Pijnpunt
-        - Transformatie / resultaat
-        - Social proof
-        - Prijs / korting / aanbieding
-        - Urgentie / schaarste
-        - Garantie / risk-free trial
-        - Autoriteit / expert
-        - Founder-story
-        - UGC
-        - Anders
+        - "Pijnpunt"
+        - "Transformatie / resultaat"
+        - "Social proof"
+        - "Prijs / korting / aanbieding"
+        - "Urgentie / schaarste"
+        - "Garantie / risk-free trial"
+        - "Autoriteit / expert"
+        - "Founder-story"
+        - "UGC"
+        - "Anders"
   - type: input
     id: niche
     attributes:
-      label: Niche
-      placeholder: bijv. supplements
+      label: "Niche"
+      placeholder: "bijv. supplements"
   - type: textarea
     id: notities
     attributes:
-      label: Notities
-      description: Waarom valt deze ad op? Wat wil je ervan lenen?
+      label: "Notities"
+      description: "Waarom valt deze ad op? Wat wil je ervan lenen?"

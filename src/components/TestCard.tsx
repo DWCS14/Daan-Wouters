@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
-import { githubUrl, projectPath, tags } from "../lib/data";
-import { tagText } from "../lib/tagging";
+import { angleIdFor, githubUrl, hookIdsFor, projectPath } from "../lib/data";
 import { fmtDate, fmtNumber } from "../lib/format";
 import type { TestItem, TestStatus } from "../lib/types";
 import { ExtLink, FormatBadge, MockTag, TagChip } from "./ui";
@@ -20,11 +19,8 @@ export const STATUS_DOT: Record<TestStatus, string> = {
   geschrapt: "#c4c4c4",
 };
 
-// angle in een test is een naam (bijv. "Pijnpunt"); koppel aan de tag-id
-const angleIdByName = new Map(tags.angles.map((t) => [t.name.toLowerCase(), t.id]));
-
 export type Row = TestItem & { hookTags: string[]; angleId: string };
-export const toRow = (t: TestItem): Row => ({ ...t, hookTags: tagText(t.hook, tags.hooks), angleId: angleIdByName.get(t.angle.toLowerCase()) ?? "" });
+export const toRow = (t: TestItem): Row => ({ ...t, hookTags: hookIdsFor(t.hook, t.hookType), angleId: angleIdFor(t.angle) });
 
 function Metrics({ t }: { t: TestItem }) {
   const r = t.resultaat;
@@ -58,10 +54,11 @@ export default function TestCard({ t }: { t: Row }) {
         {t.format && <FormatBadge type={t.format} />}
       </div>
       {t.hook && <p className="text-[13px] leading-snug">“{t.hook}”</p>}
-      {(t.hookTags.length > 0 || t.angle) && (
+      {(t.hookTags.length > 0 || t.angle || t.hookType) && (
         <div className="flex flex-wrap gap-1">
           {t.hookTags.map((h) => <TagChip key={h} id={h} kind="hook" />)}
           {t.angleId ? <TagChip id={t.angleId} kind="angle" /> : t.angle && <span className="text-[11px] text-[var(--ink-2)]">{t.angle}</span>}
+          {!t.hookTags.length && t.hookType && <span className="text-[11px] text-[var(--ink-2)]">{t.hookType}</span>}
         </div>
       )}
       {t.hypothese && <p className="line-clamp-3 text-xs leading-relaxed text-[var(--ink-2)]" title={t.hypothese}>{t.hypothese}</p>}

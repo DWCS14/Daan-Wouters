@@ -7,7 +7,7 @@ on:
   push:
     branches: [main]
   workflow_run:
-    workflows: [fetch-data, swipe, tests]
+    workflows: [fetch-data, swipe, tests, sync-forms]
     types: [completed]
   workflow_dispatch:
 
@@ -34,6 +34,15 @@ jobs:
           cache: npm
 
       - run: npm ci
+
+      # Waarschuwing (geen fout) als de keuzelijsten in de GitHub-formulieren niet meer
+      # kloppen met config/tags.json of config/watchlist.json.
+      - name: Formulieren controleren
+        run: |
+          if ! npx tsx scripts/sync-forms.ts --check; then
+            echo "::warning title=Formulieren verouderd::De keuzelijsten in .github/ISSUE_TEMPLATE kloppen niet meer met config/tags.json of config/watchlist.json. Draai 'npm run sync-forms', of start de workflow 'sync-forms' op GitHub."
+          fi
+
       - run: npm run build
 
       - uses: actions/configure-pages@v5
