@@ -16,7 +16,8 @@ export function parseIssueForm(body: string): Record<string, string> {
     const nl = part.indexOf("\n");
     const label = part.slice(0, nl).trim().toLowerCase();
     const value = part.slice(nl + 1).trim();
-    out[label] = value === "_No response_" ? "" : value;
+    // GitHub vult lege velden met "_No response_" en een niet-gekozen dropdown met "None"
+    out[label] = value === "_No response_" || value === "None" ? "" : value;
   }
   return out;
 }
