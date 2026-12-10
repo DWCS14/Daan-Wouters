@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-10T14:59:17.427Z",
+  "updatedAt": "2026-12-10T16:00:27.008Z",
   "mode": "live",
   "items": [
+    {
+      "id": "1ac992bfbae9",
+      "source": "Common Thread Collective",
+      "title": "The Siloed P&L Is Costing You More Than You Think",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/siloed-pl-budget-decisions",
+      "publishedAt": "2026-12-10T15:00:03.000Z",
+      "summary": "When every channel owns its own P&L, budget decisions break. Here are the 3 ways siloed measurement costs you money. More"
+    },
     {
       "id": "8b9ea0bced3d",
       "source": "Meta Newsroom",
@@ -32,7 +40,7 @@
       "title": "Threads simplifies Q&A sessions",
       "url": "https://www.socialmediatoday.com/news/threads-simplifies-qa-sessions/876913/",
       "publishedAt": "2026-12-10T00:34:19.000Z",
-      "summary": "The app now lets users type &ldquo;ask me anything&rdquo; to automatically turn their post into an interactive format of side-scrolling queries."
+      "summary": "Users can type &ldquo;ask me anything&rdquo; in the app’s post composer to automatically turn the post into an interactive format of side-scrolling queries."
     },
     {
       "id": "6e509f1455c7",
@@ -48,7 +56,7 @@
       "title": "Meta launches new initiatives to combat scam activity",
       "url": "https://www.socialmediatoday.com/news/meta-launches-new-initiatives-to-combat-scam-activity/876890/",
       "publishedAt": "2026-12-09T21:17:06.000Z",
-      "summary": "The platform introduced new sextortion alerts for parents who manage kids’ accounts and posted guides to help older users avoid being taken advantage of."
+      "summary": "The platform introduced sextortion alerts for parents who manage kids’ accounts and posted guides to help older users avoid being taken advantage of."
     },
     {
       "id": "cd1470fab05e",

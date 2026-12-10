@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-10T14:59:23.874Z",
+  "lastRun": "2026-12-10T16:00:27.009Z",
   "sources": {
     "trendtrack": {
       "status": "mock",
@@ -8,13 +8,13 @@
     },
     "youtube": {
       "status": "ok",
-      "lastSuccess": "2026-12-10T14:59:14.719Z",
+      "lastSuccess": "2026-12-10T16:00:25.263Z",
       "message": "10 kanalen, 150 video's"
     },
     "news": {
       "status": "ok",
-      "lastSuccess": "2026-12-10T14:59:17.430Z",
-      "message": "4 feeds, 64 berichten"
+      "lastSuccess": "2026-12-10T16:00:27.009Z",
+      "message": "4 feeds, 65 berichten"
     }
   },
   "trendtrack": {
