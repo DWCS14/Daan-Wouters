@@ -1,0 +1,28 @@
+{
+  "site": {
+    "title": "Trendtracker",
+    "timezone": "Europe/Amsterdam"
+  },
+  "github": {
+    "owner": "DWCS14",
+    "repo": "Daan-Wouters",
+    "_uitleg": "Vul in fase 3 je GitHub-gebruikersnaam (owner) en repo-naam in. Nodig voor de knop '+ Ad toevoegen'."
+  },
+  "trendtrack": {
+    "baseUrl": "https://api.trendtrack.io",
+    "dailyMaxRequests": 15,
+    "dailyMaxAds": 200,
+    "perBrandtrackerLimit": 10,
+    "workspaceTopAdsLimit": 25,
+    "query": {
+      "enabled": false,
+      "limit": 25,
+      "minDaysRunning": 14,
+      "sortBy": "longestRunning",
+      "search": []
+    },
+    "_uitleg": "Credits zijn beperkt: 1 ad uit /ads/query kost 1,5 credit, 1 ad uit brandtrackers/top-ads kost 1 credit. dailyMaxAds is de harde bovengrens per dag."
+  },
+  "longRunnerMinDays": 30,
+  "newAdsWindowDays": 1
+}

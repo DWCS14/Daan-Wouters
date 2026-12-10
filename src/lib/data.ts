@@ -1,0 +1,127 @@
+// Leest alle data- en configbestanden. Vite bundelt ze bij het bouwen in de site,
+// dus na elke dagelijkse run (nieuwe JSON → push → deploy) staat de nieuwe data online.
+
+import type {
+  Ad, AdsFile, MetaFile, NewsFile, SettingsConfig, SourcesConfig, SwipeFile, TagsConfig, WatchBrand,
+  WatchlistConfig, YoutubeFile,
+} from "./types";
+import { tagText } from "./tagging";
+import { parseFrontmatter } from "./frontmatter";
+import settingsJson from "../../config/settings.json";
+import sourcesJson from "../../config/sources.json";
+import tagsJson from "../../config/tags.json";
+import watchlistJson from "../../config/watchlist.json";
+
+export const settings = settingsJson as unknown as SettingsConfig;
+export const sources = sourcesJson as unknown as SourcesConfig;
+export const tags = tagsJson as unknown as TagsConfig;
+export const watchlist = watchlistJson as unknown as WatchlistConfig;
+
+function one<T>(mods: Record<string, unknown>, fallback: T): T {
+  const v = Object.values(mods)[0];
+  return (v as T) ?? fallback;
+}
+
+const now = new Date().toISOString();
+const adsFile = one<AdsFile>(import.meta.glob("/data/ads/ads.json", { eager: true, import: "default" }), { updatedAt: now, mode: "mock", ads: [] });
+export const youtube = one<YoutubeFile>(import.meta.glob("/data/youtube.json", { eager: true, import: "default" }), { updatedAt: now, mode: "mock", videos: [] });
+export const news = one<NewsFile>(import.meta.glob("/data/news.json", { eager: true, import: "default" }), { updatedAt: now, mode: "mock", items: [] });
+export const swipe = one<SwipeFile>(import.meta.glob("/data/swipe.json", { eager: true, import: "default" }), { items: [] });
+export const meta = one<MetaFile | null>(import.meta.glob("/data/meta.json", { eager: true, import: "default" }), null);
+
+// ---------- watchlist-koppeling ----------
+export interface WatchMatch {
+  group: string;
+  brand: string; // naam in watchlist
+  niche: string;
+  competitorOf?: string;
+}
+
+const byPage = new Map<string, WatchMatch>();
+const byName = new Map<string, WatchMatch>();
+function register(b: WatchBrand, m: WatchMatch) {
+  if (b.facebookPageId) byPage.set(b.facebookPageId, m);
+  byName.set(b.name.toLowerCase().trim(), m);
+}
+for (const g of watchlist.groups) {
+  for (const b of g.brands) {
+    register(b, { group: g.name, brand: b.name, niche: b.niche ?? "" });
+    for (const c of b.concurrenten ?? []) {
+      register(c, { group: g.name, brand: c.name, niche: c.niche ?? b.niche ?? "", competitorOf: b.name });
+    }
+  }
+}
+
+export function matchWatch(ad: Pick<Ad, "facebookPageId" | "brand">): WatchMatch | undefined {
+  return (ad.facebookPageId && byPage.get(ad.facebookPageId)) || byName.get(ad.brand.toLowerCase().trim());
+}
+
+// ---------- verrijkte ads ----------
+export interface EnrichedAd extends Ad {
+  hooks: string[];
+  angles: string[];
+  watch?: WatchMatch;
+  niche: string;
+}
+
+export const ads: EnrichedAd[] = adsFile.ads.map((a) => {
+  const text = [a.body, a.title].filter(Boolean).join("\n");
+  const watch = matchWatch(a);
+  return {
+    ...a,
+    hooks: tagText(a.body || a.title, tags.hooks),
+    angles: tagText(text, tags.angles),
+    watch,
+    niche: watch?.niche && watch.niche !== "TODO" ? watch.niche : "",
+  };
+});
+export const adsUpdatedAt = adsFile.updatedAt;
+export const adsMode = adsFile.mode;
+
+// ---------- briefings ----------
+export interface Briefing {
+  date: string;
+  data: Record<string, string | string[] | boolean>;
+  body: string;
+}
+
+const briefingFiles = import.meta.glob("/data/briefings/*.md", { eager: true, query: "?raw", import: "default" }) as Record<string, string>;
+export const briefings: Briefing[] = Object.entries(briefingFiles)
+  .map(([path, raw]) => {
+    const { data, body } = parseFrontmatter(raw);
+    const fromName = path.split("/").pop()!.replace(/\.md$/, "");
+    return { date: String(data.date ?? fromName), data, body };
+  })
+  .sort((a, b) => b.date.localeCompare(a.date));
+
+export function mentionsOf(needle: string): { date: string; text: string }[] {
+  const n = needle.toLowerCase();
+  const out: { date: string; text: string }[] = [];
+  for (const b of briefings) {
+    for (const line of b.body.split("\n")) {
+      if (line.toLowerCase().includes(n)) out.push({ date: b.date, text: line.replace(/^[-*\d.\s]+/, "").trim() });
+    }
+  }
+  return out;
+}
+
+// ---------- algemeen ----------
+export const mockParts = [
+  adsFile.mode === "mock" && "ads (TrendTrack)",
+  youtube.mode === "mock" && "YouTube",
+  news.mode === "mock" && "nieuws",
+  swipe.items.some((s) => s.mock) && "swipe file",
+  briefings.some((b) => b.data.voorbeeld === true) && "briefing",
+].filter(Boolean) as string[];
+export const isMock = mockParts.length > 0;
+
+export const lastUpdated = [meta?.lastRun, adsFile.updatedAt, youtube.updatedAt, news.updatedAt]
+  .filter(Boolean)
+  .sort()
+  .pop() as string;
+
+export function githubUrl(path: string): string | null {
+  const { owner, repo } = settings.github;
+  if (!owner || !repo) return null;
+  return `https://github.com/${owner}/${repo}/${path}`;
+}

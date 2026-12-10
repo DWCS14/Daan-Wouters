@@ -1,0 +1,60 @@
+{
+  "items": [
+    {
+      "id": "swipe-mock-1",
+      "createdAt": "2026-12-09T14:59:23.874Z",
+      "brand": "AG1",
+      "link": "https://www.facebook.com/ads/library/",
+      "screenshotUrl": "",
+      "format": "video",
+      "hook": "POV: you stopped needing 3 coffees a day",
+      "angle": "Transformatie / resultaat",
+      "niche": "supplements",
+      "notes": "Sterke eerste 3 sec, tekst-overlay groot in beeld.",
+      "issueNumber": null,
+      "mock": true
+    },
+    {
+      "id": "swipe-mock-2",
+      "createdAt": "2026-12-07T14:59:23.874Z",
+      "brand": "MyJewellery",
+      "link": "https://www.facebook.com/ads/library/",
+      "screenshotUrl": "",
+      "format": "carousel",
+      "hook": "5 manieren om je oorbellen te stylen",
+      "angle": "Social proof",
+      "niche": "fashion & sieraden",
+      "notes": "Carousel als mini-tutorial, goed idee voor Hears.",
+      "issueNumber": null,
+      "mock": true
+    },
+    {
+      "id": "swipe-mock-3",
+      "createdAt": "2026-12-04T14:59:23.874Z",
+      "brand": "Ridge",
+      "link": "https://www.facebook.com/ads/library/",
+      "screenshotUrl": "",
+      "format": "video",
+      "hook": "Stop scrolling if your wallet looks like a sandwich",
+      "angle": "Pijnpunt",
+      "niche": "accessoires",
+      "notes": "Humor + duidelijk probleem.",
+      "issueNumber": null,
+      "mock": true
+    },
+    {
+      "id": "swipe-mock-4",
+      "createdAt": "2026-12-01T14:59:23.874Z",
+      "brand": "Huel",
+      "link": "https://www.facebook.com/ads/library/",
+      "screenshotUrl": "",
+      "format": "image",
+      "hook": "Huel vs. a €12 meal deal",
+      "angle": "Prijs / korting / aanbieding",
+      "niche": "food",
+      "notes": "Simpele vergelijking-tabel als static.",
+      "issueNumber": null,
+      "mock": true
+    }
+  ]
+}

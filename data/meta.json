@@ -1,0 +1,29 @@
+{
+  "lastRun": "2026-12-10T14:59:23.874Z",
+  "sources": {
+    "trendtrack": {
+      "status": "mock",
+      "lastSuccess": "2026-12-10T14:59:23.874Z",
+      "message": "Geen API-key: voorbeelddata"
+    },
+    "youtube": {
+      "status": "ok",
+      "lastSuccess": "2026-12-10T14:59:14.719Z",
+      "message": "10 kanalen, 150 video's"
+    },
+    "news": {
+      "status": "ok",
+      "lastSuccess": "2026-12-10T14:59:17.430Z",
+      "message": "4 feeds, 64 berichten"
+    }
+  },
+  "trendtrack": {
+    "mode": "mock",
+    "date": "2026-12-10",
+    "requests": 0,
+    "adsFetched": 0,
+    "creditsUsed": 0,
+    "creditsRemaining": null,
+    "dailyMaxAds": 200
+  }
+}

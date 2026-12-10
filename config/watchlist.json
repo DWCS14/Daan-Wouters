@@ -1,0 +1,57 @@
+{
+  "_uitleg": "Merken die je volgt. Koppel een merk aan TrendTrack door 'trendtrackBrandtrackerId' en/of 'facebookPageId' in te vullen. 'voorstel: true' = door Claude voorgesteld, pas gerust aan of verwijder.",
+  "groups": [
+    {
+      "id": "eigen",
+      "name": "Eigen projecten",
+      "brands": [
+        {
+          "name": "Snoozeless",
+          "niche": "TODO",
+          "website": "",
+          "facebookPageId": "",
+          "trendtrackBrandtrackerId": "",
+          "concurrenten": [],
+          "todo": "Concurrenten invullen (naam + facebookPageId)"
+        },
+        {
+          "name": "Hears",
+          "niche": "TODO",
+          "website": "",
+          "facebookPageId": "",
+          "trendtrackBrandtrackerId": "",
+          "concurrenten": [],
+          "todo": "Concurrenten invullen (naam + facebookPageId)"
+        },
+        {
+          "name": "Dynamic Voetbal",
+          "niche": "sport",
+          "website": "",
+          "facebookPageId": "",
+          "trendtrackBrandtrackerId": "",
+          "concurrenten": [],
+          "todo": "Concurrenten invullen (naam + facebookPageId)"
+        }
+      ]
+    },
+    {
+      "id": "dtc",
+      "name": "DTC & e-commerce",
+      "brands": [
+        { "name": "MyJewellery", "niche": "fashion & sieraden", "land": "NL", "website": "myjewellery.com", "facebookPageId": "", "trendtrackBrandtrackerId": "", "voorstel": true },
+        { "name": "Ace & Tate", "niche": "brillen", "land": "NL", "website": "aceandtate.com", "facebookPageId": "", "trendtrackBrandtrackerId": "", "voorstel": true },
+        { "name": "Daily Paper", "niche": "fashion", "land": "NL", "website": "dailypaperclothing.com", "facebookPageId": "", "trendtrackBrandtrackerId": "", "voorstel": true },
+        { "name": "Tony's Chocolonely", "niche": "food", "land": "NL", "website": "tonyschocolonely.com", "facebookPageId": "", "trendtrackBrandtrackerId": "", "voorstel": true },
+        { "name": "Loavies", "niche": "fashion", "land": "NL", "website": "loavies.com", "facebookPageId": "", "trendtrackBrandtrackerId": "", "voorstel": true },
+        { "name": "AG1", "niche": "supplements", "land": "US", "website": "drinkag1.com", "facebookPageId": "", "trendtrackBrandtrackerId": "", "voorstel": true },
+        { "name": "Ridge", "niche": "accessoires", "land": "US", "website": "ridge.com", "facebookPageId": "", "trendtrackBrandtrackerId": "", "voorstel": true },
+        { "name": "Huel", "niche": "food", "land": "UK", "website": "huel.com", "facebookPageId": "", "trendtrackBrandtrackerId": "", "voorstel": true },
+        { "name": "Manscaped", "niche": "verzorging", "land": "US", "website": "manscaped.com", "facebookPageId": "", "trendtrackBrandtrackerId": "", "voorstel": true },
+        { "name": "Oura", "niche": "health tech", "land": "FI", "website": "ouraring.com", "facebookPageId": "", "trendtrackBrandtrackerId": "", "voorstel": true },
+        { "name": "Gymshark", "niche": "sportkleding", "land": "UK", "website": "gymshark.com", "facebookPageId": "", "trendtrackBrandtrackerId": "", "voorstel": true },
+        { "name": "Seed Health", "niche": "supplements", "land": "US", "website": "seed.com", "facebookPageId": "", "trendtrackBrandtrackerId": "", "voorstel": true },
+        { "name": "True Classic", "niche": "fashion", "land": "US", "website": "trueclassictees.com", "facebookPageId": "", "trendtrackBrandtrackerId": "", "voorstel": true }
+      ]
+    }
+  ]
+}

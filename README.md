@@ -1,0 +1,150 @@
+# Trendtracker – Meta ads & creative strategy
+
+Een persoonlijke website die elke dag automatisch bijhoudt wat er speelt in Meta ads en creative strategy:
+
+- **Ads** van merken op je watchlist (via TrendTrack), inclusief long-runners (= winnaars)
+- **Formats, hooks en angles** die opkomen of wegzakken (automatisch getagd met trefwoorden, zonder AI)
+- **YouTube-video's** van experts en **nieuws** over Meta (via gratis RSS)
+- Een **dagelijkse briefing** die een geplande Claude-taak schrijft (zie `BRIEFING_INSTRUCTIONS.md`)
+- Je eigen **swipe file** (ads die je zelf spot, ook vanaf je telefoon)
+
+De site is statisch: hij leest alleen JSON-bestanden uit de map `data/`. Er draaien geen AI-kosten in de site.
+
+> **Status:** fase 2. YouTube en nieuws zijn echt; ads (TrendTrack), swipe file en briefing zijn nog voorbeelddata.
+
+---
+
+## Lokaal openen
+
+Eenmalig nodig: **Node.js** (gratis, versie 20 of nieuwer) – <https://nodejs.org> → "LTS" downloaden en installeren.
+
+Daarna:
+
+1. **Makkelijk:** dubbelklik op `start-lokaal.bat`. De eerste keer installeert hij de onderdelen (±1 minuut), daarna opent de site vanzelf in je browser.
+2. **Of via de terminal** in deze map:
+   ```
+   npm install
+   npm run dev
+   ```
+   De site opent op <http://localhost:5173>. Stoppen: sluit het venster of druk `Ctrl + C`.
+
+Handige opdrachten (in de terminal, in deze map):
+
+| Opdracht | Wat het doet |
+|---|---|
+| `npm run fetch` | Alle bronnen nu ophalen (zelfde als de dagelijkse run) |
+| `npm run fetch:youtube` / `npm run fetch:news` | Eén bron ophalen |
+| `npm run mock` | Voorbeelddata opnieuw maken (overschrijft nooit echte data) |
+
+---
+
+## Mappenstructuur
+
+| Map / bestand | Wat staat erin |
+|---|---|
+| `config/sources.json` | YouTube-kanalen, nieuwsfeeds, X-accounts, LinkedIn-profielen |
+| `config/watchlist.json` | Merken die je volgt, in groepen |
+| `config/tags.json` | Trefwoordregels voor hook-types en angles |
+| `config/settings.json` | Instellingen, o.a. het dagelijkse maximum aan TrendTrack-ads (credits!) |
+| `data/ads/ads.json` | Alle opgehaalde ads |
+| `data/ads/history/` | Eén bestand per dag: nieuwe ads + verbruikte credits |
+| `data/youtube.json`, `data/news.json` | Video's en nieuws |
+| `data/swipe.json` | Je swipe file |
+| `data/briefings/JJJJ-MM-DD.md` | De dagelijkse briefings |
+| `data/meta.json` | Status van de laatste run per bron |
+| `scripts/` | De ophaal-scripts (één per bron) |
+| `src/` | De website zelf |
+
+---
+
+## Iets toevoegen of aanpassen
+
+Alle instellingen staan in `config/`. Je kunt ze op GitHub direct in de browser bewerken (potlood-icoon → *Commit changes*). Na elke wijziging wordt de site vanzelf opnieuw gebouwd (±2 minuten).
+
+**Let op de komma's.** JSON is streng: tussen twee items staat een komma, na het laatste item níet.
+
+### Een merk toevoegen (`config/watchlist.json`)
+
+Voeg in de juiste groep bij `brands` toe:
+
+```json
+{ "name": "Merknaam", "niche": "supplements", "website": "merk.nl", "facebookPageId": "", "trendtrackBrandtrackerId": "" }
+```
+
+- `facebookPageId`: het nummer uit de Meta Ad Library-link (`view_all_page_id=...`).
+- `trendtrackBrandtrackerId`: de ID van je brandtracker in TrendTrack (vul ik in fase 4 samen met je in).
+
+**Concurrenten van je eigen projecten:** zet ze bij het project onder `"concurrenten": [ ... ]` in hetzelfde formaat.
+
+### Een YouTube-kanaal toevoegen (`config/sources.json` → `youtube`)
+
+```json
+{ "name": "Kanaalnaam", "channelId": "UCxxxxxxxxxxxxxxxx", "favorite": false, "enabled": true }
+```
+
+`favorite: true` = bovenaan tonen (★). De channel-ID (begint met `UC`) vind je op YouTube via kanaal → *Meer over dit kanaal* → *Kanaal delen* → *Kanaal-ID kopiëren*.
+
+### Een nieuwsfeed toevoegen (`config/sources.json` → `news`)
+
+```json
+{ "name": "Naam van de site", "url": "https://site.com/blog", "feedUrl": "https://site.com/feed/", "enabled": true, "keywords": ["meta", "facebook"] }
+```
+
+- `feedUrl` is het RSS-adres. Vaak werkt `/feed/` of `/rss.xml` achter het websiteadres.
+- `keywords` is optioneel: alleen berichten met een van deze woorden komen erin. Handig voor brede sites. Laat het weg om alles te tonen.
+
+### Een X-account of LinkedIn-profiel toevoegen
+
+```json
+{ "handle": "naamzonderapenstaartje", "category": "ads-creative", "enabled": true }
+```
+
+```json
+{ "name": "Voornaam Achternaam", "profileUrl": "https://www.linkedin.com/in/...", "category": "ads-creative", "enabled": true }
+```
+
+Deze worden niet automatisch opgehaald (X-API is betaald, LinkedIn mag niet gescraped worden). De dagelijkse Claude-briefing gebruikt deze lijsten.
+
+### Tag-regels aanpassen (`config/tags.json`)
+
+Elke tag heeft een `name`, `color` en `keywords`. Voeg gewoon woorden toe (Nederlands en Engels door elkaar mag, hoofdletters maken niet uit):
+
+```json
+{ "id": "urgentie", "name": "Urgentie / schaarste", "color": "#f47230", "scope": "full", "keywords": ["today only", "op = op", "laatste kans"], "patterns": [] }
+```
+
+- `scope: "opening"` = alleen de eerste zin bekijken (voor hooks); `"full"` = hele tekst (voor angles).
+- `patterns` is voor gevorderden (reguliere expressies); mag leeg blijven.
+
+De tags worden in de browser berekend, dus een aanpassing werkt meteen op alle bestaande ads.
+
+---
+
+## De dagelijkse run
+
+Elke ochtend om 06:00 (Nederlandse tijd) haalt GitHub Actions nieuwe data op (`.github/workflows/fetch-data.yml`), slaat die op in `data/` en bouwt daarna de site opnieuw (`.github/workflows/deploy.yml`). Werkt pas zodra de code op GitHub staat (fase 3).
+
+GitHub kan geplande runs soms 5 tot 30 minuten later starten dan gepland; dat is normaal. Omdat GitHub in UTC rekent en Nederland zomer- en wintertijd heeft, start de workflow om 04:00 én 05:00 UTC; alleen de run die op of na 06:00 Nederlandse tijd valt, haalt echt data op.
+
+**Handmatig starten:** GitHub → je repo → tabblad **Actions** → links **fetch-data** → knop **Run workflow** → **Run workflow**.
+
+## Wat als een bron faalt?
+
+Elke bron heeft een eigen script. Faalt er één (bijv. een YouTube-kanaal is offline), dan:
+
+- blijven de andere bronnen gewoon werken;
+- blijft de oude data van die bron staan;
+- zie je de fout op de pagina **Bronnen** (bovenaan: "Status laatste run") en in GitHub → **Actions** → de laatste run → rode stap.
+
+Wat je kunt doen:
+
+1. **Eenmalige fout** (internet, server even down): niets doen, morgen probeert hij het opnieuw. Of start de run handmatig.
+2. **Een kanaal/feed bestaat niet meer:** zet in `config/sources.json` bij die bron `"enabled": false`.
+3. **TrendTrack geeft `insufficient_credits`:** je credits zijn op. Verlaag `dailyMaxAds` in `config/settings.json` of wacht tot je maandtegoed weer aangevuld is.
+4. **TrendTrack geeft `invalid_api_key`:** de key in GitHub Secrets klopt niet (meer). Maak in TrendTrack een nieuwe en vervang het secret `TRENDTRACK_API_KEY`.
+
+## Geheimen (API-keys)
+
+- De TrendTrack-key staat **alleen** in GitHub Secrets (`TRENDTRACK_API_KEY`), nooit in een bestand in de repo.
+- Zonder key draait alles in **mock-modus** (voorbeelddata, kost niets).
+- `.env.example` laat zien welke geheimen er bestaan.

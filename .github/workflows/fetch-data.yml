@@ -1,0 +1,57 @@
+# Haalt elke ochtend om 06:00 (Nederlandse tijd) nieuwe data op en zet die in de repo.
+# Handmatig starten: tabblad Actions → fetch-data → Run workflow.
+name: fetch-data
+
+on:
+  schedule:
+    # GitHub rekent in UTC. 04:00 UTC = 06:00 zomertijd, 05:00 UTC = 06:00 wintertijd.
+    # Het script should-run.ts zorgt dat er maar één van de twee echt draait.
+    - cron: "0 4 * * *"
+    - cron: "0 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-data
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Moet deze run draaien? (06:00 NL)
+        id: gate
+        run: npx tsx scripts/should-run.ts
+
+      - name: Data ophalen (elke bron apart)
+        if: steps.gate.outputs.run == 'true'
+        env:
+          SCHEDULED: ${{ github.event_name == 'schedule' && '1' || '0' }}
+          TRENDTRACK_API_KEY: ${{ secrets.TRENDTRACK_API_KEY }}
+        run: npm run fetch
+
+      - name: Wijzigingen opslaan
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          git config user.name "trendtracker-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "Geen nieuwe data."
+          else
+            git commit -m "data: update $(TZ=Europe/Amsterdam date +%F)"
+            git pull --rebase
+            git push
+          fi

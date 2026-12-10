@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-02",
+  "mode": "mock",
+  "newAdIds": [
+    "mock_0009",
+    "mock_0038",
+    "mock_0045",
+    "mock_0137"
+  ],
+  "activeCount": 133,
+  "requests": 0,
+  "adsFetched": 0,
+  "creditsUsed": 0
+}

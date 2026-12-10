@@ -1,0 +1,36 @@
+{
+  "name": "trendtracker",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Persoonlijke trendtracker voor Meta ads en creative strategy",
+  "scripts": {
+    "dev": "vite --open",
+    "build": "vite build",
+    "preview": "vite preview --open",
+    "typecheck": "tsc --noEmit",
+    "mock": "tsx scripts/mock/generate-mock-data.ts",
+    "fetch": "tsx scripts/run-all.ts",
+    "fetch:youtube": "tsx scripts/fetch-youtube.ts",
+    "fetch:news": "tsx scripts/fetch-news.ts"
+  },
+  "dependencies": {
+    "marked": "^15.0.12",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router-dom": "^7.6.0",
+    "recharts": "^3.11.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.7",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.4",
+    "@types/react-dom": "^19.1.5",
+    "@vitejs/plugin-react": "^4.4.1",
+    "fast-xml-parser": "^5.12.1",
+    "tailwindcss": "^4.1.7",
+    "tsx": "^4.19.4",
+    "typescript": "~5.8.3",
+    "vite": "^6.3.5"
+  }
+}

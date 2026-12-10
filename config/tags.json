@@ -1,0 +1,25 @@
+{
+  "_uitleg": "Trefwoordregels voor automatisch taggen (geen AI). 'keywords' = woorden/zinsdelen (hoofdletters maken niet uit). 'patterns' = optionele regex voor gevorderden. 'scope': 'opening' = alleen de eerste zin (voor hooks), 'full' = hele advertentietekst. Kleur = hex-code.",
+  "hooks": [
+    { "id": "vraag", "name": "Vraag", "color": "#257de0", "scope": "opening", "keywords": ["?"], "patterns": [] },
+    { "id": "statistiek", "name": "Statistiek / getal", "color": "#6a4ce2", "scope": "opening", "keywords": [], "patterns": ["\\d+\\s?%", "\\d{1,3}([.,]\\d{3})+", "\\b\\d+x\\b", "\\b\\d{2,}\\b"] },
+    { "id": "pov", "name": "POV", "color": "#ee7fac", "scope": "opening", "keywords": ["pov:", "pov "], "patterns": [] },
+    { "id": "stop-scrolling", "name": "Stop scrolling", "color": "#ec4647", "scope": "opening", "keywords": ["stop scrolling", "stop met scrollen", "niet doorscrollen", "wait", "wacht even"], "patterns": [] },
+    { "id": "testimonial", "name": "Testimonial / review", "color": "#00b894", "scope": "opening", "keywords": ["review", "⭐", "★", "i was skeptical", "ik was sceptisch", "my honest", "eerlijke mening", "\"i ", "klant", "customer says"], "patterns": [] },
+    { "id": "probleem", "name": "Probleem-uitspraak", "color": "#f47230", "scope": "opening", "keywords": ["tired of", "sick of", "struggling with", "moe van", "genoeg van", "last van", "het probleem", "the problem", "worstel"], "patterns": [] },
+    { "id": "nieuwsgierigheid", "name": "Nieuwsgierigheid", "color": "#f2a600", "scope": "opening", "keywords": ["the secret", "het geheim", "nobody talks about", "niemand vertelt", "this one thing", "dit ene", "you won't believe", "here's why", "dit is waarom", "the truth about"], "patterns": [] },
+    { "id": "vergelijking", "name": "Vergelijking (vs.)", "color": "#008a17", "scope": "opening", "keywords": [" vs ", " vs. ", "versus", "compared to", "vergeleken met"], "patterns": [] },
+    { "id": "us-vs-them", "name": "Us vs. them", "color": "#666666", "scope": "opening", "keywords": ["unlike other", "anders dan andere", "other brands", "andere merken", "big brands", "grote merken", "they don't want you", "ze willen niet dat"], "patterns": [] }
+  ],
+  "angles": [
+    { "id": "pijnpunt", "name": "Pijnpunt", "color": "#ec4647", "scope": "full", "keywords": ["no more", "geen ", "nooit meer", "tired of", "moe van", "frustrat", "annoying", "irritant", "pain", "pijn", "struggle", "last van"], "patterns": [] },
+    { "id": "transformatie", "name": "Transformatie / resultaat", "color": "#00b894", "scope": "full", "keywords": ["results", "resultaat", "before and after", "voor en na", "in 30 days", "in 30 dagen", "transform", "finally", "eindelijk", "glow", "energie", "energy"], "patterns": [] },
+    { "id": "social-proof", "name": "Social proof", "color": "#257de0", "scope": "full", "keywords": ["customers", "klanten", "reviews", "rated", "beoordeeld", "join", "sluit je aan", "bestseller", "sold out", "uitverkocht", "loved by", "favoriet van"], "patterns": ["\\d+[.,]?\\d*\\s?(k|\\+)"] },
+    { "id": "prijs", "name": "Prijs / korting / aanbieding", "color": "#f2a600", "scope": "full", "keywords": ["% off", "korting", "sale", "discount", "free shipping", "gratis verzending", "deal", "aanbieding", "€", "$", "bundle", "2+1"], "patterns": [] },
+    { "id": "urgentie", "name": "Urgentie / schaarste", "color": "#f47230", "scope": "full", "keywords": ["today only", "alleen vandaag", "limited", "beperkt", "last chance", "laatste kans", "ends tonight", "op = op", "while stocks last", "almost gone", "bijna uitverkocht", "nog maar"], "patterns": [] },
+    { "id": "garantie", "name": "Garantie / risk-free trial", "color": "#008a17", "scope": "full", "keywords": ["guarantee", "garantie", "money back", "geld terug", "risk-free", "risicovrij", "free trial", "gratis proberen", "niet goed"], "patterns": [] },
+    { "id": "autoriteit", "name": "Autoriteit / expert", "color": "#6a4ce2", "scope": "full", "keywords": ["expert", "doctor", "arts", "dermatolog", "scientist", "wetenschap", "clinically", "klinisch", "recommended by", "aanbevolen door", "featured in"], "patterns": [] },
+    { "id": "founder", "name": "Founder-story", "color": "#ee7fac", "scope": "full", "keywords": ["i started", "ik begon", "our founder", "onze oprichter", "when i founded", "why we built", "waarom we", "from my kitchen", "vanuit mijn"], "patterns": [] },
+    { "id": "ugc", "name": "UGC", "color": "#9c9c9c", "scope": "full", "keywords": ["ugc", "real customer", "echte klant", "creator", "my routine", "mijn routine", "honest review", "unboxing", "#ad", "get ready with me", "grwm"], "patterns": [] }
+  ]
+}
