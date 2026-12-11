@@ -144,6 +144,17 @@ Wat je kunt doen:
 3. **TrendTrack geeft `insufficient_credits`:** je credits zijn op. Verlaag `dailyMaxAds` in `config/settings.json` of wacht tot je maandtegoed weer aangevuld is.
 4. **TrendTrack geeft `invalid_api_key`:** de key in GitHub Secrets klopt niet (meer). Maak in TrendTrack een nieuwe en vervang het secret `TRENDTRACK_API_KEY`.
 
+## Dashboard: verloop over tijd
+
+Onderaan het **Dashboard** staat het blok **Verloop over tijd**:
+- **Aandeel hook-types of angles per week** (laatste 8 of 12 weken) als gestapelde vlakgrafiek, op basis van de startdatum (`firstSeenAt`) van nieuwe ads. De 5 meest voorkomende types krijgen een vaste kleur, de rest heet "Overig" (gestreept grijs). Een kleur blijft bij hetzelfde type, ook als je filtert.
+- Filter op **groep**: alle merken, eigen projecten + concurrenten, of DTC & e-commerce. Bij wisselen schuift de grafiek vloeiend naar de nieuwe vorm.
+- Beweeg over de grafiek (of tik erop) voor de percentages per week; **Toon als tabel** geeft alle cijfers.
+- **Long-runner race**: de 10 actieve ads die het langst lopen, als balken. De stippellijn is de long-runner-grens (`longRunnerMinDays` in `config/settings.json`). Klik op een balk om de ad te openen.
+- Heb je op je computer of telefoon "minder beweging" aangezet, dan staan de animaties uit.
+
+Nu zijn dit voorbeeld-ads; zodra TrendTrack (of later de Meta Ad Library) gekoppeld is, werkt het vanzelf op echte data.
+
 ## Dagelijkse briefing (Claude)
 
 De briefing op de pagina **Vandaag** wordt geschreven door een geplande taak in Claude (valt onder je abonnement, geen extra kosten in de site).

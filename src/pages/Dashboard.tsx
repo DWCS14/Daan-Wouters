@@ -1,10 +1,13 @@
 import { useMemo, useState } from "react";
 import { Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
-import { ads, settings, tags, type EnrichedAd } from "../lib/data";
+import { ads, adsMode, settings, tags, type EnrichedAd } from "../lib/data";
 import { fmtDate, MEDIA_LABEL } from "../lib/format";
-import { SERIES, useIsDark } from "../lib/theme";
+import { CATEGORICAL, OTHER_GRAY, SERIES, useIsDark } from "../lib/theme";
+import { GROUP_LABEL, inGroup, OTHER, pickSeries, weeklyShares, type Group } from "../lib/weekly";
+import TrendArea from "../components/TrendArea";
+import LongRunnerRace from "../components/LongRunnerRace";
 import type { TagRule } from "../lib/types";
-import { Card, Empty, PageHeader, Segmented } from "../components/ui";
+import { Card, Empty, MockTag, PageHeader, Segmented } from "../components/ui";
 
 const DAY = 86_400_000;
 const FORMATS = ["video", "image", "carousel"] as const;
@@ -64,7 +67,6 @@ export default function Dashboard() {
       hooks: rank(tags.hooks, "hooks"),
       angles: rank(tags.angles, "angles"),
       brands: [...byBrand.entries()].sort((a, b) => b[1] - a[1]).slice(0, 12),
-      longRunners: ads.filter((a) => a.status === "active").sort((a, b) => b.daysRunning - a.daysRunning).slice(0, 10),
       active: ads.filter((a) => a.status === "active").length,
       lrCount: ads.filter((a) => a.status === "active" && a.daysRunning >= settings.longRunnerMinDays).length,
       videoShare: cur.length ? Math.round((cur.filter((a) => a.mediaType === "video").length / cur.length) * 100) : 0,
@@ -136,24 +138,9 @@ export default function Dashboard() {
         <RankCard title="Angles" items={d.angles} total={d.cur.length} />
       </div>
 
-      <div className="mt-6 grid gap-6 lg:grid-cols-2">
-        <Card className="p-5">
-          <h2 className="text-sm font-semibold">Long-runners: langst actieve ads</h2>
-          <ol className="mt-3 divide-y divide-[var(--line)]">
-            {d.longRunners.map((a, i) => (
-              <li key={a.id} className="flex items-center gap-3 py-2 text-sm">
-                <span className="w-5 text-right tabular-nums text-[var(--ink-2)]">{i + 1}</span>
-                <div className="min-w-0 flex-1">
-                  <div className="truncate font-medium">{a.brand}</div>
-                  <div className="truncate text-xs text-[var(--ink-2)]">{a.body}</div>
-                </div>
-                <span className="text-xs text-[var(--ink-2)]">{MEDIA_LABEL[a.mediaType]}</span>
-                <span className="w-16 text-right font-medium tabular-nums">{a.daysRunning} d</span>
-              </li>
-            ))}
-          </ol>
-        </Card>
+      <OverTime />
 
+      <div className="mt-6">
         <Card className="p-5">
           <h2 className="text-sm font-semibold">Nieuwe ads per merk</h2>
           {d.brands.length === 0 ? (
@@ -216,5 +203,123 @@ function RankCard({ title, items, total }: { title: string; items: { id: string;
         </ul>
       )}
     </Card>
+  );
+}
+
+// ---------- verloop over tijd + long-runner race ----------
+function OverTime() {
+  const [kind, setKind] = useState<"hooks" | "angles">("hooks");
+  const [weeks, setWeeks] = useState<8 | 12>(12);
+  const [group, setGroup] = useState<Group>("alle");
+  const [table, setTable] = useState(false);
+  const dark = useIsDark();
+  const pal = dark ? CATEGORICAL.dark : CATEGORICAL.light;
+  const gray = dark ? OTHER_GRAY.dark : OTHER_GRAY.light;
+
+  const rules = kind === "hooks" ? tags.hooks : tags.angles;
+  // series (en dus kleuren) hangen niet af van periode of groep: een kleur blijft bij hetzelfde type
+  const series = useMemo(() => pickSeries(ads, rules, kind), [kind, rules]);
+  const filtered = useMemo(() => ads.filter((a) => inGroup(a, group)), [group]);
+  const rows = useMemo(() => weeklyShares(filtered, series, kind), [filtered, series, kind]);
+  const visibleRows = rows.slice(rows.length - weeks);
+  const total = visibleRows.reduce((n, r) => n + r.n, 0);
+
+  const racers = useMemo(
+    () => filtered.filter((a) => a.status === "active").sort((a, b) => b.daysRunning - a.daysRunning).slice(0, 10),
+    [filtered],
+  );
+  const kindLabel = kind === "hooks" ? "hook-types" : "angles";
+
+  return (
+    <section className="mt-10">
+      <div className="mb-3 flex flex-wrap items-end justify-between gap-3">
+        <h2 className="flex items-center gap-2 text-base font-semibold">Verloop over tijd {adsMode === "mock" && <MockTag />}</h2>
+        <div className="flex flex-wrap items-center gap-2">
+          <Segmented value={kind} onChange={setKind} options={[{ value: "hooks", label: "Hook-types" }, { value: "angles", label: "Angles" }]} />
+          <Segmented value={weeks} onChange={setWeeks} options={[{ value: 8, label: "8 weken" }, { value: 12, label: "12 weken" }]} />
+          <select
+            value={group}
+            onChange={(e) => setGroup(e.target.value as Group)}
+            aria-label="Groep"
+            className="rounded-lg border border-[var(--line)] bg-[var(--surface)] px-2.5 py-2 text-sm"
+          >
+            {(Object.keys(GROUP_LABEL) as Group[]).map((g) => <option key={g} value={g}>{GROUP_LABEL[g]}</option>)}
+          </select>
+        </div>
+      </div>
+
+      <Card className="p-5">
+        <div className="flex flex-wrap items-baseline justify-between gap-2">
+          <h3 className="text-sm font-semibold">Aandeel {kindLabel} in nieuwe ads, per week</h3>
+          <button onClick={() => setTable((v) => !v)} className="text-xs text-[var(--accent)] hover:underline">
+            {table ? "Toon grafiek" : "Toon als tabel"}
+          </button>
+        </div>
+        <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-xs text-[var(--ink-2)]">
+          {series.map((s) => (
+            <span key={s.id} className="flex items-center gap-1.5">
+              <span
+                className="size-2.5 rounded-sm"
+                style={s.id === OTHER ? { background: `repeating-linear-gradient(45deg, ${gray} 0 3px, transparent 3px 5px)` } : { background: pal[s.slot] }}
+              />
+              {s.name}
+            </span>
+          ))}
+        </div>
+
+        {total === 0 ? (
+          <div className="mt-4"><Empty>Geen nieuwe ads in deze periode{group !== "alle" ? " voor deze groep" : ""}.</Empty></div>
+        ) : table ? (
+          <div className="mt-3 overflow-x-auto">
+            <table className="w-full min-w-[32rem] text-xs tabular-nums">
+              <thead>
+                <tr className="text-left text-[var(--ink-2)]">
+                  <th className="py-1.5 pr-3 font-medium">Week</th>
+                  <th className="py-1.5 pr-3 text-right font-medium">Ads</th>
+                  {series.map((s) => <th key={s.id} className="py-1.5 pr-3 text-right font-medium">{s.name}</th>)}
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-[var(--line)]">
+                {visibleRows.map((r) => (
+                  <tr key={r.label}>
+                    <td className="py-1.5 pr-3">{r.label}</td>
+                    <td className="py-1.5 pr-3 text-right">{r.n}</td>
+                    {r.shares.map((v, i) => <td key={i} className="py-1.5 pr-3 text-right">{r.tagged ? `${Math.round(v * 100)}%` : "–"}</td>)}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        ) : (
+          <div className="mt-3">
+            <TrendArea
+              rows={rows}
+              series={series}
+              weeks={weeks}
+              ariaLabel={`Aandeel ${kindLabel} per week over de laatste ${weeks} weken, ${GROUP_LABEL[group]}. Gebruik "Toon als tabel" voor de cijfers.`}
+            />
+          </div>
+        )}
+        <p className="mt-2 text-xs text-[var(--ink-2)]">
+          Op basis van de startdatum (firstSeenAt) van {total} nieuwe ads. Een ad met meerdere {kindLabel} telt verdeeld mee; ads zonder herkend type tellen niet mee.
+          De {series.filter((s) => s.id !== OTHER).length} meest voorkomende {kindLabel} hebben een eigen kleur, de rest valt onder "Overig".
+          {total > 0 && total < 40 && <strong className="font-medium text-[var(--ink)]"> Let op: weinig ads in deze selectie, dus de percentages schommelen sterk per week.</strong>}
+        </p>
+      </Card>
+
+      <Card className="mt-6 p-5">
+        <div className="mb-3 flex flex-wrap items-baseline justify-between gap-2">
+          <h3 className="text-sm font-semibold">Long-runner race: top 10 actieve ads op dagen actief</h3>
+          <span className="flex items-center gap-1.5 text-xs text-[var(--ink-2)]">
+            <span className="inline-block h-3 border-l border-dashed border-[var(--ink-2)]" /> grens long-runner ({settings.longRunnerMinDays} dagen)
+          </span>
+        </div>
+        {racers.length ? (
+          <LongRunnerRace list={racers} threshold={settings.longRunnerMinDays} />
+        ) : (
+          <Empty>Geen actieve ads{group !== "alle" ? " voor deze groep" : ""}.</Empty>
+        )}
+      </Card>
+    </section>
   );
 }
