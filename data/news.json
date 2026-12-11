@@ -1,7 +1,47 @@
 {
-  "updatedAt": "2026-12-10T16:00:27.008Z",
+  "updatedAt": "2026-12-11T05:24:36.262Z",
   "mode": "live",
   "items": [
+    {
+      "id": "f7d99801bb22",
+      "source": "Common Thread Collective",
+      "title": "Google Just Updated Gemini in Chrome to Auto-Apply Skills in Your Browser. Here Is What Every Ecommerce Brand Must Do Now.",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/google-just-updated-gemini-in-chrome-to-auto-apply-skills-in-your-browser-here-is-what-every-ecommerce-brand-must-do-now",
+      "publishedAt": "2026-12-11T02:10:35.000Z",
+      "summary": "On December 10, 2026, Google announced three major updates to Gemini in Chrome, including the ability for Gemini to automatically apply saved skills without being asked. For ecommerce brands using Chrome-based workflows, this means your team's style guides, ad checklists, and pr…"
+    },
+    {
+      "id": "e98a7b56d054",
+      "source": "Common Thread Collective",
+      "title": "Cloudflare Is Sharing Your Store's Page Data with AI Search Services by Default on January 15. Here Is What Every Ecommerce Brand Must Do Now.",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/cloudflare-is-sharing-your-stores-page-data-with-ai-search-services-by-default-on-january-15-here-is-what-every-ecommerce-brand-must-do-now",
+      "publishedAt": "2026-12-10T21:05:55.000Z",
+      "summary": "On December 10, 2026, Cloudflare announced it will share page metadata with AI search services by default for every site on its network starting January 15, 2027. Here is what ecommerce brands must decide before that date. More"
+    },
+    {
+      "id": "28740723f644",
+      "source": "Common Thread Collective",
+      "title": "Google's November Core Update Hit Scaled and Commodity Content Hardest. What Should Every Ecommerce Brand Do Now?",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/googles-november-core-update-hit-scaled-and-commodity-content-hardest-what-should-every-ecommerce-brand-do-now",
+      "publishedAt": "2026-12-10T16:09:51.000Z",
+      "summary": "On December 10, 2026, SEO analyst Marie Haynes published analysis of 30-plus sites impacted by Google's November 2026 Core Update, revealing that commodity content lost significant traffic while utility-focused core service pages held or gained rankings. More"
+    },
+    {
+      "id": "4a8593634726",
+      "source": "Common Thread Collective",
+      "title": "Google's Year in Search 2026 Reveals a 5-Year Query Growth High. What Should Every Ecommerce Brand Do Now?",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/googles-year-in-search-2026-reveals-a-5-year-query-growth-high-what-should-every-ecommerce-brand-do-now",
+      "publishedAt": "2026-12-10T16:09:51.000Z",
+      "summary": "On December 10, 2026, Google published its annual Year in Search data, revealing that Search queries grew at their fastest year-over-year rate in five years. AI Mode queries are now twice as long as traditional queries, and long shopping queries have more than doubled. More"
+    },
+    {
+      "id": "76274f19c82a",
+      "source": "Meta Newsroom",
+      "title": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
+      "url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
+      "publishedAt": "2026-12-10T16:00:49.000Z",
+      "summary": "Muse for Small Business launches in Australia today bringing connected business tools and Meta activity together to help owners get work done. The post Less busywork, more room to grow: Muse for Small Business launches in Australia appeared first on Meta Newsroom ."
+    },
     {
       "id": "1ac992bfbae9",
       "source": "Common Thread Collective",
@@ -40,7 +80,7 @@
       "title": "Threads simplifies Q&A sessions",
       "url": "https://www.socialmediatoday.com/news/threads-simplifies-qa-sessions/876913/",
       "publishedAt": "2026-12-10T00:34:19.000Z",
-      "summary": "Users can type &ldquo;ask me anything&rdquo; in the app’s post composer to automatically turn the post into an interactive format of side-scrolling queries."
+      "summary": "The app now lets users type &ldquo;ask me anything&rdquo; to automatically turn their post into an interactive format of side-scrolling queries."
     },
     {
       "id": "6e509f1455c7",
@@ -56,7 +96,7 @@
       "title": "Meta launches new initiatives to combat scam activity",
       "url": "https://www.socialmediatoday.com/news/meta-launches-new-initiatives-to-combat-scam-activity/876890/",
       "publishedAt": "2026-12-09T21:17:06.000Z",
-      "summary": "The platform introduced sextortion alerts for parents who manage kids’ accounts and posted guides to help older users avoid being taken advantage of."
+      "summary": "The platform introduced new sextortion alerts for parents who manage kids’ accounts and posted guides to help older users avoid being taken advantage of."
     },
     {
       "id": "cd1470fab05e",
