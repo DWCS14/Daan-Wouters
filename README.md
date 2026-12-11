@@ -33,7 +33,7 @@ Handige opdrachten (in de terminal, in deze map):
 | Opdracht | Wat het doet |
 |---|---|
 | `npm run fetch` | Alle bronnen nu ophalen (zelfde als de dagelijkse run) |
-| `npm run fetch:youtube` / `npm run fetch:news` | Eén bron ophalen |
+| `npm run fetch:youtube` / `npm run fetch:news` / `npm run fetch:meta` | Eén bron ophalen |
 | `npm run mock` | Voorbeelddata opnieuw maken (overschrijft nooit echte data) |
 | `npm run sync-forms` | Keuzelijsten in de GitHub-formulieren bijwerken uit tags.json en watchlist.json |
 
@@ -289,8 +289,38 @@ Kosten: 1 credit per rij voor brandtrackers en top-ads, 1,5 per ad uit de zoekop
 
 **Merk koppelen:** na de eerste run staan je brandtrackers met hun ID op de pagina **Bronnen**. Kopieer de ID naar `trendtrackBrandtrackerId` bij het merk in `config/watchlist.json`.
 
+## Meta Ad Library (voorbereid, staat uit)
+
+Naast TrendTrack kan de site ads rechtstreeks uit de **Meta Ad Library API** halen (gratis). Het script `scripts/fetch-meta-adlib.ts` staat klaar en draait mee in de dagelijkse run, maar doet niets zolang er geen token is én `dailyRunEnabled` uit staat.
+
+**Stappen zodra je Meta-identiteitsverificatie rond is**
+1. **App maken:** ga naar https://developers.facebook.com → *Mijn apps* → *App maken*. Kies het type "Overig"/"Zakelijk" en geef hem een naam (bijv. "Trendtracker").
+2. **Token maken:** open de *Graph API Explorer* (https://developers.facebook.com/tools/explorer), kies rechtsboven je app en klik op **Generate Access Token**. Dit is een kort geldig token (ongeveer 1 à 2 uur).
+3. **Langer geldig maken:** plak het token in de *Access Token Debugger* (https://developers.facebook.com/tools/debug/accesstoken) en klik onderaan op **Extend Access Token**. Kopieer het nieuwe token: dat is ca. **60 dagen** geldig.
+4. **Als secret opslaan:** GitHub → je repo → *Settings* → *Secrets and variables* → *Actions* → **New repository secret**. Name: `META_ADLIB_TOKEN`, Secret: het token. Zet het token nergens anders neer (niet in code, niet in een bericht).
+5. **Page-ID's invullen:** de API zoekt per merk op `facebookPageId` in `config/watchlist.json`. Die vind je in de Ad Library-link van het merk (`view_all_page_id=...`). Merken zonder ID worden overgeslagen.
+6. **Kleine test:** *Actions* → **meta-adlib-test** → *Run workflow*. Dat haalt 3 ads van één merk op en zet ze in `data/meta-adlib/test-result.json`. Je echte ads-data blijft ongemoeid. Op de pagina **Bronnen** zie je de status en tot wanneer het token geldig is.
+7. **Aanzetten:** zet in `config/settings.json` bij `metaAdLibrary` de waarde `"dailyRunEnabled": true`. Vanaf de volgende ochtend worden de ads opgehaald; de voorbeeld-ads verdwijnen bij de eerste echte run.
+
+**Instellingen** (`config/settings.json` → `metaAdLibrary`)
+
+| Instelling | Betekenis |
+|---|---|
+| `dailyRunEnabled` | `false` = niets ophalen (alleen de vervaldatum van het token wordt gecheckt) |
+| `maxAdsPerBrand` | maximaal aantal ads per merk per run |
+| `countries` | EU-landen waar de ad bereik had (standaard alle 27) |
+| `activeStatus` | `ALL`, `ACTIVE` of `INACTIVE` |
+| `apiVersion` | Graph API-versie; verhogen als Meta een oude versie uitfaseert |
+
+**Token vernieuwen:** het long-lived token verloopt na ca. 60 dagen. De pagina **Bronnen** waarschuwt 7 dagen van tevoren (en laat zien wanneer hij verlopen is). Herhaal dan stap 2–4 en overschrijf de secret.
+
+**Goed om te weten**
+- Het token wordt nooit opgeslagen of gelogd. Het veld `ad_snapshot_url` bevat het token en wordt daarom direct weggegooid; de site linkt naar `https://www.facebook.com/ads/library/?id=<ad-id>`.
+- `reach` is `eu_total_reach`: het bereik in de EU (alleen bekend voor ads die in de EU liepen).
+- De API geeft **geen format en geen afbeelding** terug. Ads uit de Ad Library tellen dus wel mee voor hook-types, angles, long-runners en nieuwe ads, maar niet in de grafiek per format.
+
 ## Geheimen (API-keys)
 
-- De TrendTrack-key staat **alleen** in GitHub Secrets (`TRENDTRACK_API_KEY`), nooit in een bestand in de repo.
+- De TrendTrack-key en het Meta-token staan **alleen** in GitHub Secrets (`TRENDTRACK_API_KEY`, `META_ADLIB_TOKEN`), nooit in een bestand in de repo.
 - Zonder key draait alles in **mock-modus** (voorbeelddata, kost niets).
 - `.env.example` laat zien welke geheimen er bestaan.

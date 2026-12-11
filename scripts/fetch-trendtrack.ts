@@ -255,7 +255,7 @@ async function main() {
       if (h?.mode === "mock") unlinkSync(path(`data/ads/history/${f}`));
     }
   }
-  const byId = new Map((firstLive ? [] : old.ads).map((a) => [a.id, a]));
+  const byId = new Map((firstLive ? [] : old.ads.filter((a) => !a.mock)).map((a) => [a.id, a]));
   const newIds: string[] = [];
   for (const a of fetched) {
     const prev = byId.get(a.id);

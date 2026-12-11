@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
-import { brandtrackers, githubUrl, meta, sources, tags, watchlist } from "../lib/data";
-import { fmtDateTime } from "../lib/format";
+import { brandtrackers, githubUrl, meta, settings, sources, tags, watchlist } from "../lib/data";
+import { fmtDate, fmtDateTime } from "../lib/format";
 import { Card, ExtLink, PageHeader, Section } from "../components/ui";
 
 function EditLink({ file }: { file: string }) {
@@ -10,6 +10,46 @@ function EditLink({ file }: { file: string }) {
 
 function Row({ children, off }: { children: ReactNode; off?: boolean }) {
   return <li className={`flex flex-wrap items-center justify-between gap-2 px-4 py-2 text-sm ${off ? "opacity-50" : ""}`}>{children}</li>;
+}
+
+const SOURCE_LABEL: Record<string, string> = { youtube: "YouTube", news: "Nieuws", trendtrack: "TrendTrack", metaAdLibrary: "Meta Ad Library" };
+
+function MetaAdLibraryCard() {
+  const cfg = settings.metaAdLibrary;
+  const st = meta?.sources.metaAdLibrary;
+  const info = meta?.metaAdLibrary;
+  const linked = Boolean(st && st.status !== "mock");
+  const pages = watchlist.groups.flatMap((g) => g.brands.flatMap((b) => [b, ...(b.concurrenten ?? [])])).filter((b) => /^\d+$/.test(b.facebookPageId ?? "")).length;
+  const exp = info?.tokenExpiresAt ? new Date(info.tokenExpiresAt) : null;
+  const daysLeft = exp ? Math.floor((exp.getTime() - Date.now()) / 86_400_000) : null;
+
+  let tokenNote: ReactNode;
+  if (!linked) {
+    tokenNote = <>Nog geen token. Een long-lived token verloopt na ca. 60 dagen; deze pagina waarschuwt zodra het bijna zover is.</>;
+  } else if (exp && daysLeft != null && daysLeft < 0) {
+    tokenNote = <strong className="text-red-700 dark:text-red-400">⚠️ Token is verlopen op {fmtDate(exp.toISOString())}. Maak een nieuw token en zet het in de secret META_ADLIB_TOKEN (zie README).</strong>;
+  } else if (exp && daysLeft != null && daysLeft <= 7) {
+    tokenNote = <strong className="text-amber-700 dark:text-amber-400">⚠️ Token verloopt over {daysLeft} {daysLeft === 1 ? "dag" : "dagen"} ({fmtDate(exp.toISOString())}). Vernieuw het en werk de secret META_ADLIB_TOKEN bij (zie README).</strong>;
+  } else if (exp) {
+    tokenNote = <>Token geldig tot {fmtDate(exp.toISOString())} (nog {daysLeft} dagen). Je krijgt hier 7 dagen van tevoren een waarschuwing.</>;
+  } else {
+    tokenNote = <>Vervaldatum van het token is niet bekend. Vernieuw een long-lived token voor de zekerheid ca. elke 60 dagen.</>;
+  }
+
+  return (
+    <Card className="mt-4 p-4">
+      <div className="flex flex-wrap items-baseline justify-between gap-2">
+        <h2 className="text-sm font-semibold">Meta Ad Library</h2>
+        <span className="text-xs text-[var(--ink-2)]">{st ? (STATUS[st.status] ?? st.status) : "🧪 nog niet gekoppeld"}{st?.message ? ` – ${st.message}` : ""}</span>
+      </div>
+      <ul className="mt-2 space-y-1 text-xs text-[var(--ink-2)]">
+        <li>Dagelijks ophalen: <span className="text-[var(--ink)]">{cfg?.dailyRunEnabled ? "aan" : "uit"}</span> · max {cfg?.maxAdsPerBrand ?? "–"} ads per merk · {cfg?.countries.length ?? 0} EU-landen · status {cfg?.activeStatus ?? "–"}</li>
+        <li>Merken met een <code>facebookPageId</code>: <span className="text-[var(--ink)]">{pages}</span>{pages === 0 && " – vul die in, in config/watchlist.json, anders wordt er niets opgehaald"}</li>
+        {info?.mode === "live" && <li>Laatste run: {info.adsFetched} ads van {info.brands} merken · {info.requests} requests</li>}
+        <li>{tokenNote}</li>
+      </ul>
+    </Card>
+  );
 }
 
 const STATUS: Record<string, string> = { ok: "✅ ok", error: "⚠️ fout", mock: "🧪 voorbeelddata", skipped: "⏭️ overgeslagen" };
@@ -25,7 +65,7 @@ export default function Sources() {
           <ul className="grid gap-2 text-sm sm:grid-cols-3">
             {Object.entries(meta.sources).map(([k, s]) => (
               <li key={k} className="rounded-lg bg-[var(--surface-2)] px-3 py-2">
-                <div className="font-medium capitalize">{k}</div>
+                <div className="font-medium">{SOURCE_LABEL[k] ?? k}</div>
                 <div className="text-xs text-[var(--ink-2)]">{STATUS[s.status] ?? s.status}{s.message ? ` – ${s.message}` : ""}</div>
               </li>
             ))}
@@ -36,6 +76,8 @@ export default function Sources() {
           </p>
         </Card>
       )}
+
+      <MetaAdLibraryCard />
 
       <Section title={`YouTube-kanalen (${sources.youtube.length})`} action={<EditLink file="config/sources.json" />}>
         <Card><ul className="divide-y divide-[var(--line)]">

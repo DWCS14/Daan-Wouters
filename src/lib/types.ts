@@ -2,7 +2,7 @@
 
 export type MediaType = "video" | "image" | "carousel" | "unknown";
 export type AdStatus = "active" | "inactive" | "unknown";
-export type AdSource = "brandtracker" | "workspace" | "query" | "mock";
+export type AdSource = "brandtracker" | "workspace" | "query" | "meta-adlib" | "mock";
 
 /** Eén advertentie zoals wij hem opslaan in data/ads/ads.json (genormaliseerd uit TrendTrack). */
 export interface Ad {
@@ -152,6 +152,16 @@ export interface MetaFile {
     creditsRemaining: number | null;
     dailyMaxAds: number;
   };
+  metaAdLibrary?: {
+    mode: "mock" | "live";
+    date: string;
+    requests: number;
+    adsFetched: number;
+    brands: number;
+    tokenExpiresAt: string | null; // ISO; null = verloopt niet of onbekend
+    dataAccessExpiresAt: string | null;
+    tokenCheckedAt: string | null;
+  };
 }
 
 // ---------- config ----------
@@ -211,6 +221,13 @@ export interface SettingsConfig {
     perBrandtrackerLimit: number;
     workspaceTopAdsLimit: number;
     query: { enabled: boolean; limit: number; minDaysRunning: number; sortBy: string; search: string[] };
+  };
+  metaAdLibrary?: {
+    apiVersion: string;
+    dailyRunEnabled: boolean;
+    maxAdsPerBrand: number;
+    activeStatus: "ALL" | "ACTIVE" | "INACTIVE";
+    countries: string[];
   };
   longRunnerMinDays: number;
   newAdsWindowDays: number;

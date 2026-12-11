@@ -1,0 +1,44 @@
+# Kleine test van de Meta Ad Library-koppeling (gratis): 1 merk, max 3 ads.
+# Schrijft alleen data/meta-adlib/test-result.json en data/meta.json (tokenstatus); je ads-data blijft ongemoeid.
+# Starten: tabblad Actions → meta-adlib-test → Run workflow.
+name: meta-adlib-test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      - name: Kleine test
+        env:
+          META_ADLIB_TOKEN: ${{ secrets.META_ADLIB_TOKEN }}
+        run: |
+          if [ -z "$META_ADLIB_TOKEN" ]; then
+            echo "::error::Geen secret META_ADLIB_TOKEN gevonden. Voeg die eerst toe (zie README)."
+            exit 1
+          fi
+          npx tsx scripts/fetch-meta-adlib.ts --test
+
+      - name: Resultaat opslaan
+        if: always()
+        run: |
+          git config user.name "trendtracker-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/meta-adlib/ data/meta.json || true
+          if ! git diff --cached --quiet; then
+            git commit -m "meta-adlib: testresultaat"
+            git pull --rebase
+            git push
+          fi

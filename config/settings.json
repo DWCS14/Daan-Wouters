@@ -25,6 +25,42 @@
     },
     "_uitleg": "Credits zijn beperkt. Kosten per rij: 1 credit voor brandtrackers (lijst en top-ads) en workspace top-ads, 1,5 credit voor /ads/query. dailyMaxAds = harde bovengrens aan opgehaalde rijen per dag. dailyRunEnabled = false: de dagelijkse run slaat TrendTrack over. refreshDays: een brandtracker zonder nieuwe ads wordt toch elke zoveel dagen ververst."
   },
+  "metaAdLibrary": {
+    "apiVersion": "v23.0",
+    "dailyRunEnabled": false,
+    "maxAdsPerBrand": 25,
+    "activeStatus": "ALL",
+    "countries": [
+      "NL",
+      "BE",
+      "DE",
+      "FR",
+      "AT",
+      "BG",
+      "HR",
+      "CY",
+      "CZ",
+      "DK",
+      "EE",
+      "FI",
+      "GR",
+      "HU",
+      "IE",
+      "IT",
+      "LV",
+      "LT",
+      "LU",
+      "MT",
+      "PL",
+      "PT",
+      "RO",
+      "SK",
+      "SI",
+      "ES",
+      "SE"
+    ],
+    "_uitleg": "Meta Ad Library API (gratis, wel identiteitsverificatie nodig). Token alleen als GitHub Secret META_ADLIB_TOKEN. dailyRunEnabled = false: de dagelijkse run haalt niets op (alleen de vervaldatum van het token wordt gecontroleerd). Er worden alleen merken opgehaald met een facebookPageId in config/watchlist.json. maxAdsPerBrand = maximaal aantal ads per merk per run. countries = EU-landen waar de ad bereik had. activeStatus: ALL, ACTIVE of INACTIVE. apiVersion: Graph API-versie; verhoog die als Meta een oude versie uitfaseert."
+  },
   "longRunnerMinDays": 30,
   "newAdsWindowDays": 1
 }

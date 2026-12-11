@@ -302,7 +302,7 @@ function OverTime() {
         )}
         <p className="mt-2 text-xs text-[var(--ink-2)]">
           Op basis van de startdatum (firstSeenAt) van {total} nieuwe ads. Een ad met meerdere {kindLabel} telt verdeeld mee; ads zonder herkend type tellen niet mee.
-          De {series.filter((s) => s.id !== OTHER).length} meest voorkomende {kindLabel} hebben een eigen kleur, de rest valt onder "Overig".
+          {series.some((s) => s.id !== OTHER) && <>De {series.filter((s) => s.id !== OTHER).length} meest voorkomende {kindLabel} hebben een eigen kleur, de rest valt onder "Overig".</>}
           {total > 0 && total < 40 && <strong className="font-medium text-[var(--ink)]"> Let op: weinig ads in deze selectie, dus de percentages schommelen sterk per week.</strong>}
         </p>
       </Card>

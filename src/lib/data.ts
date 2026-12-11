@@ -155,7 +155,7 @@ export function mentionsOf(needle: string): { date: string; text: string }[] {
 
 // ---------- algemeen ----------
 export const mockParts = [
-  adsFile.mode === "mock" && "ads (TrendTrack)",
+  adsFile.mode === "mock" && "ads (TrendTrack / Meta Ad Library nog niet gekoppeld)",
   youtube.mode === "mock" && "YouTube",
   news.mode === "mock" && "nieuws",
   swipe.items.some((s) => s.mock) && "swipe file",

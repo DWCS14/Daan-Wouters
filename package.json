@@ -14,6 +14,7 @@
     "fetch:youtube": "tsx scripts/fetch-youtube.ts",
     "fetch:news": "tsx scripts/fetch-news.ts",
     "fetch:trendtrack": "tsx scripts/fetch-trendtrack.ts",
+    "fetch:meta": "tsx scripts/fetch-meta-adlib.ts",
     "sync-forms": "tsx scripts/sync-forms.ts"
   },
   "dependencies": {

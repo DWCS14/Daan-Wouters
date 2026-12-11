@@ -8,6 +8,7 @@ const SCRIPTS = [
   { name: "YouTube", file: "scripts/fetch-youtube.ts" },
   { name: "Nieuws", file: "scripts/fetch-news.ts" },
   { name: "TrendTrack", file: "scripts/fetch-trendtrack.ts" },
+  { name: "Meta Ad Library", file: "scripts/fetch-meta-adlib.ts" },
 ];
 
 const tsxCli = path("node_modules", "tsx", "dist", "cli.mjs");

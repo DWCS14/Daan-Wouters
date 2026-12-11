@@ -40,6 +40,7 @@ jobs:
         env:
           SCHEDULED: ${{ github.event_name == 'schedule' && '1' || '0' }}
           TRENDTRACK_API_KEY: ${{ secrets.TRENDTRACK_API_KEY }}
+          META_ADLIB_TOKEN: ${{ secrets.META_ADLIB_TOKEN }}
         run: npm run fetch
 
       - name: Wijzigingen opslaan
