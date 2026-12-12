@@ -1,7 +1,97 @@
 {
-  "updatedAt": "2026-12-11T05:24:34.330Z",
+  "updatedAt": "2026-12-12T05:08:27.695Z",
   "mode": "live",
   "videos": [
+    {
+      "id": "vhorCNN-FCc",
+      "channelName": "Mark Builds Brands",
+      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
+      "favorite": false,
+      "title": "why i switched from CBO to ABO for my creative testing",
+      "url": "https://www.youtube.com/shorts/vhorCNN-FCc",
+      "thumbnailUrl": "https://i3.ytimg.com/vi/vhorCNN-FCc/hqdefault.jpg",
+      "publishedAt": "2026-12-12T04:00:14.000Z"
+    },
+    {
+      "id": "UDA2Tz-61bk",
+      "channelName": "David Perell",
+      "channelId": "UC0a_pO439rhcyHBZq3AKdrw",
+      "favorite": false,
+      "title": "Read 10 Pages A Week - Yiyun Li",
+      "url": "https://www.youtube.com/shorts/UDA2Tz-61bk",
+      "thumbnailUrl": "https://i2.ytimg.com/vi/UDA2Tz-61bk/hqdefault.jpg",
+      "publishedAt": "2026-12-12T01:14:30.000Z"
+    },
+    {
+      "id": "OfE-cibNmCQ",
+      "channelName": "Alex Hormozi",
+      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "favorite": false,
+      "title": "Do these four walls work without you?",
+      "url": "https://www.youtube.com/shorts/OfE-cibNmCQ",
+      "thumbnailUrl": "https://i4.ytimg.com/vi/OfE-cibNmCQ/hqdefault.jpg",
+      "publishedAt": "2026-12-12T00:24:35.000Z"
+    },
+    {
+      "id": "-IoOdFVFICk",
+      "channelName": "Mark Builds Brands",
+      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
+      "favorite": false,
+      "title": "how to stay broke",
+      "url": "https://www.youtube.com/shorts/-IoOdFVFICk",
+      "thumbnailUrl": "https://i2.ytimg.com/vi/-IoOdFVFICk/hqdefault.jpg",
+      "publishedAt": "2026-12-11T23:15:24.000Z"
+    },
+    {
+      "id": "Nx_3fwzxqrY",
+      "channelName": "Mark Builds Brands",
+      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
+      "favorite": false,
+      "title": "the guys who win in ecom all have this 1 thing in common",
+      "url": "https://www.youtube.com/shorts/Nx_3fwzxqrY",
+      "thumbnailUrl": "https://i3.ytimg.com/vi/Nx_3fwzxqrY/hqdefault.jpg",
+      "publishedAt": "2026-12-11T21:00:22.000Z"
+    },
+    {
+      "id": "4VNzxy5Bqio",
+      "channelName": "Alex Hormozi",
+      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "favorite": false,
+      "title": "Sell the solution, then solve the problem as fast as you can.",
+      "url": "https://www.youtube.com/shorts/4VNzxy5Bqio",
+      "thumbnailUrl": "https://i1.ytimg.com/vi/4VNzxy5Bqio/hqdefault.jpg",
+      "publishedAt": "2026-12-11T16:24:42.000Z"
+    },
+    {
+      "id": "jQmLNntnB3k",
+      "channelName": "Dara Denney",
+      "channelId": "UCFF55suuW0LjzXEnzDTNCnA",
+      "favorite": false,
+      "title": "Launching your new ads with @claude is SO EASY!",
+      "url": "https://www.youtube.com/shorts/jQmLNntnB3k",
+      "thumbnailUrl": "https://i3.ytimg.com/vi/jQmLNntnB3k/hqdefault.jpg",
+      "publishedAt": "2026-12-11T15:45:14.000Z"
+    },
+    {
+      "id": "tsuyaGYAbwk",
+      "channelName": "Tiana Asperjan",
+      "channelId": "UCMGOWVTVf-Ifmqo2o-xhlaw",
+      "favorite": true,
+      "title": "Meta Ads That Convert: 16 Emotional Triggers That Make People Buy",
+      "url": "https://www.youtube.com/watch?v=tsuyaGYAbwk",
+      "thumbnailUrl": "https://i1.ytimg.com/vi/tsuyaGYAbwk/hqdefault.jpg",
+      "publishedAt": "2026-12-11T13:08:32.000Z"
+    },
+    {
+      "id": "-O2RK8yWd-k",
+      "channelName": "Alex Hormozi",
+      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "favorite": false,
+      "title": "I’ll send you our scaling roadmap just comment “map” to see at what level you need help scaling your",
+      "url": "https://www.youtube.com/shorts/-O2RK8yWd-k",
+      "thumbnailUrl": "https://i2.ytimg.com/vi/-O2RK8yWd-k/hqdefault.jpg",
+      "publishedAt": "2026-12-11T08:24:32.000Z"
+    },
     {
       "id": "LMBht6K8Esw",
       "channelName": "Mark Builds Brands",
@@ -323,16 +413,6 @@
       "publishedAt": "2026-12-08T00:53:19.000Z"
     },
     {
-      "id": "svclHaJ-eLI",
-      "channelName": "Mark Builds Brands",
-      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
-      "favorite": false,
-      "title": "Is dropshipping dead?",
-      "url": "https://www.youtube.com/shorts/svclHaJ-eLI",
-      "thumbnailUrl": "https://i4.ytimg.com/vi/svclHaJ-eLI/hqdefault.jpg",
-      "publishedAt": "2026-12-08T00:30:17.000Z"
-    },
-    {
       "id": "6h8m7BmoHiE",
       "channelName": "Alex Hormozi",
       "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
@@ -341,16 +421,6 @@
       "url": "https://www.youtube.com/shorts/6h8m7BmoHiE",
       "thumbnailUrl": "https://i3.ytimg.com/vi/6h8m7BmoHiE/hqdefault.jpg",
       "publishedAt": "2026-12-08T00:24:37.000Z"
-    },
-    {
-      "id": "3V7yLLYUwE0",
-      "channelName": "Mark Builds Brands",
-      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
-      "favorite": false,
-      "title": "Best AI website builder for your store",
-      "url": "https://www.youtube.com/shorts/3V7yLLYUwE0",
-      "thumbnailUrl": "https://i4.ytimg.com/vi/3V7yLLYUwE0/hqdefault.jpg",
-      "publishedAt": "2026-12-07T22:53:34.000Z"
     },
     {
       "id": "h19diIw8Le0",
@@ -423,16 +493,6 @@
       "publishedAt": "2026-12-06T20:00:23.000Z"
     },
     {
-      "id": "UOLv6nWmvVc",
-      "channelName": "Alex Hormozi",
-      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "favorite": false,
-      "title": "You cannot have it all. You have to make trades.",
-      "url": "https://www.youtube.com/shorts/UOLv6nWmvVc",
-      "thumbnailUrl": "https://i2.ytimg.com/vi/UOLv6nWmvVc/hqdefault.jpg",
-      "publishedAt": "2026-12-06T16:24:41.000Z"
-    },
-    {
       "id": "TCzx_YhxN5w",
       "channelName": "Fraser Cottrell",
       "channelId": "UC8xkoDqgLjJq_lfi2DBfAQA",
@@ -461,36 +521,6 @@
       "url": "https://www.youtube.com/shorts/SK-qOLYkEqM",
       "thumbnailUrl": "https://i4.ytimg.com/vi/SK-qOLYkEqM/hqdefault.jpg",
       "publishedAt": "2026-12-06T12:30:01.000Z"
-    },
-    {
-      "id": "o-hKd8TCnOE",
-      "channelName": "Alex Hormozi",
-      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "favorite": false,
-      "title": "Do only one thing + do it for a very long time = getting whatever you want",
-      "url": "https://www.youtube.com/shorts/o-hKd8TCnOE",
-      "thumbnailUrl": "https://i4.ytimg.com/vi/o-hKd8TCnOE/hqdefault.jpg",
-      "publishedAt": "2026-12-06T08:24:51.000Z"
-    },
-    {
-      "id": "JCAE0QnLt9U",
-      "channelName": "Mark Builds Brands",
-      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
-      "favorite": false,
-      "title": "how to scale from $1k to $10k a day",
-      "url": "https://www.youtube.com/shorts/JCAE0QnLt9U",
-      "thumbnailUrl": "https://i3.ytimg.com/vi/JCAE0QnLt9U/hqdefault.jpg",
-      "publishedAt": "2026-12-06T03:45:14.000Z"
-    },
-    {
-      "id": "whrC1TA46Ok",
-      "channelName": "Alex Hormozi",
-      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "favorite": false,
-      "title": "Diminishing returns are still returns.",
-      "url": "https://www.youtube.com/shorts/whrC1TA46Ok",
-      "thumbnailUrl": "https://i4.ytimg.com/vi/whrC1TA46Ok/hqdefault.jpg",
-      "publishedAt": "2026-12-06T00:24:31.000Z"
     },
     {
       "id": "DeVFlcxA2MU",
@@ -833,16 +863,6 @@
       "publishedAt": "2026-11-24T14:00:31.000Z"
     },
     {
-      "id": "YkMPCiTaqF8",
-      "channelName": "David Perell",
-      "channelId": "UC0a_pO439rhcyHBZq3AKdrw",
-      "favorite": false,
-      "title": "Brainstorming Meetings Don't Work - Wright Thompson",
-      "url": "https://www.youtube.com/shorts/YkMPCiTaqF8",
-      "thumbnailUrl": "https://i2.ytimg.com/vi/YkMPCiTaqF8/hqdefault.jpg",
-      "publishedAt": "2026-11-24T00:00:39.000Z"
-    },
-    {
       "id": "2VZecAh6dbQ",
       "channelName": "Spencer Pawliw",
       "channelId": "UCy1GQUIGW4ukubK7drCIwDQ",
@@ -1163,16 +1183,6 @@
       "publishedAt": "2026-11-08T18:03:10.000Z"
     },
     {
-      "id": "lbLUlP0tN1c",
-      "channelName": "Dara Denney",
-      "channelId": "UCFF55suuW0LjzXEnzDTNCnA",
-      "favorite": false,
-      "title": "I Ran Black Friday for 9-Figure Brands. Here’s the Playbook",
-      "url": "https://www.youtube.com/watch?v=lbLUlP0tN1c",
-      "thumbnailUrl": "https://i1.ytimg.com/vi/lbLUlP0tN1c/hqdefault.jpg",
-      "publishedAt": "2026-11-07T15:30:29.000Z"
-    },
-    {
       "id": "ESPEDRXoEfc",
       "channelName": "Fraser Cottrell",
       "channelId": "UC8xkoDqgLjJq_lfi2DBfAQA",
@@ -1421,16 +1431,6 @@
       "url": "https://www.youtube.com/shorts/WKvZdVcBwzg",
       "thumbnailUrl": "https://i4.ytimg.com/vi/WKvZdVcBwzg/hqdefault.jpg",
       "publishedAt": "2026-10-07T01:07:13.000Z"
-    },
-    {
-      "id": "-3MB3RDtzlQ",
-      "channelName": "Tiana Asperjan",
-      "channelId": "UCMGOWVTVf-Ifmqo2o-xhlaw",
-      "favorite": true,
-      "title": "How to Iterate on winning FACEBOOK ADS (Full Workshop for Creative Strategists)",
-      "url": "https://www.youtube.com/watch?v=-3MB3RDtzlQ",
-      "thumbnailUrl": "https://i2.ytimg.com/vi/-3MB3RDtzlQ/hqdefault.jpg",
-      "publishedAt": "2026-10-06T12:55:37.000Z"
     },
     {
       "id": "j-KISRADHeM",

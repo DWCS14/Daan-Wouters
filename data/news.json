@@ -1,7 +1,39 @@
 {
-  "updatedAt": "2026-12-11T05:24:36.262Z",
+  "updatedAt": "2026-12-12T05:08:29.776Z",
   "mode": "live",
   "items": [
+    {
+      "id": "b53af56ad7cb",
+      "source": "Common Thread Collective",
+      "title": "Google Just Expanded UCP Checkout to YouTube Ads. Here Is What Every Ecommerce Brand Running Demand Gen and PMax Must Do Now.",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/google-just-expanded-ucp-checkout-to-youtube-ads-here-is-what-every-ecommerce-brand-running-demand-gen-and-pmax-must-do-now",
+      "publishedAt": "2026-12-12T02:07:15.000Z",
+      "summary": "On December 10, 2026, Google announced it is expanding Universal Commerce Protocol (UCP) checkout to YouTube Ads across the U.S., enabling shoppers to buy directly from video ads using Google Pay without leaving the platform. For ecommerce brands running Demand Gen or Performanc…"
+    },
+    {
+      "id": "26b8cf1dbbab",
+      "source": "Common Thread Collective",
+      "title": "Chewy's AI Referral Traffic Rose 790% and Converts Better Than SEO. What Should Every Ecommerce Brand Do Now?",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/chewys-ai-referral-traffic-rose-790-and-converts-better-than-seo-what-should-every-ecommerce-brand-do-now",
+      "publishedAt": "2026-12-11T21:08:57.000Z",
+      "summary": "On December 9, 2026, Chewy's CEO reported AI-referred traffic rose 790% year-over-year while converting better than SEO traffic. Here is what every ecommerce brand must do now to capture AI referral traffic. More"
+    },
+    {
+      "id": "0c5a4630ed34",
+      "source": "Common Thread Collective",
+      "title": "Google's Updated Rater Guidelines Flag Fake Dates as Low Quality. What Should Every Ecommerce Brand Audit Now?",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/googles-updated-rater-guidelines-flag-fake-dates-as-low-quality-what-should-every-ecommerce-brand-audit-now",
+      "publishedAt": "2026-12-11T21:07:33.000Z",
+      "summary": "On December 10, 2026, Google published updated Search Quality Rater Guidelines flagging fake dates as Low or Lowest quality. Here is what every ecommerce brand must audit now. More"
+    },
+    {
+      "id": "869003c09af8",
+      "source": "Common Thread Collective",
+      "title": "Google Is Now Putting AI Overview and AI Mode Clicks Into GA4. What Should Every Ecommerce Brand Do Now?",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/google-is-now-putting-ai-overview-and-ai-mode-clicks-into-ga4-what-should-every-ecommerce-brand-do-now",
+      "publishedAt": "2026-12-11T16:08:41.000Z",
+      "summary": "On December 11, 2026, Google announced that AI Overviews and AI Mode clicks are now available inside Google Analytics 4 and the Search Console API. Here is what ecommerce brands must do now. More"
+    },
     {
       "id": "f7d99801bb22",
       "source": "Common Thread Collective",
@@ -9,6 +41,22 @@
       "url": "https://commonthreadco.com/blogs/coachs-corner/google-just-updated-gemini-in-chrome-to-auto-apply-skills-in-your-browser-here-is-what-every-ecommerce-brand-must-do-now",
       "publishedAt": "2026-12-11T02:10:35.000Z",
       "summary": "On December 10, 2026, Google announced three major updates to Gemini in Chrome, including the ability for Gemini to automatically apply saved skills without being asked. For ecommerce brands using Chrome-based workflows, this means your team's style guides, ad checklists, and pr…"
+    },
+    {
+      "id": "791665520a05",
+      "source": "Social Media Today",
+      "title": "Meta adds new partners to Muse for Small Business feature",
+      "url": "https://www.socialmediatoday.com/news/meta-adds-new-connectors-to-muse-for-small-business/877035/",
+      "publishedAt": "2026-12-10T21:51:40.000Z",
+      "summary": "SMBs can activate their own Muse agents via seven new partners, including Adobe, Hootsuite, HubSpot and Zendesk."
+    },
+    {
+      "id": "57297e595cf4",
+      "source": "Social Media Today",
+      "title": "Threads expands Close Friends feature to US",
+      "url": "https://www.socialmediatoday.com/news/threads-expands-close-friends-feature-to-us-users/877031/",
+      "publishedAt": "2026-12-10T21:35:54.000Z",
+      "summary": "The capability allows for more private sharing, which could encourage posting by avoiding the potential for bot replies and public harassment."
     },
     {
       "id": "e98a7b56d054",
@@ -80,7 +128,7 @@
       "title": "Threads simplifies Q&A sessions",
       "url": "https://www.socialmediatoday.com/news/threads-simplifies-qa-sessions/876913/",
       "publishedAt": "2026-12-10T00:34:19.000Z",
-      "summary": "The app now lets users type &ldquo;ask me anything&rdquo; to automatically turn their post into an interactive format of side-scrolling queries."
+      "summary": "Users can type &ldquo;ask me anything&rdquo; in the app’s post composer to automatically turn the post into an interactive format of side-scrolling queries."
     },
     {
       "id": "6e509f1455c7",
@@ -96,7 +144,7 @@
       "title": "Meta launches new initiatives to combat scam activity",
       "url": "https://www.socialmediatoday.com/news/meta-launches-new-initiatives-to-combat-scam-activity/876890/",
       "publishedAt": "2026-12-09T21:17:06.000Z",
-      "summary": "The platform introduced new sextortion alerts for parents who manage kids’ accounts and posted guides to help older users avoid being taken advantage of."
+      "summary": "The platform introduced sextortion alerts for parents who manage kids’ accounts and posted guides to help older users avoid being taken advantage of."
     },
     {
       "id": "cd1470fab05e",

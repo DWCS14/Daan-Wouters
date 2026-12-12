@@ -1,20 +1,25 @@
 {
-  "lastRun": "2026-12-11T05:24:36.494Z",
+  "lastRun": "2026-12-12T05:08:30.164Z",
   "sources": {
     "trendtrack": {
       "status": "mock",
-      "lastSuccess": "2026-12-11T05:24:36.494Z",
+      "lastSuccess": "2026-12-12T05:08:29.974Z",
       "message": "Geen API-key: voorbeelddata"
     },
     "youtube": {
-      "status": "ok",
+      "status": "error",
       "lastSuccess": "2026-12-11T05:24:34.332Z",
-      "message": "10 kanalen, 150 video's"
+      "message": "Mislukt: Spencer Pawliw, Sarah Levinger"
     },
     "news": {
       "status": "ok",
-      "lastSuccess": "2026-12-11T05:24:36.263Z",
-      "message": "4 feeds, 70 berichten"
+      "lastSuccess": "2026-12-12T05:08:29.777Z",
+      "message": "4 feeds, 76 berichten"
+    },
+    "metaAdLibrary": {
+      "status": "mock",
+      "lastSuccess": "2026-12-12T05:08:30.164Z",
+      "message": "Geen token: nog niet gekoppeld"
     }
   },
   "trendtrack": {
@@ -26,5 +31,15 @@
     "creditsRemaining": null,
     "dailyMaxAds": 200
   },
-  "lastScheduledDate": "2026-12-11"
+  "lastScheduledDate": "2026-12-12",
+  "metaAdLibrary": {
+    "mode": "mock",
+    "date": "2026-12-12",
+    "requests": 0,
+    "adsFetched": 0,
+    "brands": 0,
+    "tokenExpiresAt": null,
+    "dataAccessExpiresAt": null,
+    "tokenCheckedAt": null
+  }
 }
