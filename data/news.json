@@ -1,7 +1,39 @@
 {
-  "updatedAt": "2026-12-13T05:52:06.460Z",
+  "updatedAt": "2026-12-14T05:34:16.891Z",
   "mode": "live",
   "items": [
+    {
+      "id": "2d1f7ff5a89e",
+      "source": "Common Thread Collective",
+      "title": "ChatGPT Ads Just Launched a Business Agent Ad Format and Max Bid Is Retiring January 4. Here Is What Every Ecommerce Brand Must Do Now.",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/chatgpt-ads-just-launched-a-business-agent-ad-format-and-max-bid-is-retiring-january-4-here-is-what-every-ecommerce-brand-must-do-now",
+      "publishedAt": "2026-12-14T02:10:50.000Z",
+      "summary": "On December 11, 2026, OpenAI announced a batch of ChatGPT Ads updates including a new Business Agent ad format with an in-ad chat button, product feed setup inside ChatGPT, and a critical deadline: Max Bid and Max CPC bidding options retire the week of January 4, 2027. More"
+    },
+    {
+      "id": "9b45c19c442e",
+      "source": "Common Thread Collective",
+      "title": "Google Just Rewrote the PMax Learning Period Rules. Here Is What Every Ecommerce Brand Running Smart Bidding Must Do Now.",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/google-just-rewrote-the-pmax-learning-period-rules-here-is-what-every-ecommerce-brand-running-smart-bidding-must-do-now",
+      "publishedAt": "2026-12-14T02:09:37.000Z",
+      "summary": "On December 11, 2026, Google Ads rewrote its Performance Max help documentation with a significant change to Smart Bidding guidance. The 1-6 week learning period is gone, replaced by a 7-day cap and a new principle: Smart Bidding continuously learns in the background with no res…"
+    },
+    {
+      "id": "a66e0590e7fc",
+      "source": "Common Thread Collective",
+      "title": "TikTok Shop Saw 84% Sales Growth and Creators Drove $1 Billion on BFCM 2026. What Should Every Ecommerce Brand Do Now?",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-saw-84-sales-growth-and-creators-drove-1-billion-on-bfcm-2026-what-should-every-ecommerce-brand-do-now",
+      "publishedAt": "2026-12-13T21:08:35.000Z",
+      "summary": "On December 8, 2026, TikTok Shop released its BFCM 2026 results: 84% year-over-year sales growth for U.S. businesses and $1 billion in creator-driven sales. Here is what every ecommerce brand must do now. More"
+    },
+    {
+      "id": "1f90a3fb2e15",
+      "source": "Common Thread Collective",
+      "title": "Google Analytics Just Launched an AI Assistant That Diagnoses Your Campaign Performance. Here Is What Every Ecommerce Brand Must Do Now.",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/google-analytics-just-launched-an-ai-assistant-that-diagnoses-your-campaign-performance-here-is-what-every-ecommerce-brand-must-do-now",
+      "publishedAt": "2026-12-13T16:06:47.000Z",
+      "summary": "On December 8, 2026, Google announced Ask Advisor in GA4, an agentic Gemini-powered AI tool that lets ecommerce brands ask conversational questions about their analytics data and receive diagnostic answers about campaign performance. More"
+    },
     {
       "id": "69d84fc0e04e",
       "source": "Common Thread Collective",
@@ -609,14 +641,6 @@
       "url": "https://www.jonloomer.com/muse-meta-ai-agent/",
       "publishedAt": "2026-09-15T11:30:21.000Z",
       "summary": "Meta’s new Muse AI agent can research, build, and monitor. Here’s what I learned from using it and the tool I built in one evening. The post What I Built With Muse, Meta’s New AI Agent appeared first on Jon Loomer Digital ."
-    },
-    {
-      "id": "c42a0cc5a1c2",
-      "source": "Jon Loomer",
-      "title": "Text Customization ChatGPT Ads AI Enhancement",
-      "url": "https://www.jonloomer.com/qvt/text-customization-chatgpt-ads-ai-enhancement/",
-      "publishedAt": "2026-09-14T13:30:07.000Z",
-      "summary": "AI is coming to ChatGPT ads… When creating a ChatGPT ads campaign, some advertisers are seeing this new toggle: Text Customization. Let’s take a closer look… What Is It? It’s on by default, and it reads: AI automatically generates personalized and translated versions of your ad’…"
     }
   ]
 }
