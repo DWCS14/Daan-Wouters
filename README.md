@@ -293,12 +293,13 @@ Kosten: 1 credit per rij voor brandtrackers en top-ads, 1,5 per ad uit de zoekop
 
 Naast TrendTrack kan de site ads rechtstreeks uit de **Meta Ad Library API** halen (gratis). Het script `scripts/fetch-meta-adlib.ts` staat klaar en draait mee in de dagelijkse run, maar doet niets zolang er geen token is én `dailyRunEnabled` uit staat.
 
-**Stappen zodra je Meta-identiteitsverificatie rond is**
+**Stappen**
+0. **Eerst je identiteit bevestigen:** ga naar https://www.facebook.com/ID en doorloop de bevestiging van identiteit en locatie. Volgens Meta kan dat een paar dagen duren. Alleen een Meta for Developers-account is niet genoeg: zonder deze bevestiging weigert de API je verzoeken. Gebruik overal hetzelfde persoonlijke Facebook-account.
 1. **App maken:** ga naar https://developers.facebook.com → *Mijn apps* → *App maken*. Kies het type "Overig"/"Zakelijk" en geef hem een naam (bijv. "Trendtracker").
 2. **Token maken:** open de *Graph API Explorer* (https://developers.facebook.com/tools/explorer), kies rechtsboven je app en klik op **Generate Access Token**. Dit is een kort geldig token (ongeveer 1 à 2 uur).
 3. **Langer geldig maken:** plak het token in de *Access Token Debugger* (https://developers.facebook.com/tools/debug/accesstoken) en klik onderaan op **Extend Access Token**. Kopieer het nieuwe token: dat is ca. **60 dagen** geldig.
 4. **Als secret opslaan:** GitHub → je repo → *Settings* → *Secrets and variables* → *Actions* → **New repository secret**. Name: `META_ADLIB_TOKEN`, Secret: het token. Zet het token nergens anders neer (niet in code, niet in een bericht).
-5. **Page-ID's invullen:** de API zoekt per merk op `facebookPageId` in `config/watchlist.json`. Die vind je in de Ad Library-link van het merk (`view_all_page_id=...`). Merken zonder ID worden overgeslagen.
+5. **Page-ID's invullen:** de API zoekt per merk op `facebookPageId` in `config/watchlist.json`. Die vind je in de Ad Library-link van het merk (`view_all_page_id=...`). Let op: het lange nummer in de gewone Facebook-link van een pagina (`facebook.com/6156...`) is bij nieuwere pagina's een ánder nummer en werkt niet. Merken zonder ID worden overgeslagen. (Stand 15 december 2026: alles ingevuld behalve Dynamic Voetbal.)
 6. **Kleine test:** *Actions* → **meta-adlib-test** → *Run workflow*. Dat haalt 3 ads van één merk op en zet ze in `data/meta-adlib/test-result.json`. Je echte ads-data blijft ongemoeid. Op de pagina **Bronnen** zie je de status en tot wanneer het token geldig is.
 7. **Aanzetten:** zet in `config/settings.json` bij `metaAdLibrary` de waarde `"dailyRunEnabled": true`. Vanaf de volgende ochtend worden de ads opgehaald; de voorbeeld-ads verdwijnen bij de eerste echte run.
 

@@ -26,7 +26,7 @@
     "_uitleg": "Credits zijn beperkt. Kosten per rij: 1 credit voor brandtrackers (lijst en top-ads) en workspace top-ads, 1,5 credit voor /ads/query. dailyMaxAds = harde bovengrens aan opgehaalde rijen per dag. dailyRunEnabled = false: de dagelijkse run slaat TrendTrack over. refreshDays: een brandtracker zonder nieuwe ads wordt toch elke zoveel dagen ververst."
   },
   "metaAdLibrary": {
-    "apiVersion": "v23.0",
+    "apiVersion": "v27.0",
     "dailyRunEnabled": false,
     "maxAdsPerBrand": 25,
     "activeStatus": "ALL",

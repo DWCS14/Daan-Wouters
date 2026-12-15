@@ -26,7 +26,7 @@ try {
 }
 const TOKEN = process.env.META_ADLIB_TOKEN?.trim() ?? "";
 const settings = readJson<SettingsConfig>("config/settings.json", {} as SettingsConfig);
-const cfg = settings.metaAdLibrary ?? { apiVersion: "v23.0", dailyRunEnabled: false, maxAdsPerBrand: 25, activeStatus: "ALL" as const, countries: ["NL"] };
+const cfg = settings.metaAdLibrary ?? { apiVersion: "v27.0", dailyRunEnabled: false, maxAdsPerBrand: 25, activeStatus: "ALL" as const, countries: ["NL"] };
 const GRAPH = `https://graph.facebook.com/${cfg.apiVersion}`;
 const FIELDS = [
   "id",
