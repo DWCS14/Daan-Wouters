@@ -1,7 +1,39 @@
 {
-  "updatedAt": "2026-12-14T05:34:16.891Z",
+  "updatedAt": "2026-12-15T05:27:40.345Z",
   "mode": "live",
   "items": [
+    {
+      "id": "0eef83318347",
+      "source": "Common Thread Collective",
+      "title": "ChatGPT Ads December 2026: Business Agent Ads, Product Feeds, and the January 4 Bidding Deadline Every Ecommerce Brand Must Act On",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/chatgpt-ads-december-2026-business-agent-ads-product-feeds-and-the-january-4-bidding-deadline-every-ecommerce-brand-must-act-on",
+      "publishedAt": "2026-12-15T02:07:22.000Z",
+      "summary": "On December 12, 2026, ChatGPT Ads released a batch of updates: a new Business Agent ad unit with Ask-a-question functionality, in-platform product feed setup, shareable agent links, and confirmed Max Bid and Max CPC retire January 4, 2027. More"
+    },
+    {
+      "id": "7eb9eb981a83",
+      "source": "Social Media Today",
+      "title": "Threads adds folders for saved posts",
+      "url": "https://www.socialmediatoday.com/news/threads-adds-folders-for-saved-posts/877320/",
+      "publishedAt": "2026-12-14T23:08:39.000Z",
+      "summary": "The option is available on both web and mobile versions and allows users to create and name folders to keep track of relevant posts."
+    },
+    {
+      "id": "046ed64e73db",
+      "source": "Jon Loomer",
+      "title": "Value Rules for Placements Update When Lowering Bids",
+      "url": "https://www.jonloomer.com/qvt/value-rules-placements-lowering-bids/",
+      "publishedAt": "2026-12-14T14:30:01.000Z",
+      "summary": "Your value rules for placements are changing. It’s debatable how big this change is, and I’ll address it at the bottom. But some advertisers will not like this update. Let’s take a closer look… What Is Changing As you know, the ability to remove placements from the ad set is goi…"
+    },
+    {
+      "id": "f10eb14bf79b",
+      "source": "Jon Loomer",
+      "title": "Lead Quality Preference",
+      "url": "https://www.jonloomer.com/qvt/lead-quality-preference/",
+      "publishedAt": "2026-12-14T12:30:41.000Z",
+      "summary": "This could be a huge update to lead generation… Some advertisers are seeing a new option when optimizing for qualified leads using instant forms: Lead Quality Preference. I don’t have this feature yet, so thanks to Myles Harris for sharing a screenshot on LinkedIn. Let’s take a…"
+    },
     {
       "id": "2d1f7ff5a89e",
       "source": "Common Thread Collective",
@@ -17,6 +49,22 @@
       "url": "https://commonthreadco.com/blogs/coachs-corner/google-just-rewrote-the-pmax-learning-period-rules-here-is-what-every-ecommerce-brand-running-smart-bidding-must-do-now",
       "publishedAt": "2026-12-14T02:09:37.000Z",
       "summary": "On December 11, 2026, Google Ads rewrote its Performance Max help documentation with a significant change to Smart Bidding guidance. The 1-6 week learning period is gone, replaced by a 7-day cap and a new principle: Smart Bidding continuously learns in the background with no res…"
+    },
+    {
+      "id": "8440d6580f3c",
+      "source": "Social Media Today",
+      "title": "Muse is failing to hold user attention",
+      "url": "https://www.socialmediatoday.com/news/muse-is-failing-to-hold-user-attention/877174/",
+      "publishedAt": "2026-12-13T23:23:27.000Z",
+      "summary": "Usage of Meta’s artificial intelligence agent drops off for most people three weeks after downloading the app, according to new data from Sensor Tower."
+    },
+    {
+      "id": "e5d79b3f75ff",
+      "source": "Social Media Today",
+      "title": "Algorithmic feeds fuel regret among US social media users",
+      "url": "https://www.socialmediatoday.com/news/algorithmic-feeds-fuel-regret-among-us-social-media-users/877173/",
+      "publishedAt": "2026-12-13T23:20:03.000Z",
+      "summary": "Scrolling on Instagram, TikTok and Facebook ranked as one of the most regretted activities, according to a new report from Verasight."
     },
     {
       "id": "a66e0590e7fc",
@@ -633,14 +681,6 @@
       "url": "https://www.jonloomer.com/qvt/landing-page-experience-enhancement/",
       "publishedAt": "2026-09-21T13:30:56.000Z",
       "summary": "If you’ve enabled the option to test new AI generation features in Advertising Settings, you may see a new enhancement. I’ve had these test features enabled for a few years now, but there haven’t been many changes in a while. But of the eleven features that can currently be test…"
-    },
-    {
-      "id": "2775f321d782",
-      "source": "Jon Loomer",
-      "title": "What I Built With Muse, Meta’s New AI Agent",
-      "url": "https://www.jonloomer.com/muse-meta-ai-agent/",
-      "publishedAt": "2026-09-15T11:30:21.000Z",
-      "summary": "Meta’s new Muse AI agent can research, build, and monitor. Here’s what I learned from using it and the tool I built in one evening. The post What I Built With Muse, Meta’s New AI Agent appeared first on Jon Loomer Digital ."
     }
   ]
 }
