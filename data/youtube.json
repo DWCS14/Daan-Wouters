@@ -1,7 +1,187 @@
 {
-  "updatedAt": "2026-12-15T05:27:38.462Z",
+  "updatedAt": "2026-12-17T05:39:15.272Z",
   "mode": "live",
   "videos": [
+    {
+      "id": "Jx6v8Z_V2hs",
+      "channelName": "Mark Builds Brands",
+      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
+      "favorite": false,
+      "title": "please stop looking for the perfect product",
+      "url": "https://www.youtube.com/shorts/Jx6v8Z_V2hs",
+      "thumbnailUrl": "https://i3.ytimg.com/vi/Jx6v8Z_V2hs/hqdefault.jpg",
+      "publishedAt": "2026-12-17T01:45:16.000Z"
+    },
+    {
+      "id": "eA-RyxSHsCQ",
+      "channelName": "Alex Hormozi",
+      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "favorite": false,
+      "title": "No one's even thinking about you.",
+      "url": "https://www.youtube.com/shorts/eA-RyxSHsCQ",
+      "thumbnailUrl": "https://i2.ytimg.com/vi/eA-RyxSHsCQ/hqdefault.jpg",
+      "publishedAt": "2026-12-17T00:24:35.000Z"
+    },
+    {
+      "id": "yHtAtkLAEMQ",
+      "channelName": "Mark Builds Brands",
+      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
+      "favorite": false,
+      "title": "the best side hustle to start in 2026",
+      "url": "https://www.youtube.com/shorts/yHtAtkLAEMQ",
+      "thumbnailUrl": "https://i2.ytimg.com/vi/yHtAtkLAEMQ/hqdefault.jpg",
+      "publishedAt": "2026-12-16T23:30:22.000Z"
+    },
+    {
+      "id": "MNvHIa8g1qI",
+      "channelName": "Spencer Pawliw",
+      "channelId": "UCy1GQUIGW4ukubK7drCIwDQ",
+      "favorite": true,
+      "title": "Stop copying ads that only look good. #ecom #businessowner",
+      "url": "https://www.youtube.com/shorts/MNvHIa8g1qI",
+      "thumbnailUrl": "https://i2.ytimg.com/vi/MNvHIa8g1qI/hqdefault.jpg",
+      "publishedAt": "2026-12-16T22:04:32.000Z"
+    },
+    {
+      "id": "CNQkEWg9gRM",
+      "channelName": "Mark Builds Brands",
+      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
+      "favorite": false,
+      "title": "why ad no work?",
+      "url": "https://www.youtube.com/shorts/CNQkEWg9gRM",
+      "thumbnailUrl": "https://i4.ytimg.com/vi/CNQkEWg9gRM/hqdefault.jpg",
+      "publishedAt": "2026-12-16T21:00:03.000Z"
+    },
+    {
+      "id": "gbhJu0QK1ZE",
+      "channelName": "Alex Hormozi",
+      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "favorite": false,
+      "title": "Look at your best attempts and figure out what made them different.",
+      "url": "https://www.youtube.com/shorts/gbhJu0QK1ZE",
+      "thumbnailUrl": "https://i4.ytimg.com/vi/gbhJu0QK1ZE/hqdefault.jpg",
+      "publishedAt": "2026-12-16T16:24:53.000Z"
+    },
+    {
+      "id": "5fOdEUZUGhY",
+      "channelName": "David Perell",
+      "channelId": "UC0a_pO439rhcyHBZq3AKdrw",
+      "favorite": false,
+      "title": "Things You Should Know Before Publishing a Book (CEO of Penguin Random House Interview)",
+      "url": "https://www.youtube.com/watch?v=5fOdEUZUGhY",
+      "thumbnailUrl": "https://i2.ytimg.com/vi/5fOdEUZUGhY/hqdefault.jpg",
+      "publishedAt": "2026-12-16T14:00:20.000Z"
+    },
+    {
+      "id": "eOUqaM7WrmU",
+      "channelName": "Alex Hormozi",
+      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "favorite": false,
+      "title": "$1 Billion A Year Doesn't Sound Bad..",
+      "url": "https://www.youtube.com/shorts/eOUqaM7WrmU",
+      "thumbnailUrl": "https://i2.ytimg.com/vi/eOUqaM7WrmU/hqdefault.jpg",
+      "publishedAt": "2026-12-16T08:24:39.000Z"
+    },
+    {
+      "id": "njY_9-T1OVs",
+      "channelName": "Mark Builds Brands",
+      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
+      "favorite": false,
+      "title": "the N1 AD format cranking on fb right now",
+      "url": "https://www.youtube.com/shorts/njY_9-T1OVs",
+      "thumbnailUrl": "https://i3.ytimg.com/vi/njY_9-T1OVs/hqdefault.jpg",
+      "publishedAt": "2026-12-16T02:00:07.000Z"
+    },
+    {
+      "id": "QWW2EHEu1-M",
+      "channelName": "Alex Hormozi",
+      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "favorite": false,
+      "title": "Get clear on what good looks like in practice.",
+      "url": "https://www.youtube.com/shorts/QWW2EHEu1-M",
+      "thumbnailUrl": "https://i2.ytimg.com/vi/QWW2EHEu1-M/hqdefault.jpg",
+      "publishedAt": "2026-12-16T00:24:21.000Z"
+    },
+    {
+      "id": "sSROkvVIi_U",
+      "channelName": "Mark Builds Brands",
+      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
+      "favorite": false,
+      "title": "why the most \"enlightened\" people are broke",
+      "url": "https://www.youtube.com/shorts/sSROkvVIi_U",
+      "thumbnailUrl": "https://i4.ytimg.com/vi/sSROkvVIi_U/hqdefault.jpg",
+      "publishedAt": "2026-12-15T23:15:32.000Z"
+    },
+    {
+      "id": "0n8QZs1zKB8",
+      "channelName": "Mark Builds Brands",
+      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
+      "favorite": false,
+      "title": "25 mistakes that will keep you broke in 2027 (it’s dark)",
+      "url": "https://www.youtube.com/watch?v=0n8QZs1zKB8",
+      "thumbnailUrl": "https://i1.ytimg.com/vi/0n8QZs1zKB8/hqdefault.jpg",
+      "publishedAt": "2026-12-15T21:08:03.000Z"
+    },
+    {
+      "id": "8W9gkq61aFU",
+      "channelName": "Mark Builds Brands",
+      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
+      "favorite": false,
+      "title": "a r3tard in motion is better than a genius at rest",
+      "url": "https://www.youtube.com/shorts/8W9gkq61aFU",
+      "thumbnailUrl": "https://i1.ytimg.com/vi/8W9gkq61aFU/hqdefault.jpg",
+      "publishedAt": "2026-12-15T20:15:28.000Z"
+    },
+    {
+      "id": "A_D2Ng0ofLI",
+      "channelName": "David Perell",
+      "channelId": "UC0a_pO439rhcyHBZq3AKdrw",
+      "favorite": false,
+      "title": "Why Breakups Hurt So Much - Alain De Botton",
+      "url": "https://www.youtube.com/shorts/A_D2Ng0ofLI",
+      "thumbnailUrl": "https://i2.ytimg.com/vi/A_D2Ng0ofLI/hqdefault.jpg",
+      "publishedAt": "2026-12-15T17:00:18.000Z"
+    },
+    {
+      "id": "mWI1WHlDU7o",
+      "channelName": "Alex Hormozi",
+      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "favorite": false,
+      "title": "You will never be legitimate to the ignorant.",
+      "url": "https://www.youtube.com/shorts/mWI1WHlDU7o",
+      "thumbnailUrl": "https://i2.ytimg.com/vi/mWI1WHlDU7o/hqdefault.jpg",
+      "publishedAt": "2026-12-15T16:24:26.000Z"
+    },
+    {
+      "id": "TX6RIzSIvQI",
+      "channelName": "D2C Diaries",
+      "channelId": "UCaB1dzAwsxDp6vWqaH7ZNLg",
+      "favorite": false,
+      "title": "Creative Diversity Isn't Enough in 2027. The Loaded Tea Shop Breakdown",
+      "url": "https://www.youtube.com/watch?v=TX6RIzSIvQI",
+      "thumbnailUrl": "https://i1.ytimg.com/vi/TX6RIzSIvQI/hqdefault.jpg",
+      "publishedAt": "2026-12-15T15:30:24.000Z"
+    },
+    {
+      "id": "8FiToCngA3o",
+      "channelName": "D2C Diaries",
+      "channelId": "UCaB1dzAwsxDp6vWqaH7ZNLg",
+      "favorite": false,
+      "title": "The Loaded Tea Shop Funnel Breakdown",
+      "url": "https://www.youtube.com/shorts/8FiToCngA3o",
+      "thumbnailUrl": "https://i1.ytimg.com/vi/8FiToCngA3o/hqdefault.jpg",
+      "publishedAt": "2026-12-15T15:30:23.000Z"
+    },
+    {
+      "id": "cWnHXhJP8-U",
+      "channelName": "Alex Hormozi",
+      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "favorite": false,
+      "title": "You don’t need cheaper traffic.",
+      "url": "https://www.youtube.com/shorts/cWnHXhJP8-U",
+      "thumbnailUrl": "https://i4.ytimg.com/vi/cWnHXhJP8-U/hqdefault.jpg",
+      "publishedAt": "2026-12-15T08:24:19.000Z"
+    },
     {
       "id": "zS49V7xFxvk",
       "channelName": "Mark Builds Brands",
@@ -31,6 +211,16 @@
       "url": "https://www.youtube.com/shorts/NLRsyZPhyk4",
       "thumbnailUrl": "https://i3.ytimg.com/vi/NLRsyZPhyk4/hqdefault.jpg",
       "publishedAt": "2026-12-14T23:45:27.000Z"
+    },
+    {
+      "id": "BVwAfSxaESY",
+      "channelName": "Dara Denney",
+      "channelId": "UCFF55suuW0LjzXEnzDTNCnA",
+      "favorite": false,
+      "title": "#WisprFlowPartner You know your parents support your multiple careers when...",
+      "url": "https://www.youtube.com/shorts/BVwAfSxaESY",
+      "thumbnailUrl": "https://i3.ytimg.com/vi/BVwAfSxaESY/hqdefault.jpg",
+      "publishedAt": "2026-12-14T22:08:04.000Z"
     },
     {
       "id": "_0Aapl3OG78",
@@ -67,7 +257,7 @@
       "channelName": "Spencer Pawliw",
       "channelId": "UCy1GQUIGW4ukubK7drCIwDQ",
       "favorite": true,
-      "title": "5 Steps To Position Your Brand Like A $1B Company",
+      "title": "I Studied $1B Brands. They All Mastered This 1 Thing",
       "url": "https://www.youtube.com/watch?v=aqfSgoKNWtY",
       "thumbnailUrl": "https://i2.ytimg.com/vi/aqfSgoKNWtY/hqdefault.jpg",
       "publishedAt": "2026-12-14T16:00:11.000Z"
@@ -87,7 +277,7 @@
       "channelName": "Alex Hormozi",
       "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
       "favorite": false,
-      "title": "Business Isn't Hard. It's Misunderstood.",
+      "title": "Making Money Isn't Hard. It's Misunderstood.",
       "url": "https://www.youtube.com/watch?v=tHSsOquoU5U",
       "thumbnailUrl": "https://i1.ytimg.com/vi/tHSsOquoU5U/hqdefault.jpg",
       "publishedAt": "2026-12-14T14:00:05.000Z"
@@ -97,7 +287,7 @@
       "channelName": "Matthew Volkwyn",
       "channelId": "UCAZElQulz8T_xbaNPIgd8sw",
       "favorite": false,
-      "title": "Ex-Ryze Strategist Reveals His $100M Ad System",
+      "title": "Ex-Ryze Strategist: My EXACT $100M Ad System (Copy THIS)",
       "url": "https://www.youtube.com/watch?v=C5Q4dutAi4s",
       "thumbnailUrl": "https://i4.ytimg.com/vi/C5Q4dutAi4s/hqdefault.jpg",
       "publishedAt": "2026-12-14T13:44:13.000Z"
@@ -183,16 +373,6 @@
       "publishedAt": "2026-12-13T05:30:22.000Z"
     },
     {
-      "id": "zFbqWVVCi_Y",
-      "channelName": "Mark Builds Brands",
-      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
-      "favorite": false,
-      "title": "sometimes you need to sacrifice sleep",
-      "url": "https://www.youtube.com/shorts/zFbqWVVCi_Y",
-      "thumbnailUrl": "https://i3.ytimg.com/vi/zFbqWVVCi_Y/hqdefault.jpg",
-      "publishedAt": "2026-12-13T01:45:11.000Z"
-    },
-    {
       "id": "vopNJmlwhF0",
       "channelName": "Alex Hormozi",
       "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
@@ -201,16 +381,6 @@
       "url": "https://www.youtube.com/shorts/vopNJmlwhF0",
       "thumbnailUrl": "https://i3.ytimg.com/vi/vopNJmlwhF0/hqdefault.jpg",
       "publishedAt": "2026-12-13T00:24:29.000Z"
-    },
-    {
-      "id": "tKN11lFp_Eo",
-      "channelName": "Mark Builds Brands",
-      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
-      "favorite": false,
-      "title": "the one relaunch rule.",
-      "url": "https://www.youtube.com/shorts/tKN11lFp_Eo",
-      "thumbnailUrl": "https://i1.ytimg.com/vi/tKN11lFp_Eo/hqdefault.jpg",
-      "publishedAt": "2026-12-12T22:00:13.000Z"
     },
     {
       "id": "maW1xnnlTIY",
@@ -233,26 +403,6 @@
       "publishedAt": "2026-12-12T16:24:27.000Z"
     },
     {
-      "id": "eTuqlke7txo",
-      "channelName": "Alex Hormozi",
-      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "favorite": false,
-      "title": "Learn. To. Sell.",
-      "url": "https://www.youtube.com/shorts/eTuqlke7txo",
-      "thumbnailUrl": "https://i2.ytimg.com/vi/eTuqlke7txo/hqdefault.jpg",
-      "publishedAt": "2026-12-12T08:24:24.000Z"
-    },
-    {
-      "id": "vhorCNN-FCc",
-      "channelName": "Mark Builds Brands",
-      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
-      "favorite": false,
-      "title": "why i switched from CBO to ABO for my creative testing",
-      "url": "https://www.youtube.com/shorts/vhorCNN-FCc",
-      "thumbnailUrl": "https://i3.ytimg.com/vi/vhorCNN-FCc/hqdefault.jpg",
-      "publishedAt": "2026-12-12T04:00:14.000Z"
-    },
-    {
       "id": "UDA2Tz-61bk",
       "channelName": "David Perell",
       "channelId": "UC0a_pO439rhcyHBZq3AKdrw",
@@ -261,46 +411,6 @@
       "url": "https://www.youtube.com/shorts/UDA2Tz-61bk",
       "thumbnailUrl": "https://i2.ytimg.com/vi/UDA2Tz-61bk/hqdefault.jpg",
       "publishedAt": "2026-12-12T01:14:30.000Z"
-    },
-    {
-      "id": "OfE-cibNmCQ",
-      "channelName": "Alex Hormozi",
-      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "favorite": false,
-      "title": "Do these four walls work without you?",
-      "url": "https://www.youtube.com/shorts/OfE-cibNmCQ",
-      "thumbnailUrl": "https://i4.ytimg.com/vi/OfE-cibNmCQ/hqdefault.jpg",
-      "publishedAt": "2026-12-12T00:24:35.000Z"
-    },
-    {
-      "id": "-IoOdFVFICk",
-      "channelName": "Mark Builds Brands",
-      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
-      "favorite": false,
-      "title": "how to stay broke",
-      "url": "https://www.youtube.com/shorts/-IoOdFVFICk",
-      "thumbnailUrl": "https://i2.ytimg.com/vi/-IoOdFVFICk/hqdefault.jpg",
-      "publishedAt": "2026-12-11T23:15:24.000Z"
-    },
-    {
-      "id": "Nx_3fwzxqrY",
-      "channelName": "Mark Builds Brands",
-      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
-      "favorite": false,
-      "title": "the guys who win in ecom all have this 1 thing in common",
-      "url": "https://www.youtube.com/shorts/Nx_3fwzxqrY",
-      "thumbnailUrl": "https://i3.ytimg.com/vi/Nx_3fwzxqrY/hqdefault.jpg",
-      "publishedAt": "2026-12-11T21:00:22.000Z"
-    },
-    {
-      "id": "4VNzxy5Bqio",
-      "channelName": "Alex Hormozi",
-      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "favorite": false,
-      "title": "Sell the solution, then solve the problem as fast as you can.",
-      "url": "https://www.youtube.com/shorts/4VNzxy5Bqio",
-      "thumbnailUrl": "https://i1.ytimg.com/vi/4VNzxy5Bqio/hqdefault.jpg",
-      "publishedAt": "2026-12-11T16:24:42.000Z"
     },
     {
       "id": "jQmLNntnB3k",
@@ -323,46 +433,6 @@
       "publishedAt": "2026-12-11T13:08:32.000Z"
     },
     {
-      "id": "-O2RK8yWd-k",
-      "channelName": "Alex Hormozi",
-      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "favorite": false,
-      "title": "I’ll send you our scaling roadmap just comment “map” to see at what level you need help scaling your",
-      "url": "https://www.youtube.com/shorts/-O2RK8yWd-k",
-      "thumbnailUrl": "https://i2.ytimg.com/vi/-O2RK8yWd-k/hqdefault.jpg",
-      "publishedAt": "2026-12-11T08:24:32.000Z"
-    },
-    {
-      "id": "LMBht6K8Esw",
-      "channelName": "Mark Builds Brands",
-      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
-      "favorite": false,
-      "title": "the biggest window of opportunity young hustlers will ever get",
-      "url": "https://www.youtube.com/shorts/LMBht6K8Esw",
-      "thumbnailUrl": "https://i1.ytimg.com/vi/LMBht6K8Esw/hqdefault.jpg",
-      "publishedAt": "2026-12-11T05:15:20.000Z"
-    },
-    {
-      "id": "K6M0BfcAaZQ",
-      "channelName": "Alex Hormozi",
-      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "favorite": false,
-      "title": "Software is not inherently valuable.",
-      "url": "https://www.youtube.com/shorts/K6M0BfcAaZQ",
-      "thumbnailUrl": "https://i4.ytimg.com/vi/K6M0BfcAaZQ/hqdefault.jpg",
-      "publishedAt": "2026-12-11T00:24:41.000Z"
-    },
-    {
-      "id": "-BHCXZg4myc",
-      "channelName": "Mark Builds Brands",
-      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
-      "favorite": false,
-      "title": "if you're broke, don't run ads",
-      "url": "https://www.youtube.com/shorts/-BHCXZg4myc",
-      "thumbnailUrl": "https://i2.ytimg.com/vi/-BHCXZg4myc/hqdefault.jpg",
-      "publishedAt": "2026-12-11T00:15:07.000Z"
-    },
-    {
       "id": "8zNeP3EQQns",
       "channelName": "Spencer Pawliw",
       "channelId": "UCy1GQUIGW4ukubK7drCIwDQ",
@@ -371,16 +441,6 @@
       "url": "https://www.youtube.com/shorts/8zNeP3EQQns",
       "thumbnailUrl": "https://i1.ytimg.com/vi/8zNeP3EQQns/hqdefault.jpg",
       "publishedAt": "2026-12-10T20:16:56.000Z"
-    },
-    {
-      "id": "MCW41p7-6jU",
-      "channelName": "Alex Hormozi",
-      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "favorite": false,
-      "title": "You can start a local business with almost no dollars out of pocket.",
-      "url": "https://www.youtube.com/shorts/MCW41p7-6jU",
-      "thumbnailUrl": "https://i2.ytimg.com/vi/MCW41p7-6jU/hqdefault.jpg",
-      "publishedAt": "2026-12-10T16:24:31.000Z"
     },
     {
       "id": "M3qTXb813MI",
@@ -843,16 +903,6 @@
       "publishedAt": "2026-11-25T18:19:54.000Z"
     },
     {
-      "id": "CClz7ex8XUk",
-      "channelName": "David Perell",
-      "channelId": "UC0a_pO439rhcyHBZq3AKdrw",
-      "favorite": false,
-      "title": "What To Ask A Dying Parent",
-      "url": "https://www.youtube.com/shorts/CClz7ex8XUk",
-      "thumbnailUrl": "https://i4.ytimg.com/vi/CClz7ex8XUk/hqdefault.jpg",
-      "publishedAt": "2026-11-25T15:45:09.000Z"
-    },
-    {
       "id": "CHHcCwTqDB8",
       "channelName": "Dara Denney",
       "channelId": "UCFF55suuW0LjzXEnzDTNCnA",
@@ -861,16 +911,6 @@
       "url": "https://www.youtube.com/shorts/CHHcCwTqDB8",
       "thumbnailUrl": "https://i4.ytimg.com/vi/CHHcCwTqDB8/hqdefault.jpg",
       "publishedAt": "2026-11-25T15:00:36.000Z"
-    },
-    {
-      "id": "eE5qguLw6u4",
-      "channelName": "David Perell",
-      "channelId": "UC0a_pO439rhcyHBZq3AKdrw",
-      "favorite": false,
-      "title": "How to Become a More Disciplined Writer (Jocko Willink Interview)",
-      "url": "https://www.youtube.com/watch?v=eE5qguLw6u4",
-      "thumbnailUrl": "https://i2.ytimg.com/vi/eE5qguLw6u4/hqdefault.jpg",
-      "publishedAt": "2026-11-25T14:00:24.000Z"
     },
     {
       "id": "4D4BfuAFsSs",
@@ -961,16 +1001,6 @@
       "url": "https://www.youtube.com/watch?v=DCjClErXlBI",
       "thumbnailUrl": "https://i1.ytimg.com/vi/DCjClErXlBI/hqdefault.jpg",
       "publishedAt": "2026-11-20T13:44:49.000Z"
-    },
-    {
-      "id": "p6PEHPlBJ24",
-      "channelName": "Spencer Pawliw",
-      "channelId": "UCy1GQUIGW4ukubK7drCIwDQ",
-      "favorite": true,
-      "title": "Why you need to go deeper. #ecom",
-      "url": "https://www.youtube.com/shorts/p6PEHPlBJ24",
-      "thumbnailUrl": "https://i1.ytimg.com/vi/p6PEHPlBJ24/hqdefault.jpg",
-      "publishedAt": "2026-11-19T21:23:43.000Z"
     },
     {
       "id": "VbCf5uH0X6I",
@@ -1073,16 +1103,6 @@
       "publishedAt": "2026-11-13T14:18:15.000Z"
     },
     {
-      "id": "F9_3PXwKdjs",
-      "channelName": "Dara Denney",
-      "channelId": "UCFF55suuW0LjzXEnzDTNCnA",
-      "favorite": false,
-      "title": "Expert Creative Strategist Explains Why Cheap Hires Waste Your Ad Spend",
-      "url": "https://www.youtube.com/watch?v=F9_3PXwKdjs",
-      "thumbnailUrl": "https://i3.ytimg.com/vi/F9_3PXwKdjs/hqdefault.jpg",
-      "publishedAt": "2026-11-12T19:27:23.000Z"
-    },
-    {
       "id": "SNQ9PzmasSs",
       "channelName": "Matthew Volkwyn",
       "channelId": "UCAZElQulz8T_xbaNPIgd8sw",
@@ -1171,26 +1191,6 @@
       "url": "https://www.youtube.com/watch?v=MIC7ZAvqjnE",
       "thumbnailUrl": "https://i2.ytimg.com/vi/MIC7ZAvqjnE/hqdefault.jpg",
       "publishedAt": "2026-11-09T14:00:17.000Z"
-    },
-    {
-      "id": "WOFmGRTZYDY",
-      "channelName": "D2C Diaries",
-      "channelId": "UCaB1dzAwsxDp6vWqaH7ZNLg",
-      "favorite": false,
-      "title": "The Founder-CFO-CMO Alignment.",
-      "url": "https://www.youtube.com/shorts/WOFmGRTZYDY",
-      "thumbnailUrl": "https://i4.ytimg.com/vi/WOFmGRTZYDY/hqdefault.jpg",
-      "publishedAt": "2026-11-09T08:00:58.000Z"
-    },
-    {
-      "id": "ryx-Ja9Usus",
-      "channelName": "D2C Diaries",
-      "channelId": "UCaB1dzAwsxDp6vWqaH7ZNLg",
-      "favorite": false,
-      "title": "Why a £250M Brand Budgets for a 1.0 ROAS on Tests",
-      "url": "https://www.youtube.com/shorts/ryx-Ja9Usus",
-      "thumbnailUrl": "https://i3.ytimg.com/vi/ryx-Ja9Usus/hqdefault.jpg",
-      "publishedAt": "2026-11-08T18:03:10.000Z"
     },
     {
       "id": "ESPEDRXoEfc",
