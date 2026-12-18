@@ -1,7 +1,107 @@
 {
-  "updatedAt": "2026-12-17T05:39:15.272Z",
+  "updatedAt": "2026-12-18T05:37:34.181Z",
   "mode": "live",
   "videos": [
+    {
+      "id": "7HCGLQFITcg",
+      "channelName": "Mark Builds Brands",
+      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
+      "favorite": false,
+      "title": "the smarter AI gets, the worse it is at writing copy",
+      "url": "https://www.youtube.com/shorts/7HCGLQFITcg",
+      "thumbnailUrl": "https://i4.ytimg.com/vi/7HCGLQFITcg/hqdefault.jpg",
+      "publishedAt": "2026-12-18T03:00:37.000Z"
+    },
+    {
+      "id": "hh9O980KjqA",
+      "channelName": "Alex Hormozi",
+      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "favorite": false,
+      "title": "I could do ten iterations faster than they could do three.",
+      "url": "https://www.youtube.com/shorts/hh9O980KjqA",
+      "thumbnailUrl": "https://i1.ytimg.com/vi/hh9O980KjqA/hqdefault.jpg",
+      "publishedAt": "2026-12-18T00:24:19.000Z"
+    },
+    {
+      "id": "zHqRH8ogXbs",
+      "channelName": "Mark Builds Brands",
+      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
+      "favorite": false,
+      "title": "why beginners get cooked selling supplements",
+      "url": "https://www.youtube.com/shorts/zHqRH8ogXbs",
+      "thumbnailUrl": "https://i3.ytimg.com/vi/zHqRH8ogXbs/hqdefault.jpg",
+      "publishedAt": "2026-12-17T23:30:25.000Z"
+    },
+    {
+      "id": "bSRuDEVCVC0",
+      "channelName": "Mark Builds Brands",
+      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
+      "favorite": false,
+      "title": "how to maximize your sleep by maximizing your day",
+      "url": "https://www.youtube.com/shorts/bSRuDEVCVC0",
+      "thumbnailUrl": "https://i3.ytimg.com/vi/bSRuDEVCVC0/hqdefault.jpg",
+      "publishedAt": "2026-12-17T21:15:01.000Z"
+    },
+    {
+      "id": "OEpBW8UsW1g",
+      "channelName": "Spencer Pawliw",
+      "channelId": "UCy1GQUIGW4ukubK7drCIwDQ",
+      "favorite": true,
+      "title": "How to handle objections in ads. #ecom",
+      "url": "https://www.youtube.com/shorts/OEpBW8UsW1g",
+      "thumbnailUrl": "https://i4.ytimg.com/vi/OEpBW8UsW1g/hqdefault.jpg",
+      "publishedAt": "2026-12-17T20:23:42.000Z"
+    },
+    {
+      "id": "XuAOK2FAb9M",
+      "channelName": "David Perell",
+      "channelId": "UC0a_pO439rhcyHBZq3AKdrw",
+      "favorite": false,
+      "title": "Stop Waiting To Write - Anne Lamott",
+      "url": "https://www.youtube.com/shorts/XuAOK2FAb9M",
+      "thumbnailUrl": "https://i1.ytimg.com/vi/XuAOK2FAb9M/hqdefault.jpg",
+      "publishedAt": "2026-12-17T18:00:25.000Z"
+    },
+    {
+      "id": "nkqbZygvHNM",
+      "channelName": "Alex Hormozi",
+      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "favorite": false,
+      "title": "There's only one way you go in service, which is up.",
+      "url": "https://www.youtube.com/shorts/nkqbZygvHNM",
+      "thumbnailUrl": "https://i3.ytimg.com/vi/nkqbZygvHNM/hqdefault.jpg",
+      "publishedAt": "2026-12-17T16:24:36.000Z"
+    },
+    {
+      "id": "tcJ8q0ioD2I",
+      "channelName": "Matthew Volkwyn",
+      "channelId": "UCAZElQulz8T_xbaNPIgd8sw",
+      "favorite": false,
+      "title": "If I Wanted To Hire A Creative Strategist In 2027, I’d Do This",
+      "url": "https://www.youtube.com/watch?v=tcJ8q0ioD2I",
+      "thumbnailUrl": "https://i1.ytimg.com/vi/tcJ8q0ioD2I/hqdefault.jpg",
+      "publishedAt": "2026-12-17T15:46:25.000Z"
+    },
+    {
+      "id": "Okwr5Od6A9g",
+      "channelName": "Dara Denney",
+      "channelId": "UCFF55suuW0LjzXEnzDTNCnA",
+      "favorite": false,
+      "title": "$20M of Ad Creative Knowledge in 12 Minutes",
+      "url": "https://www.youtube.com/watch?v=Okwr5Od6A9g",
+      "thumbnailUrl": "https://i4.ytimg.com/vi/Okwr5Od6A9g/hqdefault.jpg",
+      "publishedAt": "2026-12-17T14:00:26.000Z"
+    },
+    {
+      "id": "Z3ck4B312I8",
+      "channelName": "Alex Hormozi",
+      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "favorite": false,
+      "title": "Most business problems get fixed with better people.",
+      "url": "https://www.youtube.com/shorts/Z3ck4B312I8",
+      "thumbnailUrl": "https://i3.ytimg.com/vi/Z3ck4B312I8/hqdefault.jpg",
+      "publishedAt": "2026-12-17T08:24:36.000Z"
+    },
     {
       "id": "Jx6v8Z_V2hs",
       "channelName": "Mark Builds Brands",
@@ -323,26 +423,6 @@
       "publishedAt": "2026-12-14T00:24:22.000Z"
     },
     {
-      "id": "Uhxp5LhcwEc",
-      "channelName": "Mark Builds Brands",
-      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
-      "favorite": false,
-      "title": "it has never been easier to make money (it's also never been harder)",
-      "url": "https://www.youtube.com/shorts/Uhxp5LhcwEc",
-      "thumbnailUrl": "https://i2.ytimg.com/vi/Uhxp5LhcwEc/hqdefault.jpg",
-      "publishedAt": "2026-12-13T23:45:26.000Z"
-    },
-    {
-      "id": "BD6PHRdFzSg",
-      "channelName": "Mark Builds Brands",
-      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
-      "favorite": false,
-      "title": "grow a pair of balls...",
-      "url": "https://www.youtube.com/shorts/BD6PHRdFzSg",
-      "thumbnailUrl": "https://i3.ytimg.com/vi/BD6PHRdFzSg/hqdefault.jpg",
-      "publishedAt": "2026-12-13T21:00:29.000Z"
-    },
-    {
       "id": "TEdFn_zfaUw",
       "channelName": "Alex Hormozi",
       "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
@@ -353,36 +433,6 @@
       "publishedAt": "2026-12-13T16:24:22.000Z"
     },
     {
-      "id": "pNbs2IqpO-k",
-      "channelName": "Alex Hormozi",
-      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "favorite": false,
-      "title": "In a world of infinite AI labor and intelligence, the last valuable thing a human will get paid to",
-      "url": "https://www.youtube.com/shorts/pNbs2IqpO-k",
-      "thumbnailUrl": "https://i1.ytimg.com/vi/pNbs2IqpO-k/hqdefault.jpg",
-      "publishedAt": "2026-12-13T08:24:23.000Z"
-    },
-    {
-      "id": "hrbPzyJswRg",
-      "channelName": "Mark Builds Brands",
-      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
-      "favorite": false,
-      "title": "copy is the foundation of all of your results",
-      "url": "https://www.youtube.com/shorts/hrbPzyJswRg",
-      "thumbnailUrl": "https://i1.ytimg.com/vi/hrbPzyJswRg/hqdefault.jpg",
-      "publishedAt": "2026-12-13T05:30:22.000Z"
-    },
-    {
-      "id": "vopNJmlwhF0",
-      "channelName": "Alex Hormozi",
-      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "favorite": false,
-      "title": "No one wants to buy software, but everyone wants their problems to go away.",
-      "url": "https://www.youtube.com/shorts/vopNJmlwhF0",
-      "thumbnailUrl": "https://i3.ytimg.com/vi/vopNJmlwhF0/hqdefault.jpg",
-      "publishedAt": "2026-12-13T00:24:29.000Z"
-    },
-    {
       "id": "maW1xnnlTIY",
       "channelName": "Spencer Pawliw",
       "channelId": "UCy1GQUIGW4ukubK7drCIwDQ",
@@ -391,16 +441,6 @@
       "url": "https://www.youtube.com/shorts/maW1xnnlTIY",
       "thumbnailUrl": "https://i2.ytimg.com/vi/maW1xnnlTIY/hqdefault.jpg",
       "publishedAt": "2026-12-12T19:49:33.000Z"
-    },
-    {
-      "id": "y1WghyQ34ys",
-      "channelName": "Alex Hormozi",
-      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "favorite": false,
-      "title": "Don't reach out to one person and decide it doesn't work.",
-      "url": "https://www.youtube.com/shorts/y1WghyQ34ys",
-      "thumbnailUrl": "https://i2.ytimg.com/vi/y1WghyQ34ys/hqdefault.jpg",
-      "publishedAt": "2026-12-12T16:24:27.000Z"
     },
     {
       "id": "UDA2Tz-61bk",
@@ -873,16 +913,6 @@
       "publishedAt": "2026-11-27T14:00:29.000Z"
     },
     {
-      "id": "U2Zw4EkcsbA",
-      "channelName": "David Perell",
-      "channelId": "UC0a_pO439rhcyHBZq3AKdrw",
-      "favorite": false,
-      "title": "Letting Go of J.K. Rowling & Neil Gaiman - V.E. Schwab",
-      "url": "https://www.youtube.com/shorts/U2Zw4EkcsbA",
-      "thumbnailUrl": "https://i2.ytimg.com/vi/U2Zw4EkcsbA/hqdefault.jpg",
-      "publishedAt": "2026-11-26T18:00:27.000Z"
-    },
-    {
       "id": "C5EDNQJ436I",
       "channelName": "Matthew Volkwyn",
       "channelId": "UCAZElQulz8T_xbaNPIgd8sw",
@@ -983,16 +1013,6 @@
       "publishedAt": "2026-11-22T13:00:19.000Z"
     },
     {
-      "id": "4DiD--0JT74",
-      "channelName": "Spencer Pawliw",
-      "channelId": "UCy1GQUIGW4ukubK7drCIwDQ",
-      "favorite": true,
-      "title": "Have intent with your iterations. #ecom",
-      "url": "https://www.youtube.com/shorts/4DiD--0JT74",
-      "thumbnailUrl": "https://i1.ytimg.com/vi/4DiD--0JT74/hqdefault.jpg",
-      "publishedAt": "2026-11-21T18:26:18.000Z"
-    },
-    {
       "id": "DCjClErXlBI",
       "channelName": "Tiana Asperjan",
       "channelId": "UCMGOWVTVf-Ifmqo2o-xhlaw",
@@ -1081,16 +1101,6 @@
       "url": "https://www.youtube.com/watch?v=zEuzTJI-lSI",
       "thumbnailUrl": "https://i3.ytimg.com/vi/zEuzTJI-lSI/hqdefault.jpg",
       "publishedAt": "2026-11-14T14:00:36.000Z"
-    },
-    {
-      "id": "MlyPcKQ7Mak",
-      "channelName": "Dara Denney",
-      "channelId": "UCFF55suuW0LjzXEnzDTNCnA",
-      "favorite": false,
-      "title": "simple habits of s-tier creative strategists…",
-      "url": "https://www.youtube.com/shorts/MlyPcKQ7Mak",
-      "thumbnailUrl": "https://i2.ytimg.com/vi/MlyPcKQ7Mak/hqdefault.jpg",
-      "publishedAt": "2026-11-13T21:10:26.000Z"
     },
     {
       "id": "aai-09t8bvg",
@@ -1331,16 +1341,6 @@
       "url": "https://www.youtube.com/watch?v=9Qxg76tqKPc",
       "thumbnailUrl": "https://i2.ytimg.com/vi/9Qxg76tqKPc/hqdefault.jpg",
       "publishedAt": "2026-10-26T13:51:25.000Z"
-    },
-    {
-      "id": "9EVDFbS_sWA",
-      "channelName": "Matthew Volkwyn",
-      "channelId": "UCAZElQulz8T_xbaNPIgd8sw",
-      "favorite": false,
-      "title": "A Brutally Honest Talk On Becoming A $100/Yr Creative Strategist",
-      "url": "https://www.youtube.com/watch?v=9EVDFbS_sWA",
-      "thumbnailUrl": "https://i2.ytimg.com/vi/9EVDFbS_sWA/hqdefault.jpg",
-      "publishedAt": "2026-10-25T13:16:09.000Z"
     },
     {
       "id": "Tt2Kx2sdBQs",

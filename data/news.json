@@ -1,7 +1,71 @@
 {
-  "updatedAt": "2026-12-17T05:39:18.080Z",
+  "updatedAt": "2026-12-18T05:37:35.827Z",
   "mode": "live",
   "items": [
+    {
+      "id": "a43fcde78c4d",
+      "source": "Common Thread Collective",
+      "title": "Shopify Flow Just Added 6 New Triggers for Companies, Inventory, and Content. Here Is What Every Ecommerce Brand Must Automate Now.",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/shopify-flow-just-added-6-new-triggers-for-companies-inventory-and-content-here-is-what-every-ecommerce-brand-must-automate-now",
+      "publishedAt": "2026-12-18T02:08:23.000Z",
+      "summary": "On December 16, 2026, Shopify added 6 new \"updated\" triggers to Flow, covering company changes, inventory transfers, inventory shipments, pages, blogs, and articles, giving ecommerce brands granular automation for B2B operations and content workflows. More"
+    },
+    {
+      "id": "0a37ca67a09b",
+      "source": "Common Thread Collective",
+      "title": "Meta Just Upgraded Advantage+ Creative with Muse Image 2 and Video 2. Here Is What Every Ecommerce Brand Running Meta Ads Must Do Now.",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/meta-just-upgraded-advantage-creative-with-muse-image-2-and-video-2-here-is-what-every-ecommerce-brand-running-meta-ads-must-do-now",
+      "publishedAt": "2026-12-18T02:06:10.000Z",
+      "summary": "On December 16, 2026, Meta announced Muse Image 2 and Muse Video 2, its most capable AI creative models to date, now powering image generation in Meta Advantage+ and video generation in Ads Creative Studio for ecommerce brands. More"
+    },
+    {
+      "id": "a55f3456908b",
+      "source": "Common Thread Collective",
+      "title": "Google's December 2026 Core Update Started Two Weeks Ago Without Telling Anyone. What Every Ecommerce Brand Must Do Now.",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/googles-december-2026-core-update-started-two-weeks-ago-without-telling-anyone-what-every-ecommerce-brand-must-do-now",
+      "publishedAt": "2026-12-17T21:09:35.000Z",
+      "summary": "On December 17, 2026, Google confirmed the December 2026 core update began rolling out on December 2, two weeks before anyone was told. With up to one week remaining, ecommerce brands need to audit their organic performance now before the January 2027 core update begins. More"
+    },
+    {
+      "id": "05937a1ead87",
+      "source": "Common Thread Collective",
+      "title": "Google Is Now Requiring Login to View Search Results Beyond Page 3. Here Is What Every Ecommerce Brand Must Know.",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/google-is-now-requiring-login-to-view-search-results-beyond-page-3-here-is-what-every-ecommerce-brand-must-know",
+      "publishedAt": "2026-12-17T21:07:27.000Z",
+      "summary": "On December 16, 2026, Google began requiring users to sign in to view search results beyond page three. For ecommerce brands, this means rank tracking tools are losing positions 31 through 100 overnight, affecting data accuracy during the December 2026 core update rollout. More"
+    },
+    {
+      "id": "4cd2d2c0c85a",
+      "source": "Common Thread Collective",
+      "title": "Google Just Pre-Announced a January 2027 Core Update Focused on Content Freshness. Here Is What Every Ecommerce Brand Must Do Before It Hits.",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/google-just-pre-announced-a-january-2027-core-update-focused-on-content-freshness-here-is-what-every-ecommerce-brand-must-do-before-it-hits",
+      "publishedAt": "2026-12-17T16:06:42.000Z",
+      "summary": "On December 16, 2026, Google pre-announced the January 2027 core update, focused on content freshness and how Google handles longer, more complex queries. For ecommerce brands with stale product pages, category copy, or blog content that has not been updated in 90-plus days, thi…"
+    },
+    {
+      "id": "eae6ed5445c5",
+      "source": "Common Thread Collective",
+      "title": "Google Ads Just Launched a Search Insights Report That Shows Where AI Changed Your Campaigns. Here Is What Every Ecommerce Brand Running Search Must Do Now.",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/google-ads-just-launched-a-search-insights-report-that-shows-where-ai-changed-your-campaigns-here-is-what-every-ecommerce-brand-running-search-must-do-now",
+      "publishedAt": "2026-12-17T16:05:31.000Z",
+      "summary": "On December 17, 2026, Google Ads rolled out a new Search Insights report connecting every search term to the ad assets shown and the landing page served, including where Google AI overrode your original selections. For ecommerce brands running AI Max, this means you can now see…"
+    },
+    {
+      "id": "9d5bef887b69",
+      "source": "Social Media Today",
+      "title": "Meta shares early holiday shopping data from Adobe Analytics",
+      "url": "https://www.socialmediatoday.com/news/meta-shares-early-holiday-shopping-data-from-adobe-analytics/886127/",
+      "publishedAt": "2026-12-17T02:21:08.000Z",
+      "summary": "For the five-day Black Friday Cyber Monday period, U.S. online spending rose nearly 10%, with a 91% increase in artificial intelligence retail traffic on Cyber Monday."
+    },
+    {
+      "id": "945d98e19ea6",
+      "source": "Social Media Today",
+      "title": "Meta faces more fines and lawsuits over ads and AI",
+      "url": "https://www.socialmediatoday.com/news/meta-faces-more-fines-and-lawsuits-over-ads-and-ai/886125/",
+      "publishedAt": "2026-12-17T02:15:57.000Z",
+      "summary": "France and Italy levied fines totaling more than $1 billion over advertising and artificial intelligence abuse, respectively."
+    },
     {
       "id": "43654af942ad",
       "source": "Common Thread Collective",
@@ -17,6 +81,14 @@
       "url": "https://commonthreadco.com/blogs/coachs-corner/google-merchant-center-just-added-ai-short-titles-that-boost-youtube-and-discover-clicks-by-5-5-here-is-what-every-ecommerce-brand-running-product-feeds-must-do-now",
       "publishedAt": "2026-12-16T21:07:13.000Z",
       "summary": "On December 16, 2026, Google announced AI-generated short titles in Merchant Center that increase clicks by 5.5% on YouTube and Discover visual surfaces. For ecommerce brands running product feeds, this means your existing product titles will be automatically condensed into shor…"
+    },
+    {
+      "id": "d7dca4d83d15",
+      "source": "Social Media Today",
+      "title": "Meta implements teen restrictions in the US",
+      "url": "https://www.socialmediatoday.com/news/meta-implements-teen-restrictions-in-the-us/886121/",
+      "publishedAt": "2026-12-16T19:44:11.000Z",
+      "summary": "The company agreed to limit usage for teens under age 18 as part of a landmark $18 billion lawsuit settlement."
     },
     {
       "id": "30e246e4a0a1",
