@@ -1,7 +1,57 @@
 {
-  "updatedAt": "2026-12-19T05:30:02.073Z",
+  "updatedAt": "2026-12-20T05:30:02.606Z",
   "mode": "live",
   "videos": [
+    {
+      "id": "V1YNaHOUEgU",
+      "channelName": "Alex Hormozi",
+      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "favorite": false,
+      "title": "Sometimes you have to enjoy what you saved up for.",
+      "url": "https://www.youtube.com/shorts/V1YNaHOUEgU",
+      "thumbnailUrl": "https://i3.ytimg.com/vi/V1YNaHOUEgU/hqdefault.jpg",
+      "publishedAt": "2026-12-20T00:24:33.000Z"
+    },
+    {
+      "id": "VgDfqah5Vgc",
+      "channelName": "David Perell",
+      "channelId": "UC0a_pO439rhcyHBZq3AKdrw",
+      "favorite": false,
+      "title": "How To Bring A Scene To Life - Harlan Coben",
+      "url": "https://www.youtube.com/shorts/VgDfqah5Vgc",
+      "thumbnailUrl": "https://i3.ytimg.com/vi/VgDfqah5Vgc/hqdefault.jpg",
+      "publishedAt": "2026-12-19T21:00:19.000Z"
+    },
+    {
+      "id": "E-iIpl4kE44",
+      "channelName": "Alex Hormozi",
+      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "favorite": false,
+      "title": "Learning is the same condition, new behavior.",
+      "url": "https://www.youtube.com/shorts/E-iIpl4kE44",
+      "thumbnailUrl": "https://i2.ytimg.com/vi/E-iIpl4kE44/hqdefault.jpg",
+      "publishedAt": "2026-12-19T16:24:24.000Z"
+    },
+    {
+      "id": "A-6qIWB1Hp0",
+      "channelName": "Fraser Cottrell",
+      "channelId": "UC8xkoDqgLjJq_lfi2DBfAQA",
+      "favorite": true,
+      "title": "How I Write UNSKIPPABLE Meta Ad Scripts ($350M Spent)",
+      "url": "https://www.youtube.com/watch?v=A-6qIWB1Hp0",
+      "thumbnailUrl": "https://i2.ytimg.com/vi/A-6qIWB1Hp0/hqdefault.jpg",
+      "publishedAt": "2026-12-19T14:00:34.000Z"
+    },
+    {
+      "id": "oy68bZKF6lI",
+      "channelName": "Alex Hormozi",
+      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "favorite": false,
+      "title": "Pro tip: If you’re afraid to take the risk, write down in excruciating detail what you’re actually",
+      "url": "https://www.youtube.com/shorts/oy68bZKF6lI",
+      "thumbnailUrl": "https://i4.ytimg.com/vi/oy68bZKF6lI/hqdefault.jpg",
+      "publishedAt": "2026-12-19T08:24:43.000Z"
+    },
     {
       "id": "QA2YvX6wA44",
       "channelName": "Mark Builds Brands",
@@ -11,6 +61,16 @@
       "url": "https://www.youtube.com/shorts/QA2YvX6wA44",
       "thumbnailUrl": "https://i2.ytimg.com/vi/QA2YvX6wA44/hqdefault.jpg",
       "publishedAt": "2026-12-19T00:45:37.000Z"
+    },
+    {
+      "id": "Uh0ZqZppIy0",
+      "channelName": "Alex Hormozi",
+      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "favorite": false,
+      "title": "Recover your costs in 30 days so you can go get another customer.",
+      "url": "https://www.youtube.com/shorts/Uh0ZqZppIy0",
+      "thumbnailUrl": "https://i2.ytimg.com/vi/Uh0ZqZppIy0/hqdefault.jpg",
+      "publishedAt": "2026-12-19T00:24:32.000Z"
     },
     {
       "id": "5YQrwzXOAAE",
@@ -33,6 +93,26 @@
       "publishedAt": "2026-12-18T21:00:06.000Z"
     },
     {
+      "id": "hSDW6bF7N5U",
+      "channelName": "Alex Hormozi",
+      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "favorite": false,
+      "title": "People complained, but they didn't stop buying.",
+      "url": "https://www.youtube.com/shorts/hSDW6bF7N5U",
+      "thumbnailUrl": "https://i1.ytimg.com/vi/hSDW6bF7N5U/hqdefault.jpg",
+      "publishedAt": "2026-12-18T16:24:44.000Z"
+    },
+    {
+      "id": "dEieSyz2t-Q",
+      "channelName": "Tiana Asperjan",
+      "channelId": "UCMGOWVTVf-Ifmqo2o-xhlaw",
+      "favorite": true,
+      "title": "8 Creative Strategy RULES Every $100M Meta Brand Follows",
+      "url": "https://www.youtube.com/watch?v=dEieSyz2t-Q",
+      "thumbnailUrl": "https://i1.ytimg.com/vi/dEieSyz2t-Q/hqdefault.jpg",
+      "publishedAt": "2026-12-18T13:04:24.000Z"
+    },
+    {
       "id": "WVjuOl7k8Uc",
       "channelName": "D2C Diaries",
       "channelId": "UCaB1dzAwsxDp6vWqaH7ZNLg",
@@ -51,6 +131,16 @@
       "url": "https://www.youtube.com/watch?v=vz4m-2Suxvk",
       "thumbnailUrl": "https://i3.ytimg.com/vi/vz4m-2Suxvk/hqdefault.jpg",
       "publishedAt": "2026-12-18T10:30:10.000Z"
+    },
+    {
+      "id": "qB5_9rT-w58",
+      "channelName": "Alex Hormozi",
+      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "favorite": false,
+      "title": "Want to scale your biz fast?",
+      "url": "https://www.youtube.com/shorts/qB5_9rT-w58",
+      "thumbnailUrl": "https://i2.ytimg.com/vi/qB5_9rT-w58/hqdefault.jpg",
+      "publishedAt": "2026-12-18T08:24:23.000Z"
     },
     {
       "id": "7HCGLQFITcg",
@@ -343,16 +433,6 @@
       "publishedAt": "2026-12-15T03:15:05.000Z"
     },
     {
-      "id": "lZmJ0KW1RY4",
-      "channelName": "Alex Hormozi",
-      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "favorite": false,
-      "title": "If somebody else can figure it out, so can you.",
-      "url": "https://www.youtube.com/shorts/lZmJ0KW1RY4",
-      "thumbnailUrl": "https://i1.ytimg.com/vi/lZmJ0KW1RY4/hqdefault.jpg",
-      "publishedAt": "2026-12-15T00:24:42.000Z"
-    },
-    {
       "id": "NLRsyZPhyk4",
       "channelName": "Mark Builds Brands",
       "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
@@ -371,16 +451,6 @@
       "url": "https://www.youtube.com/shorts/BVwAfSxaESY",
       "thumbnailUrl": "https://i3.ytimg.com/vi/BVwAfSxaESY/hqdefault.jpg",
       "publishedAt": "2026-12-14T22:08:04.000Z"
-    },
-    {
-      "id": "dplx0vHq7zQ",
-      "channelName": "Alex Hormozi",
-      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "favorite": false,
-      "title": "Learn what one person can teach you, then go learn from the next.",
-      "url": "https://www.youtube.com/shorts/dplx0vHq7zQ",
-      "thumbnailUrl": "https://i1.ytimg.com/vi/dplx0vHq7zQ/hqdefault.jpg",
-      "publishedAt": "2026-12-14T16:24:25.000Z"
     },
     {
       "id": "aqfSgoKNWtY",
@@ -403,16 +473,6 @@
       "publishedAt": "2026-12-14T15:52:45.000Z"
     },
     {
-      "id": "tHSsOquoU5U",
-      "channelName": "Alex Hormozi",
-      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "favorite": false,
-      "title": "Making Money Isn't Hard. It's Misunderstood.",
-      "url": "https://www.youtube.com/watch?v=tHSsOquoU5U",
-      "thumbnailUrl": "https://i1.ytimg.com/vi/tHSsOquoU5U/hqdefault.jpg",
-      "publishedAt": "2026-12-14T14:00:05.000Z"
-    },
-    {
       "id": "C5Q4dutAi4s",
       "channelName": "Matthew Volkwyn",
       "channelId": "UCAZElQulz8T_xbaNPIgd8sw",
@@ -421,36 +481,6 @@
       "url": "https://www.youtube.com/watch?v=C5Q4dutAi4s",
       "thumbnailUrl": "https://i4.ytimg.com/vi/C5Q4dutAi4s/hqdefault.jpg",
       "publishedAt": "2026-12-14T13:44:13.000Z"
-    },
-    {
-      "id": "p2mj3WMmSbE",
-      "channelName": "Alex Hormozi",
-      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "favorite": false,
-      "title": "Let Your People Know",
-      "url": "https://www.youtube.com/shorts/p2mj3WMmSbE",
-      "thumbnailUrl": "https://i1.ytimg.com/vi/p2mj3WMmSbE/hqdefault.jpg",
-      "publishedAt": "2026-12-14T08:24:31.000Z"
-    },
-    {
-      "id": "Rd2I6WolGUw",
-      "channelName": "Alex Hormozi",
-      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "favorite": false,
-      "title": "A four-person team is harder to lose than one person with all the customers.",
-      "url": "https://www.youtube.com/shorts/Rd2I6WolGUw",
-      "thumbnailUrl": "https://i3.ytimg.com/vi/Rd2I6WolGUw/hqdefault.jpg",
-      "publishedAt": "2026-12-14T00:24:22.000Z"
-    },
-    {
-      "id": "TEdFn_zfaUw",
-      "channelName": "Alex Hormozi",
-      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "favorite": false,
-      "title": "Learn something that people want to buy from you.",
-      "url": "https://www.youtube.com/shorts/TEdFn_zfaUw",
-      "thumbnailUrl": "https://i1.ytimg.com/vi/TEdFn_zfaUw/hqdefault.jpg",
-      "publishedAt": "2026-12-13T16:24:22.000Z"
     },
     {
       "id": "maW1xnnlTIY",
@@ -873,16 +903,6 @@
       "publishedAt": "2026-11-29T13:00:16.000Z"
     },
     {
-      "id": "9WQz32PwrOU",
-      "channelName": "David Perell",
-      "channelId": "UC0a_pO439rhcyHBZq3AKdrw",
-      "favorite": false,
-      "title": "How To Make Strangers Like You - David Sedaris",
-      "url": "https://www.youtube.com/shorts/9WQz32PwrOU",
-      "thumbnailUrl": "https://i2.ytimg.com/vi/9WQz32PwrOU/hqdefault.jpg",
-      "publishedAt": "2026-11-28T07:00:28.000Z"
-    },
-    {
       "id": "unVi_u5fR6g",
       "channelName": "Spencer Pawliw",
       "channelId": "UCy1GQUIGW4ukubK7drCIwDQ",
@@ -1303,16 +1323,6 @@
       "publishedAt": "2026-10-29T16:46:24.000Z"
     },
     {
-      "id": "Hb0cSK9jg2k",
-      "channelName": "Fraser Cottrell",
-      "channelId": "UC8xkoDqgLjJq_lfi2DBfAQA",
-      "favorite": true,
-      "title": "Double your ad creative output with Canva #metaads",
-      "url": "https://www.youtube.com/shorts/Hb0cSK9jg2k",
-      "thumbnailUrl": "https://i1.ytimg.com/vi/Hb0cSK9jg2k/hqdefault.jpg",
-      "publishedAt": "2026-10-29T15:00:19.000Z"
-    },
-    {
       "id": "VZwAo-coUVs",
       "channelName": "Sarah Levinger",
       "channelId": "UCKwfjt_7PU5N_2fTfHemXXg",
@@ -1391,16 +1401,6 @@
       "url": "https://www.youtube.com/watch?v=oc3VPse4GCY",
       "thumbnailUrl": "https://i4.ytimg.com/vi/oc3VPse4GCY/hqdefault.jpg",
       "publishedAt": "2026-10-13T13:13:48.000Z"
-    },
-    {
-      "id": "ZJw17LUmoeU",
-      "channelName": "Tiana Asperjan",
-      "channelId": "UCMGOWVTVf-Ifmqo2o-xhlaw",
-      "favorite": true,
-      "title": "Persona Research for META ADS (Creative Strategy 2026)",
-      "url": "https://www.youtube.com/watch?v=ZJw17LUmoeU",
-      "thumbnailUrl": "https://i3.ytimg.com/vi/ZJw17LUmoeU/hqdefault.jpg",
-      "publishedAt": "2026-10-09T13:12:41.000Z"
     },
     {
       "id": "R00JtJ3al1E",
