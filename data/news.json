@@ -1,7 +1,63 @@
 {
-  "updatedAt": "2026-12-20T05:30:03.270Z",
+  "updatedAt": "2026-12-21T05:54:37.134Z",
   "mode": "live",
   "items": [
+    {
+      "id": "54a13b16d426",
+      "source": "Common Thread Collective",
+      "title": "Google Just Admitted Clicks Are Declining in AI Search, Then Deleted the Post. What Every Ecommerce Brand Must Do Now.",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/google-just-admitted-clicks-are-declining-in-ai-search-then-deleted-the-post-what-every-ecommerce-brand-must-do-now",
+      "publishedAt": "2026-12-21T02:05:43.000Z",
+      "summary": "On December 20, 2026, Google Cloud published and then deleted a blog post explicitly stating that \"far fewer people click through to see the source\" with AI search features, confirming what ecommerce brands have been measuring for months. More"
+    },
+    {
+      "id": "c44dfa3dc8a4",
+      "source": "Social Media Today",
+      "title": "Instagram chief says adding ‘link in bio’ won’t impact reach",
+      "url": "https://www.socialmediatoday.com/news/instagram-chief-says-adding-link-in-bio-wont-impact-reach/886394/",
+      "publishedAt": "2026-12-20T23:17:11.000Z",
+      "summary": "In a new post, Adam Mosseri told creators that this and other common phrases such as &ldquo;sale&rdquo; won’t impact engagement, but posting overly promotional content might."
+    },
+    {
+      "id": "1d6f48a8baf4",
+      "source": "Social Media Today",
+      "title": "Threads wants to improve the reach of link posts",
+      "url": "https://www.socialmediatoday.com/news/threads-wants-to-improve-the-reach-of-link-posts/886390/",
+      "publishedAt": "2026-12-20T21:11:33.000Z",
+      "summary": "App developers have refined the detection of low-quality links in order to prioritize the sharing of more reliable information."
+    },
+    {
+      "id": "9782a4c78f25",
+      "source": "Common Thread Collective",
+      "title": "Google Just Admitted AI Search Kills Click-Throughs: What Ecommerce Brands Must Do Now",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/google-just-admitted-ai-search-kills-click-throughs-what-ecommerce-brands-must-do-now",
+      "publishedAt": "2026-12-20T21:07:21.000Z",
+      "summary": "On December 20, 2026, Google published a blog post explicitly stating that AI search engines deliver far fewer click-throughs to source websites. Here is what ecommerce brands must do now to stay visible in AI-powered search. More"
+    },
+    {
+      "id": "0a7cb42d4591",
+      "source": "Common Thread Collective",
+      "title": "Google Cloud Just Told Ecommerce Brands to Publish Markdown and llms.txt So AI Crawlers Can Read Your Store. Here Is What to Do Now.",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/google-cloud-just-told-ecommerce-brands-to-publish-markdown-and-llms-txt-so-ai-crawlers-can-read-your-store-here-is-what-to-do-now",
+      "publishedAt": "2026-12-20T16:09:57.000Z",
+      "summary": "On December 20, 2026, Google Cloud published official guidance recommending that ecommerce sites publish Markdown versions of their pages and an llms.txt file so AI crawlers can read product data, prices, and specs from JavaScript-heavy Shopify storefronts. More"
+    },
+    {
+      "id": "78fbb9c819cb",
+      "source": "Common Thread Collective",
+      "title": "3x Return on TikTok Shop: Inside the Three Revenue Buckets Driving $12.3K for a Lifestyle Brand",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-impact-case-study-highland",
+      "publishedAt": "2026-12-20T14:00:27.000Z",
+      "summary": "Lifestyle Brand · TikTok Shop Impact · Dec 2026 ROSI — Revenue on Spend Investment $3.01 per $1 of fully-loaded cost ▼ 9.3% vs prior period Strong Return $1.00 = breakeven Three dollars back for every one invested. For this lifestyle brand, TikTok Shop isn't just a sales channel…"
+    },
+    {
+      "id": "0a73a02aed53",
+      "source": "Common Thread Collective",
+      "title": "A $2.07 ROSI on TikTok Shop: What 'Just Above Breakeven' Actually Looks Like for a Supplements Brand",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-impact-case-study-heart-soil",
+      "publishedAt": "2026-12-20T08:00:28.000Z",
+      "summary": "Health supplements Brand · TikTok Shop Impact · Dec 2026 ROSI — Revenue on Spend Investment $2.07 per $1 of fully-loaded cost ▼ 6.1% vs prior period Strong Return $1.00 = breakeven A $2.07 ROSI doesn't make headlines. But for this health supplements brand, it means something imp…"
+    },
     {
       "id": "9ebd7bc750c5",
       "source": "Common Thread Collective",
@@ -921,14 +977,6 @@
       "url": "https://www.jonloomer.com/meta-one-business-plans/",
       "publishedAt": "2026-09-22T11:30:34.000Z",
       "summary": "Compare Meta One Business plans across Essential, Advanced, Expert, and Max, including pricing, features, limits, and overall value. The post Meta One Business Plans: What You Get at Each Tier appeared first on Jon Loomer Digital ."
-    },
-    {
-      "id": "97244682af84",
-      "source": "Jon Loomer",
-      "title": "What is the Landing Page Experience Enhancement?",
-      "url": "https://www.jonloomer.com/qvt/landing-page-experience-enhancement/",
-      "publishedAt": "2026-09-21T13:30:56.000Z",
-      "summary": "If you’ve enabled the option to test new AI generation features in Advertising Settings, you may see a new enhancement. I’ve had these test features enabled for a few years now, but there haven’t been many changes in a while. But of the eleven features that can currently be test…"
     }
   ]
 }
