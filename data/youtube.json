@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-21T05:54:35.319Z",
+  "updatedAt": "2026-12-22T05:44:07.397Z",
   "mode": "live",
   "videos": [
+    {
+      "id": "lVcVP2a8ckE",
+      "channelName": "Alex Hormozi",
+      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "favorite": false,
+      "title": "The terror I had was that I would win.",
+      "url": "https://www.youtube.com/shorts/lVcVP2a8ckE",
+      "thumbnailUrl": "https://i1.ytimg.com/vi/lVcVP2a8ckE/hqdefault.jpg",
+      "publishedAt": "2026-12-22T00:24:27.000Z"
+    },
+    {
+      "id": "XSe8C6V7dVk",
+      "channelName": "Alex Hormozi",
+      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "favorite": false,
+      "title": "How could I have known that at the time?",
+      "url": "https://www.youtube.com/shorts/XSe8C6V7dVk",
+      "thumbnailUrl": "https://i1.ytimg.com/vi/XSe8C6V7dVk/hqdefault.jpg",
+      "publishedAt": "2026-12-21T16:24:32.000Z"
+    },
+    {
+      "id": "cvKwZGkPM6E",
+      "channelName": "Alex Hormozi",
+      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "favorite": false,
+      "title": "You can always build another business. But not another reputation.",
+      "url": "https://www.youtube.com/shorts/cvKwZGkPM6E",
+      "thumbnailUrl": "https://i4.ytimg.com/vi/cvKwZGkPM6E/hqdefault.jpg",
+      "publishedAt": "2026-12-21T08:24:24.000Z"
+    },
     {
       "id": "fYK9t4UIJUs",
       "channelName": "Alex Hormozi",
@@ -27,7 +57,7 @@
       "channelName": "Alex Hormozi",
       "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
       "favorite": false,
-      "title": "How To Make Money So Effectively It Feels ILLEGAL (2027)",
+      "title": "How to Get So Rich in 2027 That It Feels ILLEGAL",
       "url": "https://www.youtube.com/watch?v=D_Np8NOkkXA",
       "thumbnailUrl": "https://i1.ytimg.com/vi/D_Np8NOkkXA/hqdefault.jpg",
       "publishedAt": "2026-12-20T15:04:26.000Z"
@@ -283,16 +313,6 @@
       "publishedAt": "2026-12-17T01:45:16.000Z"
     },
     {
-      "id": "eA-RyxSHsCQ",
-      "channelName": "Alex Hormozi",
-      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "favorite": false,
-      "title": "No one's even thinking about you.",
-      "url": "https://www.youtube.com/shorts/eA-RyxSHsCQ",
-      "thumbnailUrl": "https://i2.ytimg.com/vi/eA-RyxSHsCQ/hqdefault.jpg",
-      "publishedAt": "2026-12-17T00:24:35.000Z"
-    },
-    {
       "id": "yHtAtkLAEMQ",
       "channelName": "Mark Builds Brands",
       "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
@@ -323,16 +343,6 @@
       "publishedAt": "2026-12-16T21:00:03.000Z"
     },
     {
-      "id": "gbhJu0QK1ZE",
-      "channelName": "Alex Hormozi",
-      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "favorite": false,
-      "title": "Look at your best attempts and figure out what made them different.",
-      "url": "https://www.youtube.com/shorts/gbhJu0QK1ZE",
-      "thumbnailUrl": "https://i4.ytimg.com/vi/gbhJu0QK1ZE/hqdefault.jpg",
-      "publishedAt": "2026-12-16T16:24:53.000Z"
-    },
-    {
       "id": "5fOdEUZUGhY",
       "channelName": "David Perell",
       "channelId": "UC0a_pO439rhcyHBZq3AKdrw",
@@ -341,16 +351,6 @@
       "url": "https://www.youtube.com/watch?v=5fOdEUZUGhY",
       "thumbnailUrl": "https://i2.ytimg.com/vi/5fOdEUZUGhY/hqdefault.jpg",
       "publishedAt": "2026-12-16T14:00:20.000Z"
-    },
-    {
-      "id": "eOUqaM7WrmU",
-      "channelName": "Alex Hormozi",
-      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "favorite": false,
-      "title": "$1 Billion A Year Doesn't Sound Bad..",
-      "url": "https://www.youtube.com/shorts/eOUqaM7WrmU",
-      "thumbnailUrl": "https://i2.ytimg.com/vi/eOUqaM7WrmU/hqdefault.jpg",
-      "publishedAt": "2026-12-16T08:24:39.000Z"
     },
     {
       "id": "njY_9-T1OVs",
