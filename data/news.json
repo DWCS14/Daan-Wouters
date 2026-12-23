@@ -1,7 +1,79 @@
 {
-  "updatedAt": "2026-12-22T05:44:09.139Z",
+  "updatedAt": "2026-12-23T05:44:23.205Z",
   "mode": "live",
   "items": [
+    {
+      "id": "04d8ed2ea036",
+      "source": "Common Thread Collective",
+      "title": "Shopify Shell Is Live: AI Agents Now Build Custom Software for Every Ecommerce Business",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/shopify-shell-is-live-ai-agents-now-build-custom-software-for-every-ecommerce-business",
+      "publishedAt": "2026-12-23T02:07:53.000Z",
+      "summary": "On December 21, 2026, Shopify announced Shell, a new platform that lets a team of AI agents build fully custom software for any Shopify merchant — storefronts, internal apps, and business automations without a developer, powered by Shopify's core infrastructure. More"
+    },
+    {
+      "id": "e21c65f1215e",
+      "source": "Social Media Today",
+      "title": "Meta adds more data to help connect ads to conversions",
+      "url": "https://www.socialmediatoday.com/news/meta-adds-more-data-to-help-connect-ads-to-conversions/886665/",
+      "publishedAt": "2026-12-22T22:05:57.000Z",
+      "summary": "A new option is designed to match ad response events to individual customers across an extended timeframe."
+    },
+    {
+      "id": "5747b03a0fa7",
+      "source": "Social Media Today",
+      "title": "Meta introduces whitepaper series exploring AI for marketers",
+      "url": "https://www.socialmediatoday.com/news/meta-introduces-whitepaper-series-exploring-ai-for-marketers/886654/",
+      "publishedAt": "2026-12-22T21:22:25.000Z",
+      "summary": "The first publication takes a measured approach to effectively using artificial technology in combination with human expertise."
+    },
+    {
+      "id": "2ee8eeab3331",
+      "source": "Common Thread Collective",
+      "title": "Google Is Testing New Ad Formats Inside AI Mode and AI Overviews: What Ecommerce Brands Must Do Right Now",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/google-is-testing-new-ad-formats-inside-ai-mode-and-ai-overviews-what-ecommerce-brands-must-do-right-now",
+      "publishedAt": "2026-12-22T21:04:29.000Z",
+      "summary": "On December 22, 2026, Google confirmed it is testing new ad formats embedded inside AI Mode and AI Overviews, including Intentional Discovery, a Gemini-powered sponsored section inside AI-generated answers. For ecommerce brands, this signals a structural shift in how Google Sear…"
+    },
+    {
+      "id": "78484fe2d169",
+      "source": "Social Media Today",
+      "title": "Meta will scan Muse interactions for ad targeting data",
+      "url": "https://www.socialmediatoday.com/news/meta-will-scan-muse-interactions-for-ad-targeting-data/886651/",
+      "publishedAt": "2026-12-22T19:43:23.000Z",
+      "summary": "Axios reported that the artificial intelligence agent will share summary profiles of users’ interests and shopping to refine ad tracking systems."
+    },
+    {
+      "id": "3e1a63ce4cfa",
+      "source": "Common Thread Collective",
+      "title": "Shopify Just Added Per-Product Funnel Analytics: What Ecommerce Brands Must Do Now",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/shopify-just-added-per-product-funnel-analytics-what-ecommerce-brands-must-do-now",
+      "publishedAt": "2026-12-22T16:06:41.000Z",
+      "summary": "On December 22, 2026, Shopify launched product sessions analytics, a new native reporting feature that shows exactly how shoppers interact with each individual product in your store. More"
+    },
+    {
+      "id": "1ccab9dfe61b",
+      "source": "Common Thread Collective",
+      "title": "$277K in Revenue, $173K in Profit: TikTok Shop at Scale for a Personal Care Brand",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-rosi-personal-care-brand",
+      "publishedAt": "2026-12-22T14:00:39.000Z",
+      "summary": "Personal care Brand · TikTok Shop Impact · Dec 2026 ROSI — Revenue on Spend Investment $2.67 per $1 of fully-loaded cost ▲ 11.4% vs prior period Strong Return $1.00 = breakeven This isn't an experiment. At $103.7K in fully-loaded cost driving $277.3K in revenue , this personal c…"
+    },
+    {
+      "id": "14bb27ff7690",
+      "source": "Jon Loomer",
+      "title": "Match More Events to Your Customers: How Meta’s New Feature Works",
+      "url": "https://www.jonloomer.com/match-more-events-to-your-customers/",
+      "publishedAt": "2026-12-22T12:30:21.000Z",
+      "summary": "Meta uses a 90-day cookie to match more events to your customers. Here’s how it works and what it means for ad reporting. The post Match More Events to Your Customers: How Meta’s New Feature Works appeared first on Jon Loomer Digital ."
+    },
+    {
+      "id": "ded64edc7cc9",
+      "source": "Common Thread Collective",
+      "title": "$42.7K in Driven Revenue from TikTok Shop: How an Apparel Brand Measured the Full Picture",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-rosi-apparel-brand",
+      "publishedAt": "2026-12-22T08:00:36.000Z",
+      "summary": "Apparel Brand · TikTok Shop Impact · Dec 2026 ROSI — Revenue on Spend Investment $2.82 per $1 of fully-loaded cost ▼ 5.3% vs prior period Strong Return $1.00 = breakeven Platform reporting showed one number. The Prophit System showed something very different. For this apparel br…"
+    },
     {
       "id": "045e1e8bce9c",
       "source": "Common Thread Collective",
@@ -27,12 +99,28 @@
       "summary": "Under in-stream placements, there’s a new one you may not recognize: Facebook Reel Overlay. What is it? Let’s take a closer look… An Old Placement With a New Name If you’re observant, you also know that a placement is missing: Ads on Facebook Reels. This is simply a name change.…"
     },
     {
+      "id": "391af301e6f2",
+      "source": "Common Thread Collective",
+      "title": "When TikTok Shop Isn't Working Yet: What a $0.57 ROSI Tells You About the Path Forward",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-rosi-wellness-brand",
+      "publishedAt": "2026-12-21T14:00:40.000Z",
+      "summary": "Wellness Brand · TikTok Shop Impact · Dec 2026 What Does TikTok Shop ROSI for a Wellness Brand Mean for Your Campaigns? This update changes how TikTok prioritizes and delivers ads to your target audience. Brands that adapt their bidding strategy and creative approach early will…"
+    },
+    {
       "id": "5ae781a41f03",
       "source": "Common Thread Collective",
       "title": "When TikTok Shop Isn't Working Yet: What a $0.57 ROSI Tells You About the Path Forward",
       "url": "https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-impact-case-study-manukora",
       "publishedAt": "2026-12-21T14:00:40.000Z",
       "summary": "Wellness Brand · TikTok Shop Impact · Dec 2026 What Does TikTok Shop Impact Case Study Manukora Mean for Your Campaigns? This update changes how TikTok prioritizes and delivers ads to your target audience. Brands that adapt their bidding strategy and creative approach early will…"
+    },
+    {
+      "id": "bd54b0e7592b",
+      "source": "Common Thread Collective",
+      "title": "This Accessories Brand Is Below 2x on TikTok Shop. Here's Why They're Still Scaling.",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-rosi-accessories-brand",
+      "publishedAt": "2026-12-21T08:00:38.000Z",
+      "summary": "Accessories Brand · TikTok Shop Impact · Dec 2026 What Does TikTok Shop ROSI for an Accessories Brand Mean for Your Campaigns? This update changes how TikTok prioritizes and delivers ads to your target audience. Brands that adapt their bidding strategy and creative approach earl…"
     },
     {
       "id": "214f12137cd9",
@@ -83,12 +171,28 @@
       "summary": "On December 20, 2026, Google Cloud published official guidance recommending that ecommerce sites publish Markdown versions of their pages and an llms.txt file so AI crawlers can read product data, prices, and specs from JavaScript-heavy Shopify storefronts. More"
     },
     {
+      "id": "8294db4c26a5",
+      "source": "Common Thread Collective",
+      "title": "3x Return on TikTok Shop: Inside the Three Revenue Buckets Driving $12.3K for a Lifestyle Brand",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-rosi-lifestyle-brand",
+      "publishedAt": "2026-12-20T14:00:27.000Z",
+      "summary": "Lifestyle Brand · TikTok Shop Impact · Dec 2026 What Does TikTok Shop ROSI for a Lifestyle Brand Mean for Your Campaigns? This update changes how TikTok prioritizes and delivers ads to your target audience. Brands that adapt their bidding strategy and creative approach early wil…"
+    },
+    {
       "id": "78fbb9c819cb",
       "source": "Common Thread Collective",
       "title": "3x Return on TikTok Shop: Inside the Three Revenue Buckets Driving $12.3K for a Lifestyle Brand",
       "url": "https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-impact-case-study-highland",
       "publishedAt": "2026-12-20T14:00:27.000Z",
       "summary": "Lifestyle Brand · TikTok Shop Impact · Dec 2026 What Does TikTok Shop Impact Case Study Highland Mean for Your Campaigns? This update changes how TikTok prioritizes and delivers ads to your target audience. Brands that adapt their bidding strategy and creative approach early wil…"
+    },
+    {
+      "id": "180c72fcebb2",
+      "source": "Common Thread Collective",
+      "title": "A $2.07 ROSI on TikTok Shop: What 'Just Above Breakeven' Actually Looks Like for a Supplements Brand",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-rosi-health-supplements-brand",
+      "publishedAt": "2026-12-20T08:00:28.000Z",
+      "summary": "Health supplements Brand · TikTok Shop Impact · Dec 2026 ROSI — Revenue on Spend Investment $2.07 per $1 of fully-loaded cost ▼ 6.1% vs prior period Strong Return $1.00 = breakeven A $2.07 ROSI doesn't make headlines. But for this health supplements brand, it means something imp…"
     },
     {
       "id": "0a73a02aed53",
@@ -123,12 +227,28 @@
       "summary": "On December 16, 2026, Shopify announced 6 new updated triggers for Shopify Flow: company, inventory transfer, inventory shipment, page, blog, and article. Here is what ecommerce brands should automate first. More"
     },
     {
+      "id": "96f59235efa3",
+      "source": "Common Thread Collective",
+      "title": "How TikTok Shop Drove $73.7K in Revenue Across Three Channels for a Men's Grooming Brand",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-rosi-mens-grooming-brand",
+      "publishedAt": "2026-12-19T14:00:31.000Z",
+      "summary": "Men's grooming Brand · TikTok Shop Impact · Dec 2026 ROSI — Revenue on Spend Investment $2.32 per $1 of fully-loaded cost ▼ 6.8% vs prior period Strong Return $1.00 = breakeven At $31.8K in fully-loaded cost , this men's grooming brand isn't dabbling in TikTok Shop — they're run…"
+    },
+    {
       "id": "a7b80fd02c0e",
       "source": "Common Thread Collective",
       "title": "How TikTok Shop Drove $73.7K in Revenue Across Three Channels for a Men's Grooming Brand",
       "url": "https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-impact-case-study-every-man-jack",
       "publishedAt": "2026-12-19T14:00:31.000Z",
       "summary": "Men's grooming Brand · TikTok Shop Impact · Dec 2026 ROSI — Revenue on Spend Investment $2.32 per $1 of fully-loaded cost ▼ 6.8% vs prior period Strong Return $1.00 = breakeven At $31.8K in fully-loaded cost , this men's grooming brand isn't dabbling in TikTok Shop — they're run…"
+    },
+    {
+      "id": "ffb04356a9aa",
+      "source": "Common Thread Collective",
+      "title": "251% Return on TikTok Shop Spend: How an Athletic Gear Brand Turned $1,692 Into $5,934",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-rosi-athletic-gear-brand",
+      "publishedAt": "2026-12-19T08:00:27.000Z",
+      "summary": "Athletic gear Brand · TikTok Shop Impact · Dec 2026 ROSI — Revenue on Spend Investment $3.51 per $1 of fully-loaded cost ▲ 4.3% vs prior period Strong Return $1.00 = breakeven You don't need a massive budget to prove TikTok Shop works. This athletic gear brand spent $1,692 in fu…"
     },
     {
       "id": "5d7e0286c416",
@@ -179,12 +299,28 @@
       "summary": "On December 18, 2026, Google confirmed its December 2026 Core Update finished rolling out after 16 days. Here is what every ecommerce brand must audit before the January 2027 update hits. More"
     },
     {
+      "id": "fb6d91dd2ce3",
+      "source": "Common Thread Collective",
+      "title": "TikTok Shop Is Profitable for This Beauty Brand — But the Real Value Isn't Where You'd Expect",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-rosi-beauty-brand",
+      "publishedAt": "2026-12-18T14:00:35.000Z",
+      "summary": "Beauty Brand · TikTok Shop Impact · Dec 2026 What Does TikTok Shop ROSI for a Beauty Brand Mean for Your Campaigns? This update changes how TikTok prioritizes and delivers ads to your target audience. Brands that adapt their bidding strategy and creative approach early will main…"
+    },
+    {
       "id": "10ba7ab4c1b7",
       "source": "Common Thread Collective",
       "title": "TikTok Shop Is Profitable for This Beauty Brand — But the Real Value Isn't Where You'd Expect",
       "url": "https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-impact-case-study-city-beauty",
       "publishedAt": "2026-12-18T14:00:35.000Z",
       "summary": "Beauty Brand · TikTok Shop Impact · Dec 2026 What Does TikTok Shop Impact Case Study City Beauty Mean for Your Campaigns? This update changes how TikTok prioritizes and delivers ads to your target audience. Brands that adapt their bidding strategy and creative approach early wil…"
+    },
+    {
+      "id": "7d74ce6f3741",
+      "source": "Common Thread Collective",
+      "title": "This Oral Care Brand Got $3.30 Back for Every $1 Spent on TikTok Shop — Here's the Full Breakdown",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-rosi-oral-care-brand",
+      "publishedAt": "2026-12-18T08:00:28.000Z",
+      "summary": "Oral care Brand · TikTok Shop Impact · Dec 2026 ROSI — Revenue on Spend Investment $3.30 per $1 of fully-loaded cost ▲ 3.0% vs prior period Strong Return $1.00 = breakeven For every dollar this oral care brand invested in TikTok Shop — creator sampling, GMV Max, content producti…"
     },
     {
       "id": "bd703fbf6627",
