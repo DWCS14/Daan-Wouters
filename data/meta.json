@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-23T05:44:23.603Z",
+  "lastRun": "2026-12-24T05:46:12.808Z",
   "sources": {
     "trendtrack": {
       "status": "mock",
-      "lastSuccess": "2026-12-23T05:44:23.408Z",
+      "lastSuccess": "2026-12-24T05:46:12.564Z",
       "message": "Geen API-key: voorbeelddata"
     },
     "youtube": {
       "status": "error",
       "lastSuccess": "2026-12-18T05:37:34.183Z",
-      "message": "Alle kanalen mislukt; oude data blijft staan"
+      "message": "Mislukt: Fraser Cottrell, Tiana Asperjan, Spencer Pawliw, Sarah Levinger, Dara Denney, David Perell, Matthew Volkwyn, Mark Builds Brands, D2C Diaries"
     },
     "news": {
       "status": "ok",
-      "lastSuccess": "2026-12-23T05:44:23.206Z",
-      "message": "4 feeds, 143 berichten"
+      "lastSuccess": "2026-12-24T05:46:12.328Z",
+      "message": "4 feeds, 151 berichten"
     },
     "metaAdLibrary": {
       "status": "mock",
-      "lastSuccess": "2026-12-23T05:44:23.603Z",
+      "lastSuccess": "2026-12-24T05:46:12.808Z",
       "message": "Geen token: nog niet gekoppeld"
     }
   },
@@ -31,7 +31,7 @@
     "creditsRemaining": null,
     "dailyMaxAds": 200
   },
-  "lastScheduledDate": "2026-12-23",
+  "lastScheduledDate": "2026-12-24",
   "metaAdLibrary": {
     "mode": "mock",
     "date": "2026-12-12",

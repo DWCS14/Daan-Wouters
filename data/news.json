@@ -1,7 +1,71 @@
 {
-  "updatedAt": "2026-12-23T05:44:23.205Z",
+  "updatedAt": "2026-12-24T05:46:12.327Z",
   "mode": "live",
   "items": [
+    {
+      "id": "520f0dbda00f",
+      "source": "Common Thread Collective",
+      "title": "Shopify Chargeback Reports Now Use the Unified Disputes Dataset. Here Is What Every Ecommerce Brand Must Do Before October 2027.",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/shopify-chargeback-reports-now-use-the-unified-disputes-dataset-here-is-what-every-ecommerce-brand-must-do-before-october-2027",
+      "publishedAt": "2026-12-24T02:11:58.000Z",
+      "summary": "On December 22, 2026, Shopify announced that all chargeback metrics now live in the unified Disputes dataset in Shopify Analytics. For ecommerce brands running custom chargeback reports, this means your saved reports pulling from the old data model will stop working in October 2…"
+    },
+    {
+      "id": "e553bdf2a2b4",
+      "source": "Common Thread Collective",
+      "title": "Google Is About to Penalize Paid AI Visibility Placements. Here Is What Every Ecommerce Brand Must Do Now.",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/google-is-about-to-penalize-paid-ai-visibility-placements-here-is-what-every-ecommerce-brand-must-do-now",
+      "publishedAt": "2026-12-24T02:10:45.000Z",
+      "summary": "On December 23, 2026, Google signaled an imminent update to its site reputation abuse policy targeting publishers and brands that pay for AI visibility advertising, a practice where sponsored content is optimized to appear in AI search answers. For ecommerce brands running AI-ch…"
+    },
+    {
+      "id": "571d8e9bab47",
+      "source": "Common Thread Collective",
+      "title": "Google Search Console Now Has a Free MCP Server. Here Is What Every Ecommerce Brand Must Do Now.",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/google-search-console-now-has-a-free-mcp-server-here-is-what-every-ecommerce-brand-must-do-now",
+      "publishedAt": "2026-12-24T02:09:20.000Z",
+      "summary": "On December 23, 2026, Google confirmed the existence of an undocumented Model Context Protocol (MCP) server for Search Console at searchconsole.googleapis.com/mcp. For ecommerce brands running AI-assisted SEO workflows, this means you now have direct, free access to your clicks,…"
+    },
+    {
+      "id": "0d22df2fedff",
+      "source": "Common Thread Collective",
+      "title": "Google Is Banning AI Agents from Ad Manager, SA360, and DV360 in January 2027: What Ecommerce Brands Must Do Now",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/google-is-banning-ai-agents-from-ad-manager-sa360-and-dv360-in-january-2027-what-ecommerce-brands-must-do-now",
+      "publishedAt": "2026-12-23T21:07:34.000Z",
+      "summary": "On December 22, 2026, Google confirmed it is updating its Platform Program Policies in January 2027 to prohibit unauthorized autonomous browser access across Google Ad Manager, Search Ads 360, DV360, CM360, and Authorized Buyers. More"
+    },
+    {
+      "id": "422483731361",
+      "source": "Common Thread Collective",
+      "title": "Google Is Banning Unauthorized AI Agents from Ad Manager in January 2027. Here Is What Every Ecommerce Brand Must Do Now.",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/google-is-banning-unauthorized-ai-agents-from-ad-manager-in-january-2027-here-is-what-every-ecommerce-brand-must-do-now",
+      "publishedAt": "2026-12-23T16:08:44.000Z",
+      "summary": "On December 23, 2026, Google announced it will ban unauthorized AI agents, agentic browsers, and automated scripts from its ad platform UIs starting January 2027. For ecommerce brands using third-party automation tools to manage Google Ad Manager or Search Ads 360, this means th…"
+    },
+    {
+      "id": "a61412dcca8c",
+      "source": "Common Thread Collective",
+      "title": "Shopify Just Added Product-Level Session Tracking to Analytics. Here Is What Every Ecommerce Brand Must Do Now.",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/shopify-just-added-product-level-session-tracking-to-analytics-here-is-what-every-ecommerce-brand-must-do-now",
+      "publishedAt": "2026-12-23T16:07:29.000Z",
+      "summary": "On December 22, 2026, Shopify launched product sessions reporting in Shopify Analytics, giving ecommerce brands a full funnel view for every product: views, add-to-cart, checkout, and purchase. For brands running 7-figure to 9-figure stores, this means identifying conversion kil…"
+    },
+    {
+      "id": "db7b004bd598",
+      "source": "Common Thread Collective",
+      "title": "$916K in TikTok Shop Revenue at a 3.66x Return: The Highest-Volume Program in Our Portfolio",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-rosi-premium-accessories-brand",
+      "publishedAt": "2026-12-23T14:00:27.000Z",
+      "summary": "Premium accessories Brand · TikTok Shop Impact · Dec 2026 ROSI — Revenue on Spend Investment $3.66 per $1 of fully-loaded cost ▲ 5.5% vs prior period Strong Return $1.00 = breakeven Nine hundred sixteen thousand dollars in driven revenue. $666K in contribution profit . A 3.66x r…"
+    },
+    {
+      "id": "d8c0460fe411",
+      "source": "Common Thread Collective",
+      "title": "ROSI Up 14.2% Period Over Period: How a Consumer Goods Brand Is Compounding on TikTok Shop",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-rosi-consumer-goods-brand",
+      "publishedAt": "2026-12-23T08:00:19.000Z",
+      "summary": "Consumer goods Brand · TikTok Shop Impact · Dec 2026 ROSI — Revenue on Spend Investment $1.44 per $1 of fully-loaded cost ▲ 14.2% vs prior period Profitable $1.00 = breakeven The headline number — $1.44 ROSI — is modest. But the trajectory tells a bigger story. This consumer goo…"
+    },
     {
       "id": "04d8ed2ea036",
       "source": "Common Thread Collective",
