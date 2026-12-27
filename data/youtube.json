@@ -1,7 +1,27 @@
 {
-  "updatedAt": "2026-12-26T05:36:02.474Z",
+  "updatedAt": "2026-12-27T05:38:45.647Z",
   "mode": "live",
   "videos": [
+    {
+      "id": "Wgk__FmJW-4",
+      "channelName": "Spencer Pawliw",
+      "channelId": "UCy1GQUIGW4ukubK7drCIwDQ",
+      "favorite": true,
+      "title": "Don’t make this mistake with your ads. #ecom",
+      "url": "https://www.youtube.com/shorts/Wgk__FmJW-4",
+      "thumbnailUrl": "https://i4.ytimg.com/vi/Wgk__FmJW-4/hqdefault.jpg",
+      "publishedAt": "2026-12-26T20:48:20.000Z"
+    },
+    {
+      "id": "swFW4qA336o",
+      "channelName": "David Perell",
+      "channelId": "UC0a_pO439rhcyHBZq3AKdrw",
+      "favorite": false,
+      "title": "Top Authors Keep Rewriting The Same Book - Jodi Picoult",
+      "url": "https://www.youtube.com/shorts/swFW4qA336o",
+      "thumbnailUrl": "https://i4.ytimg.com/vi/swFW4qA336o/hqdefault.jpg",
+      "publishedAt": "2026-12-26T08:00:22.000Z"
+    },
     {
       "id": "zDetWcs0Pjc",
       "channelName": "Mark Builds Brands",
@@ -743,16 +763,6 @@
       "publishedAt": "2026-12-07T14:00:12.000Z"
     },
     {
-      "id": "4EY5hb7j0hM",
-      "channelName": "David Perell",
-      "channelId": "UC0a_pO439rhcyHBZq3AKdrw",
-      "favorite": false,
-      "title": "Being A Writer Ruined Lord of The Rings For Him",
-      "url": "https://www.youtube.com/shorts/4EY5hb7j0hM",
-      "thumbnailUrl": "https://i1.ytimg.com/vi/4EY5hb7j0hM/hqdefault.jpg",
-      "publishedAt": "2026-12-06T23:45:01.000Z"
-    },
-    {
       "id": "qmiNICKG8nY",
       "channelName": "Spencer Pawliw",
       "channelId": "UCy1GQUIGW4ukubK7drCIwDQ",
@@ -1041,16 +1051,6 @@
       "url": "https://www.youtube.com/shorts/uxAUtAVxBl8",
       "thumbnailUrl": "https://i2.ytimg.com/vi/uxAUtAVxBl8/hqdefault.jpg",
       "publishedAt": "2026-11-24T15:06:05.000Z"
-    },
-    {
-      "id": "2VZecAh6dbQ",
-      "channelName": "Spencer Pawliw",
-      "channelId": "UCy1GQUIGW4ukubK7drCIwDQ",
-      "favorite": true,
-      "title": "20 year olds are hitting $1.1M/days in ecom",
-      "url": "https://www.youtube.com/watch?v=2VZecAh6dbQ",
-      "thumbnailUrl": "https://i3.ytimg.com/vi/2VZecAh6dbQ/hqdefault.jpg",
-      "publishedAt": "2026-11-23T16:00:09.000Z"
     },
     {
       "id": "w6VHREB2Kdk",

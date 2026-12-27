@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-26T05:36:05.176Z",
+  "lastRun": "2026-12-27T05:38:48.074Z",
   "sources": {
     "trendtrack": {
       "status": "mock",
-      "lastSuccess": "2026-12-26T05:36:04.970Z",
+      "lastSuccess": "2026-12-27T05:38:47.879Z",
       "message": "Geen API-key: voorbeelddata"
     },
     "youtube": {
       "status": "error",
       "lastSuccess": "2026-12-18T05:37:34.183Z",
-      "message": "Mislukt: Sarah Levinger"
+      "message": "Mislukt: Fraser Cottrell, Sarah Levinger, Mark Builds Brands, Alex Hormozi"
     },
     "news": {
       "status": "ok",
-      "lastSuccess": "2026-12-26T05:36:04.790Z",
+      "lastSuccess": "2026-12-27T05:38:47.677Z",
       "message": "4 feeds, 157 berichten"
     },
     "metaAdLibrary": {
       "status": "mock",
-      "lastSuccess": "2026-12-26T05:36:05.176Z",
+      "lastSuccess": "2026-12-27T05:38:48.074Z",
       "message": "Geen token: nog niet gekoppeld"
     }
   },
@@ -31,7 +31,7 @@
     "creditsRemaining": null,
     "dailyMaxAds": 200
   },
-  "lastScheduledDate": "2026-12-26",
+  "lastScheduledDate": "2026-12-27",
   "metaAdLibrary": {
     "mode": "mock",
     "date": "2026-12-12",
