@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T05:38:47.677Z",
+  "updatedAt": "2026-12-28T05:56:02.614Z",
   "mode": "live",
   "items": [
     {
@@ -128,15 +128,15 @@
       "title": "Meta adds more data to help connect ads to conversions",
       "url": "https://www.socialmediatoday.com/news/meta-adds-more-data-to-help-connect-ads-to-conversions/886665/",
       "publishedAt": "2026-12-22T22:05:57.000Z",
-      "summary": "A new feature is designed to match ad response events to individual customers across an extended time frame."
+      "summary": "A new option is designed to match ad response events to individual customers across an extended timeframe."
     },
     {
       "id": "5747b03a0fa7",
       "source": "Social Media Today",
-      "title": "Meta introduces white paper series exploring AI for marketers",
+      "title": "Meta introduces whitepaper series exploring AI for marketers",
       "url": "https://www.socialmediatoday.com/news/meta-introduces-whitepaper-series-exploring-ai-for-marketers/886654/",
       "publishedAt": "2026-12-22T21:22:25.000Z",
-      "summary": "The first paper in the &ldquo;From Output to Outcome&rdquo; series looks at Meta’s approach to artificial intelligence development as it relates to marketing science."
+      "summary": "The first publication takes a measured approach to effectively using artificial technology in combination with human expertise."
     },
     {
       "id": "2ee8eeab3331",
@@ -1249,14 +1249,6 @@
       "url": "https://www.jonloomer.com/fundamental-principles-creating-meta-ads/",
       "publishedAt": "2026-09-29T11:30:09.000Z",
       "summary": "Learn the fundamental principles of creating Meta ads, from formats and copy to placements, landing pages, tracking, and performance. The post The Fundamental Principles of Creating Meta Ads appeared first on Jon Loomer Digital ."
-    },
-    {
-      "id": "9d0bc2ab6dd5",
-      "source": "Jon Loomer",
-      "title": "Meta Ads for Local Businesses",
-      "url": "https://www.jonloomer.com/qvt/meta-ads-local-businesses/",
-      "publishedAt": "2026-09-28T13:30:20.000Z",
-      "summary": "Local businesses present a special kind of challenge for Meta advertising. Your potential audience is limited, and you’re often focused on foot traffic instead of conversions. More often than not, budgets are also lower. While it’s a challenge, don’t overthink it. Performance Go…"
     }
   ]
 }
