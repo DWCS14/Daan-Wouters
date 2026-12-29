@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-29T05:40:26.441Z",
+  "lastRun": "2026-12-29T13:48:10.582Z",
   "sources": {
     "trendtrack": {
       "status": "mock",
@@ -7,9 +7,9 @@
       "message": "Geen API-key: voorbeelddata"
     },
     "youtube": {
-      "status": "error",
-      "lastSuccess": "2026-12-18T05:37:34.183Z",
-      "message": "Mislukt: Tiana Asperjan, Spencer Pawliw, Sarah Levinger, David Perell, Mark Builds Brands, Alex Hormozi, D2C Diaries"
+      "status": "ok",
+      "lastSuccess": "2026-12-29T13:48:10.582Z",
+      "message": "10 kanalen, 150 video's"
     },
     "news": {
       "status": "ok",

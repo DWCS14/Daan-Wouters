@@ -131,6 +131,8 @@ GitHub kan geplande runs soms 5 tot 30 minuten later starten dan gepland; dat is
 
 ## Wat als een bron faalt?
 
+YouTube geeft op GitHub regelmatig een tijdelijke fout. Het script probeert mislukte kanalen daarom tot vier keer opnieuw, met steeds langere pauzes (samen zo'n 4 minuten). Lukt het dan nog niet, dan staat het kanaal met de foutcode op de pagina **Bronnen**.
+
 Elke bron heeft een eigen script. Faalt er één (bijv. een YouTube-kanaal is offline), dan:
 
 - blijven de andere bronnen gewoon werken;
