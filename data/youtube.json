@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-29T13:48:10.578Z",
+  "updatedAt": "2026-12-30T05:52:39.365Z",
   "mode": "live",
   "videos": [
+    {
+      "id": "OnZSGmuf21c",
+      "channelName": "Dara Denney",
+      "channelId": "UCFF55suuW0LjzXEnzDTNCnA",
+      "favorite": false,
+      "title": "Day 338 of the artist’s way 👀",
+      "url": "https://www.youtube.com/shorts/OnZSGmuf21c",
+      "thumbnailUrl": "https://i4.ytimg.com/vi/OnZSGmuf21c/hqdefault.jpg",
+      "publishedAt": "2026-12-29T19:42:34.000Z"
+    },
     {
       "id": "cCfL9FOX6HM",
       "channelName": "Alex Hormozi",
@@ -1091,16 +1101,6 @@
       "url": "https://www.youtube.com/watch?v=DCjClErXlBI",
       "thumbnailUrl": "https://i1.ytimg.com/vi/DCjClErXlBI/hqdefault.jpg",
       "publishedAt": "2026-11-20T13:44:49.000Z"
-    },
-    {
-      "id": "VbCf5uH0X6I",
-      "channelName": "Dara Denney",
-      "channelId": "UCFF55suuW0LjzXEnzDTNCnA",
-      "favorite": false,
-      "title": "I regret to inform you that I did make way more money getting up at 5AM 😂😪",
-      "url": "https://www.youtube.com/shorts/VbCf5uH0X6I",
-      "thumbnailUrl": "https://i3.ytimg.com/vi/VbCf5uH0X6I/hqdefault.jpg",
-      "publishedAt": "2026-11-19T15:00:25.000Z"
     },
     {
       "id": "W73EY1q7IsE",
