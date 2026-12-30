@@ -1,7 +1,99 @@
 {
-  "updatedAt": "2026-12-30T05:52:39.365Z",
+  "updatedAt": "2026-12-30T19:19:59.253Z",
   "mode": "live",
+  "fetchedAt": {
+    "UC8xkoDqgLjJq_lfi2DBfAQA": "2026-12-30T19:19:52.284Z",
+    "UCMGOWVTVf-Ifmqo2o-xhlaw": "2026-12-30T19:19:52.985Z",
+    "UCy1GQUIGW4ukubK7drCIwDQ": "2026-12-30T19:19:53.672Z",
+    "UCKwfjt_7PU5N_2fTfHemXXg": "2026-12-30T19:19:54.347Z",
+    "UCFF55suuW0LjzXEnzDTNCnA": "2026-12-30T19:19:55.027Z",
+    "UC0a_pO439rhcyHBZq3AKdrw": "2026-12-30T19:19:56.171Z",
+    "UCAZElQulz8T_xbaNPIgd8sw": "2026-12-30T19:19:56.856Z",
+    "UCkRbLkvUX5zuwnKOBwFHOjg": "2026-12-30T19:19:57.528Z",
+    "UCUyDOdBWhC1MCxEjC46d-zw": "2026-12-30T19:19:58.039Z",
+    "UCaB1dzAwsxDp6vWqaH7ZNLg": "2026-12-30T19:19:58.754Z"
+  },
   "videos": [
+    {
+      "id": "tgvkziY32Fw",
+      "channelName": "Spencer Pawliw",
+      "channelId": "UCy1GQUIGW4ukubK7drCIwDQ",
+      "favorite": true,
+      "title": "How much we pay creators. #ecom",
+      "url": "https://www.youtube.com/shorts/tgvkziY32Fw",
+      "thumbnailUrl": "https://i1.ytimg.com/vi/tgvkziY32Fw/hqdefault.jpg",
+      "publishedAt": "2026-12-30T17:47:53.000Z"
+    },
+    {
+      "id": "B6StJRJgLXU",
+      "channelName": "Alex Hormozi",
+      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "favorite": false,
+      "title": "There's Always 1 Thing That Will Make You More",
+      "url": "https://www.youtube.com/shorts/B6StJRJgLXU",
+      "thumbnailUrl": "https://i3.ytimg.com/vi/B6StJRJgLXU/hqdefault.jpg",
+      "publishedAt": "2026-12-30T16:24:25.000Z"
+    },
+    {
+      "id": "nMiFSmEA0cA",
+      "channelName": "Fraser Cottrell",
+      "channelId": "UC8xkoDqgLjJq_lfi2DBfAQA",
+      "favorite": true,
+      "title": "If I Started a DTC Brand in 2027, I'd Run These 7 Ads",
+      "url": "https://www.youtube.com/watch?v=nMiFSmEA0cA",
+      "thumbnailUrl": "https://i3.ytimg.com/vi/nMiFSmEA0cA/hqdefault.jpg",
+      "publishedAt": "2026-12-30T14:00:24.000Z"
+    },
+    {
+      "id": "038HRqSRkjs",
+      "channelName": "David Perell",
+      "channelId": "UC0a_pO439rhcyHBZq3AKdrw",
+      "favorite": false,
+      "title": "Ghostwriting Is Broken, Here's What Should Replace It (Ron Johnson & Zander Nethercutt Interview)",
+      "url": "https://www.youtube.com/watch?v=038HRqSRkjs",
+      "thumbnailUrl": "https://i1.ytimg.com/vi/038HRqSRkjs/hqdefault.jpg",
+      "publishedAt": "2026-12-30T14:00:14.000Z"
+    },
+    {
+      "id": "H-KAC3uRXYA",
+      "channelName": "Alex Hormozi",
+      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "favorite": false,
+      "title": "‘Obsessed’ is just a word people use to describe the price winners pay to win.",
+      "url": "https://www.youtube.com/shorts/H-KAC3uRXYA",
+      "thumbnailUrl": "https://i1.ytimg.com/vi/H-KAC3uRXYA/hqdefault.jpg",
+      "publishedAt": "2026-12-30T08:24:29.000Z"
+    },
+    {
+      "id": "aPDZSBoObvY",
+      "channelName": "Alex Hormozi",
+      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "favorite": false,
+      "title": "You Don't Save Money On A Cheap Hire",
+      "url": "https://www.youtube.com/shorts/aPDZSBoObvY",
+      "thumbnailUrl": "https://i2.ytimg.com/vi/aPDZSBoObvY/hqdefault.jpg",
+      "publishedAt": "2026-12-30T00:24:40.000Z"
+    },
+    {
+      "id": "QuEUjkRB2Co",
+      "channelName": "Mark Builds Brands",
+      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
+      "favorite": false,
+      "title": "same ad, 4 different fb pages, 4 different results",
+      "url": "https://www.youtube.com/shorts/QuEUjkRB2Co",
+      "thumbnailUrl": "https://i2.ytimg.com/vi/QuEUjkRB2Co/hqdefault.jpg",
+      "publishedAt": "2026-12-30T00:00:10.000Z"
+    },
+    {
+      "id": "Hh1KDvjRPs0",
+      "channelName": "Mark Builds Brands",
+      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
+      "favorite": false,
+      "title": "Is abo testing dead after andromeda?",
+      "url": "https://www.youtube.com/shorts/Hh1KDvjRPs0",
+      "thumbnailUrl": "https://i1.ytimg.com/vi/Hh1KDvjRPs0/hqdefault.jpg",
+      "publishedAt": "2026-12-29T21:00:12.000Z"
+    },
     {
       "id": "OnZSGmuf21c",
       "channelName": "Dara Denney",
@@ -13,11 +105,21 @@
       "publishedAt": "2026-12-29T19:42:34.000Z"
     },
     {
+      "id": "mLNnRabR4q8",
+      "channelName": "Alex Hormozi",
+      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "favorite": false,
+      "title": "All New Businesses Have Debt",
+      "url": "https://www.youtube.com/shorts/mLNnRabR4q8",
+      "thumbnailUrl": "https://i2.ytimg.com/vi/mLNnRabR4q8/hqdefault.jpg",
+      "publishedAt": "2026-12-29T16:24:25.000Z"
+    },
+    {
       "id": "cCfL9FOX6HM",
       "channelName": "Alex Hormozi",
       "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
       "favorite": false,
-      "title": "Entrepreneurship is one of the greatest vehicles of personal development because it forces you to",
+      "title": "You Haven't Nailed The Model",
       "url": "https://www.youtube.com/shorts/cCfL9FOX6HM",
       "thumbnailUrl": "https://i4.ytimg.com/vi/cCfL9FOX6HM/hqdefault.jpg",
       "publishedAt": "2026-12-29T08:24:27.000Z"
@@ -77,7 +179,7 @@
       "channelName": "Alex Hormozi",
       "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
       "favorite": false,
-      "title": "Had a convo with a young founder who was “stuck” this morning.",
+      "title": "14 Years Of Business Advice",
       "url": "https://www.youtube.com/shorts/H6JxvlO0ndQ",
       "thumbnailUrl": "https://i1.ytimg.com/vi/H6JxvlO0ndQ/hqdefault.jpg",
       "publishedAt": "2026-12-28T16:24:32.000Z"
@@ -227,7 +329,7 @@
       "channelName": "Alex Hormozi",
       "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
       "favorite": false,
-      "title": "comment \"hotline\" to receive our free scaling roadmap in 26 seconds",
+      "title": "\"My Business Is Seasonal...\"",
       "url": "https://www.youtube.com/shorts/jastp6BEDXI",
       "thumbnailUrl": "https://i3.ytimg.com/vi/jastp6BEDXI/hqdefault.jpg",
       "publishedAt": "2026-12-26T16:24:35.000Z"
@@ -303,26 +405,6 @@
       "publishedAt": "2026-12-25T21:15:20.000Z"
     },
     {
-      "id": "MTlwzt1SGCQ",
-      "channelName": "Alex Hormozi",
-      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "favorite": false,
-      "title": "These Are The Best Salespeople",
-      "url": "https://www.youtube.com/shorts/MTlwzt1SGCQ",
-      "thumbnailUrl": "https://i2.ytimg.com/vi/MTlwzt1SGCQ/hqdefault.jpg",
-      "publishedAt": "2026-12-25T16:24:27.000Z"
-    },
-    {
-      "id": "OtYtYzWW3ag",
-      "channelName": "Alex Hormozi",
-      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "favorite": false,
-      "title": "If you’re picking what kind of business model will make you the most money in an exit.",
-      "url": "https://www.youtube.com/shorts/OtYtYzWW3ag",
-      "thumbnailUrl": "https://i4.ytimg.com/vi/OtYtYzWW3ag/hqdefault.jpg",
-      "publishedAt": "2026-12-25T08:24:25.000Z"
-    },
-    {
       "id": "WpIpiRyeGU4",
       "channelName": "Mark Builds Brands",
       "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
@@ -333,36 +415,6 @@
       "publishedAt": "2026-12-25T02:15:16.000Z"
     },
     {
-      "id": "3_-sLIc_O2E",
-      "channelName": "Alex Hormozi",
-      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "favorite": false,
-      "title": "The reason you’re struggling to make the hard call isn’t because the decision is hard but because",
-      "url": "https://www.youtube.com/shorts/3_-sLIc_O2E",
-      "thumbnailUrl": "https://i4.ytimg.com/vi/3_-sLIc_O2E/hqdefault.jpg",
-      "publishedAt": "2026-12-25T00:24:31.000Z"
-    },
-    {
-      "id": "pxHA0-Z1JrM",
-      "channelName": "Mark Builds Brands",
-      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
-      "favorite": false,
-      "title": "when to kill the product",
-      "url": "https://www.youtube.com/shorts/pxHA0-Z1JrM",
-      "thumbnailUrl": "https://i1.ytimg.com/vi/pxHA0-Z1JrM/hqdefault.jpg",
-      "publishedAt": "2026-12-24T23:00:07.000Z"
-    },
-    {
-      "id": "AOyZdrhIzuI",
-      "channelName": "Mark Builds Brands",
-      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
-      "favorite": false,
-      "title": "speak another language that's your ecom cheat code",
-      "url": "https://www.youtube.com/shorts/AOyZdrhIzuI",
-      "thumbnailUrl": "https://i2.ytimg.com/vi/AOyZdrhIzuI/hqdefault.jpg",
-      "publishedAt": "2026-12-24T21:00:17.000Z"
-    },
-    {
       "id": "Pq0F6oGs0pI",
       "channelName": "David Perell",
       "channelId": "UC0a_pO439rhcyHBZq3AKdrw",
@@ -371,16 +423,6 @@
       "url": "https://www.youtube.com/shorts/Pq0F6oGs0pI",
       "thumbnailUrl": "https://i1.ytimg.com/vi/Pq0F6oGs0pI/hqdefault.jpg",
       "publishedAt": "2026-12-24T19:30:18.000Z"
-    },
-    {
-      "id": "O5sUBI9-8DE",
-      "channelName": "Alex Hormozi",
-      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "favorite": false,
-      "title": "Which Would You Rather Want?",
-      "url": "https://www.youtube.com/shorts/O5sUBI9-8DE",
-      "thumbnailUrl": "https://i4.ytimg.com/vi/O5sUBI9-8DE/hqdefault.jpg",
-      "publishedAt": "2026-12-24T16:24:28.000Z"
     },
     {
       "id": "VHZo56mw1so",
@@ -723,16 +765,6 @@
       "publishedAt": "2026-12-09T17:30:07.000Z"
     },
     {
-      "id": "JXAZ6jfz45E",
-      "channelName": "David Perell",
-      "channelId": "UC0a_pO439rhcyHBZq3AKdrw",
-      "favorite": false,
-      "title": "Princeton Professor: Writing Can't Be Taught (Yiyun Li Interview)",
-      "url": "https://www.youtube.com/watch?v=JXAZ6jfz45E",
-      "thumbnailUrl": "https://i3.ytimg.com/vi/JXAZ6jfz45E/hqdefault.jpg",
-      "publishedAt": "2026-12-09T14:00:39.000Z"
-    },
-    {
       "id": "wEe6D-z3cYY",
       "channelName": "D2C Diaries",
       "channelId": "UCaB1dzAwsxDp6vWqaH7ZNLg",
@@ -971,16 +1003,6 @@
       "url": "https://www.youtube.com/watch?v=P6PDNpTesP8",
       "thumbnailUrl": "https://i1.ytimg.com/vi/P6PDNpTesP8/hqdefault.jpg",
       "publishedAt": "2026-11-29T13:00:16.000Z"
-    },
-    {
-      "id": "unVi_u5fR6g",
-      "channelName": "Spencer Pawliw",
-      "channelId": "UCy1GQUIGW4ukubK7drCIwDQ",
-      "favorite": true,
-      "title": "You need to be doing this. #ecom",
-      "url": "https://www.youtube.com/shorts/unVi_u5fR6g",
-      "thumbnailUrl": "https://i2.ytimg.com/vi/unVi_u5fR6g/hqdefault.jpg",
-      "publishedAt": "2026-11-27T17:49:14.000Z"
     },
     {
       "id": "i8cnNGV4rjw",
@@ -1291,16 +1313,6 @@
       "url": "https://www.youtube.com/watch?v=PAu7xPnW5g8",
       "thumbnailUrl": "https://i1.ytimg.com/vi/PAu7xPnW5g8/hqdefault.jpg",
       "publishedAt": "2026-11-01T13:29:25.000Z"
-    },
-    {
-      "id": "pGxWfP1A7d0",
-      "channelName": "Fraser Cottrell",
-      "channelId": "UC8xkoDqgLjJq_lfi2DBfAQA",
-      "favorite": true,
-      "title": "Claude Just Changed Video Editing Forever",
-      "url": "https://www.youtube.com/watch?v=pGxWfP1A7d0",
-      "thumbnailUrl": "https://i1.ytimg.com/vi/pGxWfP1A7d0/hqdefault.jpg",
-      "publishedAt": "2026-11-01T13:00:27.000Z"
     },
     {
       "id": "pmY9kUvb4lQ",

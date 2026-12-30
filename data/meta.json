@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-30T05:52:41.481Z",
+  "lastRun": "2026-12-30T19:20:01.876Z",
   "sources": {
     "trendtrack": {
       "status": "mock",
-      "lastSuccess": "2026-12-30T05:52:41.251Z",
+      "lastSuccess": "2026-12-30T19:20:01.685Z",
       "message": "Geen API-key: voorbeelddata"
     },
     "youtube": {
-      "status": "error",
-      "lastSuccess": "2026-12-29T13:48:10.582Z",
-      "message": "Mislukt: Fraser Cottrell (HTTP 503), Tiana Asperjan (HTTP 503), Spencer Pawliw (HTTP 503), Sarah Levinger (HTTP 503), David Perell (HTTP 503), Matthew Volkwyn (HTTP 503), Mark Builds Brands (HTTP 503), Alex Hormozi (HTTP 503), D2C Diaries (HTTP 503)"
+      "status": "ok",
+      "lastSuccess": "2026-12-30T19:19:59.255Z",
+      "message": "10 kanalen, 150 video's"
     },
     "news": {
       "status": "ok",
-      "lastSuccess": "2026-12-30T05:52:41.023Z",
-      "message": "4 feeds, 161 berichten"
+      "lastSuccess": "2026-12-30T19:20:01.491Z",
+      "message": "4 feeds, 162 berichten"
     },
     "metaAdLibrary": {
       "status": "mock",
-      "lastSuccess": "2026-12-30T05:52:41.481Z",
+      "lastSuccess": "2026-12-30T19:20:01.876Z",
       "message": "Geen token: nog niet gekoppeld"
     }
   },
