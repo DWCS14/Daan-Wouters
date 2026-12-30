@@ -8,6 +8,11 @@ on:
     # Het script should-run.ts zorgt dat er maar één van de twee echt draait.
     - cron: "0 4 * * *"
     - cron: "0 5 * * *"
+    # Later op de dag: alleen de YouTube-kanalen die 's ochtends mislukten (anders doet de run niets).
+    - cron: "30 7 * * *"
+    - cron: "30 10 * * *"
+    - cron: "30 14 * * *"
+    - cron: "30 18 * * *"
   workflow_dispatch:
 
 permissions:
@@ -39,12 +44,19 @@ jobs:
         if: steps.gate.outputs.run == 'true'
         env:
           SCHEDULED: ${{ github.event_name == 'schedule' && '1' || '0' }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           TRENDTRACK_API_KEY: ${{ secrets.TRENDTRACK_API_KEY }}
           META_ADLIB_TOKEN: ${{ secrets.META_ADLIB_TOKEN }}
         run: npm run fetch
 
+      - name: Gemiste YouTube-kanalen opnieuw proberen
+        if: steps.gate.outputs.youtube == 'true'
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: npm run fetch:youtube -- --missing || true # blijft het mislukken, dan staat dat op de pagina Bronnen
+
       - name: Wijzigingen opslaan
-        if: steps.gate.outputs.run == 'true'
+        if: steps.gate.outputs.run == 'true' || steps.gate.outputs.youtube == 'true'
         run: |
           git config user.name "trendtracker-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

@@ -207,6 +207,7 @@ async function main() {
 
   const fetched: Ad[] = [];
   const failed: string[] = [];
+  let reason = ""; // laatste foutmelding van Meta, voor de pagina Bronnen
   for (const p of pages) {
     try {
       const raw = await adsForPage(p.pageId, cfg.maxAdsPerBrand);
@@ -215,6 +216,7 @@ async function main() {
     } catch (e) {
       const err = e as GraphError;
       failed.push(p.name);
+      reason = `${err.code}: ${err.message}`;
       console.error(`[meta-adlib] ${p.name} mislukt: ${err.message}`);
       // token- of rechtenprobleem: geen zin om de andere merken te proberen
       if (err.code === 190 || err.code === 10 || err.code === 200) break;
@@ -222,7 +224,7 @@ async function main() {
   }
 
   if (!fetched.length) {
-    saveMeta({ ...tokenPatch, requests: usage.requests }, "error", `Geen ads opgehaald${failed.length ? ` (mislukt: ${failed.join(", ")})` : ""}. Oude data blijft staan.`);
+    saveMeta({ ...tokenPatch, requests: usage.requests }, "error", `Geen ads opgehaald${failed.length ? ` (mislukt: ${failed.join(", ")}; Meta meldt ${reason})` : ""}. Oude data blijft staan.`);
     process.exitCode = 1;
     return;
   }
@@ -261,7 +263,7 @@ async function main() {
   saveMeta(
     { ...tokenPatch, mode: "live", date: today, requests: usage.requests, adsFetched: fetched.length, brands: pages.length - failed.length },
     failed.length ? "error" : "ok",
-    `${fetched.length} ads van ${pages.length - failed.length} merken (${newIds.length} nieuw)${failed.length ? `; mislukt: ${failed.join(", ")}` : ""}`,
+    `${fetched.length} ads van ${pages.length - failed.length} merken (${newIds.length} nieuw)${failed.length ? `; mislukt: ${failed.join(", ")} (Meta meldt ${reason})` : ""}`,
   );
 }
 

@@ -131,7 +131,16 @@ GitHub kan geplande runs soms 5 tot 30 minuten later starten dan gepland; dat is
 
 ## Wat als een bron faalt?
 
-YouTube geeft op GitHub regelmatig een tijdelijke fout. Het script probeert mislukte kanalen daarom tot vier keer opnieuw, met steeds langere pauzes (samen zo'n 4 minuten). Lukt het dan nog niet, dan staat het kanaal met de foutcode op de pagina **Bronnen**.
+De gratis YouTube-feed geeft soms urenlang een fout (HTTP 503), vooral 's ochtends. Daarom:
+
+- probeert het script mislukte kanalen meteen nog twee keer;
+- haalt **fetch-data** later op de dag (rond 09:30, 12:30, 16:30 en 20:30 in de zomer, een uur eerder in de winter) alleen de kanalen op die nog misten;
+- staat een kanaal dat nog niet gelukt is met de foutcode op de pagina **Bronnen**. De oude video's blijven staan.
+
+**Betrouwbaarder: een gratis YouTube-key.** Met een key gebruikt het script de officiële YouTube Data API in plaats van de feed. Dat kost 1 punt per kanaal van de 10.000 gratis punten per dag.
+1. Ga naar https://console.cloud.google.com, maak een project en zet bij *APIs & Services* → *Library* de **YouTube Data API v3** aan.
+2. *Credentials* → *Create credentials* → *API key*. Beperk de key tot de YouTube Data API v3.
+3. GitHub → je repo → *Settings* → *Secrets and variables* → *Actions* → **New repository secret**. Name: `YOUTUBE_API_KEY`, Secret: de key. Zet hem nergens anders neer.
 
 Elke bron heeft een eigen script. Faalt er één (bijv. een YouTube-kanaal is offline), dan:
 
@@ -291,9 +300,9 @@ Kosten: 1 credit per rij voor brandtrackers en top-ads, 1,5 per ad uit de zoekop
 
 **Merk koppelen:** na de eerste run staan je brandtrackers met hun ID op de pagina **Bronnen**. Kopieer de ID naar `trendtrackBrandtrackerId` bij het merk in `config/watchlist.json`.
 
-## Meta Ad Library (voorbereid, staat uit)
+## Meta Ad Library
 
-Naast TrendTrack kan de site ads rechtstreeks uit de **Meta Ad Library API** halen (gratis). Het script `scripts/fetch-meta-adlib.ts` staat klaar en draait mee in de dagelijkse run, maar doet niets zolang er geen token is én `dailyRunEnabled` uit staat.
+Naast TrendTrack kan de site ads rechtstreeks uit de **Meta Ad Library API** halen (gratis). Het script `scripts/fetch-meta-adlib.ts` staat klaar en draait mee in de dagelijkse run, maar doet niets zolang de secret `META_ADLIB_TOKEN` niet bestaat. Zodra die er is, worden de ads vanzelf elke ochtend opgehaald. Tot die tijd laat de **Ads-explorer** zien wat er nog moet gebeuren.
 
 **Stappen**
 0. **Eerst je identiteit bevestigen:** ga naar https://www.facebook.com/ID en doorloop de bevestiging van identiteit en locatie. Volgens Meta kan dat een paar dagen duren. Alleen een Meta for Developers-account is niet genoeg: zonder deze bevestiging weigert de API je verzoeken. Gebruik overal hetzelfde persoonlijke Facebook-account.
@@ -303,13 +312,13 @@ Naast TrendTrack kan de site ads rechtstreeks uit de **Meta Ad Library API** hal
 4. **Als secret opslaan:** GitHub → je repo → *Settings* → *Secrets and variables* → *Actions* → **New repository secret**. Name: `META_ADLIB_TOKEN`, Secret: het token. Zet het token nergens anders neer (niet in code, niet in een bericht).
 5. **Page-ID's invullen:** de API zoekt per merk op `facebookPageId` in `config/watchlist.json`. Die vind je in de Ad Library-link van het merk (`view_all_page_id=...`). Let op: het lange nummer in de gewone Facebook-link van een pagina (`facebook.com/6156...`) is bij nieuwere pagina's een ánder nummer en werkt niet. Merken zonder ID worden overgeslagen. (Stand 15 december 2026: alles ingevuld behalve Dynamic Voetbal.)
 6. **Kleine test:** *Actions* → **meta-adlib-test** → *Run workflow*. Dat haalt 3 ads van één merk op en zet ze in `data/meta-adlib/test-result.json`. Je echte ads-data blijft ongemoeid. Op de pagina **Bronnen** zie je de status en tot wanneer het token geldig is.
-7. **Aanzetten:** zet in `config/settings.json` bij `metaAdLibrary` de waarde `"dailyRunEnabled": true`. Vanaf de volgende ochtend worden de ads opgehaald; de voorbeeld-ads verdwijnen bij de eerste echte run.
+7. **Klaar:** vanaf de volgende ochtend worden de ads opgehaald; de voorbeeld-ads verdwijnen bij de eerste echte run. Pauzeren kan met `"dailyRunEnabled": false` bij `metaAdLibrary` in `config/settings.json`.
 
 **Instellingen** (`config/settings.json` → `metaAdLibrary`)
 
 | Instelling | Betekenis |
 |---|---|
-| `dailyRunEnabled` | `false` = niets ophalen (alleen de vervaldatum van het token wordt gecheckt) |
+| `dailyRunEnabled` | `true` = elke ochtend ophalen zodra er een token is; `false` = pauze (alleen de vervaldatum van het token wordt gecheckt) |
 | `maxAdsPerBrand` | maximaal aantal ads per merk per run |
 | `countries` | EU-landen waar de ad bereik had (standaard alle 27) |
 | `activeStatus` | `ALL`, `ACTIVE` of `INACTIVE` |
@@ -324,6 +333,6 @@ Naast TrendTrack kan de site ads rechtstreeks uit de **Meta Ad Library API** hal
 
 ## Geheimen (API-keys)
 
-- De TrendTrack-key en het Meta-token staan **alleen** in GitHub Secrets (`TRENDTRACK_API_KEY`, `META_ADLIB_TOKEN`), nooit in een bestand in de repo.
+- De TrendTrack-key, het Meta-token en de YouTube-key staan **alleen** in GitHub Secrets (`TRENDTRACK_API_KEY`, `META_ADLIB_TOKEN`, `YOUTUBE_API_KEY`), nooit in een bestand in de repo.
 - Zonder key draait alles in **mock-modus** (voorbeelddata, kost niets).
 - `.env.example` laat zien welke geheimen er bestaan.
