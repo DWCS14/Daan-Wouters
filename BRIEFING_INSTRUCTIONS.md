@@ -14,8 +14,8 @@ Bepaal eerst de datum van vandaag in Nederlandse tijd (JJJJ-MM-DD). Lees dan:
 
 | Bestand | Wat je eruit haalt |
 |---|---|
-| `data/meta.json` | Status per bron. Staat `trendtrack.mode` op `"mock"` of `sources.trendtrack.status` op `"mock"`, dan zijn de ads **voorbeelddata**: trek daar geen conclusies uit en meld in "Ads & formats" alleen: "TrendTrack is nog niet gekoppeld; geen ad-analyse vandaag." Staat een bron op `"error"`, zet dan als laatste regel van "Platform-nieuws": "Let op: bron X kon vanochtend niet worden opgehaald." |
-| `data/ads/ads.json` | Alle ads (`ads[]`). Velden: `brand`, `mediaType` (video/image/carousel), `body` (advertentietekst), `firstSeenAt`, `daysRunning`, `status`, `reach`, `brandtrackerId`. |
+| `data/meta.json` | Status per bron. Staat een bron op `"error"`, zet dan als laatste regel van "Platform-nieuws": "Let op: bron X kon vanochtend niet worden opgehaald." |
+| `data/ads/ads.json` | Alle ads (`ads[]`). Staat `mode` bovenaan op `"mock"`, dan zijn het **voorbeelddata**: trek daar geen conclusies uit en meld in "Ads & formats" alleen: "Er zijn nog geen echte ads gekoppeld; geen ad-analyse vandaag." Velden: `brand`, `mediaType` (video/image/carousel; `unknown` bij ads uit de Meta Ad Library, sla dan de format-vergelijking over), `body` (advertentietekst), `firstSeenAt`, `daysRunning`, `status`, `reach`, `brandtrackerId`. |
 | `data/ads/history/<vandaag>.json` | `newAdIds`: ads die vandaag voor het eerst gezien zijn. |
 | `config/watchlist.json` | Merken die ertoe doen. Groep "Eigen projecten" (Snoozeless, Hears, Dynamic Voetbal) en hun `concurrenten` zijn het belangrijkst. |
 | `config/tags.json` | Hook-types (`hooks`) en angles (`angles`) met trefwoorden. Gebruik **exact deze namen** (bijv. "POV", "Social proof"). Tag een ad door de trefwoorden te zoeken in de eerste zin (hooks, `scope: "opening"`) of de hele tekst (angles). |

@@ -27,7 +27,7 @@
   },
   "metaAdLibrary": {
     "apiVersion": "v27.0",
-    "dailyRunEnabled": false,
+    "dailyRunEnabled": true,
     "maxAdsPerBrand": 25,
     "activeStatus": "ALL",
     "countries": [

@@ -63,6 +63,7 @@ export interface YoutubeVideo {
 export interface YoutubeFile {
   updatedAt: string;
   mode: "mock" | "live";
+  fetchedAt?: Record<string, string>; // per channelId: laatste keer dat ophalen lukte
   videos: YoutubeVideo[];
 }
 

@@ -1,13 +1,27 @@
 import { useMemo, useState } from "react";
-import { ads, tags } from "../lib/data";
+import { ads, adsMode, tags } from "../lib/data";
 import { MEDIA_LABEL } from "../lib/format";
 import AdCard from "../components/AdCard";
+import AdsNotConnected from "../components/AdsNotConnected";
 import { Empty, PageHeader, Select } from "../components/ui";
 
 const PAGE = 36;
 const uniq = (xs: string[]) => [...new Set(xs.filter(Boolean))].sort((a, b) => a.localeCompare(b));
 
 export default function Explorer() {
+  // zolang er alleen voorbeelddata is, geen verzonnen ads tonen maar uitleggen wat er nog moet gebeuren
+  if (adsMode === "mock") {
+    return (
+      <>
+        <PageHeader title="Ads-explorer" />
+        <AdsNotConnected />
+      </>
+    );
+  }
+  return <AdList />;
+}
+
+function AdList() {
   const [q, setQ] = useState("");
   const [brand, setBrand] = useState("");
   const [niche, setNiche] = useState("");
