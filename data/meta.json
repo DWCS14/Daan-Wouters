@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-31T05:50:01.687Z",
+  "lastRun": "2026-12-31T08:26:30.877Z",
   "sources": {
     "trendtrack": {
       "status": "mock",
@@ -7,9 +7,9 @@
       "message": "Geen API-key: voorbeelddata"
     },
     "youtube": {
-      "status": "error",
-      "lastSuccess": "2026-12-29T13:48:10.582Z",
-      "message": "Vandaag nog niet gelukt: Fraser Cottrell (HTTP 503), Tiana Asperjan (HTTP 503), Spencer Pawliw (HTTP 503), Sarah Levinger (HTTP 503), Dara Denney (HTTP 503), David Perell (HTTP 503), Matthew Volkwyn (HTTP 503), Mark Builds Brands (HTTP 503), D2C Diaries (HTTP 503). Oude video's blijven staan."
+      "status": "ok",
+      "lastSuccess": "2026-12-31T08:26:30.877Z",
+      "message": "10 kanalen, 150 video's"
     },
     "news": {
       "status": "error",

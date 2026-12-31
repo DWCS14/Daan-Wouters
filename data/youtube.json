@@ -1,10 +1,39 @@
 {
-  "updatedAt": "2026-12-31T05:50:00.867Z",
+  "updatedAt": "2026-12-31T08:26:30.875Z",
   "mode": "live",
   "fetchedAt": {
-    "UCUyDOdBWhC1MCxEjC46d-zw": "2026-12-31T05:49:59.847Z"
+    "UCUyDOdBWhC1MCxEjC46d-zw": "2026-12-31T05:49:59.847Z",
+    "UC8xkoDqgLjJq_lfi2DBfAQA": "2026-12-31T08:26:26.051Z",
+    "UCMGOWVTVf-Ifmqo2o-xhlaw": "2026-12-31T08:26:26.615Z",
+    "UCy1GQUIGW4ukubK7drCIwDQ": "2026-12-31T08:26:27.126Z",
+    "UCKwfjt_7PU5N_2fTfHemXXg": "2026-12-31T08:26:27.635Z",
+    "UCFF55suuW0LjzXEnzDTNCnA": "2026-12-31T08:26:28.185Z",
+    "UC0a_pO439rhcyHBZq3AKdrw": "2026-12-31T08:26:28.807Z",
+    "UCAZElQulz8T_xbaNPIgd8sw": "2026-12-31T08:26:29.359Z",
+    "UCkRbLkvUX5zuwnKOBwFHOjg": "2026-12-31T08:26:29.865Z",
+    "UCaB1dzAwsxDp6vWqaH7ZNLg": "2026-12-31T08:26:30.376Z"
   },
   "videos": [
+    {
+      "id": "fhJvtZawRaE",
+      "channelName": "Mark Builds Brands",
+      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
+      "favorite": false,
+      "title": "how to make 2027 look exactly like 2026",
+      "url": "https://www.youtube.com/shorts/fhJvtZawRaE",
+      "thumbnailUrl": "https://i3.ytimg.com/vi/fhJvtZawRaE/hqdefault.jpg",
+      "publishedAt": "2026-12-31T04:30:13.000Z"
+    },
+    {
+      "id": "ol2AYHwvqms",
+      "channelName": "Mark Builds Brands",
+      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
+      "favorite": false,
+      "title": "how to be average for the rest of your life guaranteed",
+      "url": "https://www.youtube.com/shorts/ol2AYHwvqms",
+      "thumbnailUrl": "https://i4.ytimg.com/vi/ol2AYHwvqms/hqdefault.jpg",
+      "publishedAt": "2026-12-31T00:45:11.000Z"
+    },
     {
       "id": "YiKBMuyQBpU",
       "channelName": "Alex Hormozi",
@@ -16,6 +45,36 @@
       "publishedAt": "2026-12-31T00:24:28.000Z"
     },
     {
+      "id": "3OQE7KrC014",
+      "channelName": "David Perell",
+      "channelId": "UC0a_pO439rhcyHBZq3AKdrw",
+      "favorite": false,
+      "title": "The \"Sentence Workshop\" For Clear Writing",
+      "url": "https://www.youtube.com/shorts/3OQE7KrC014",
+      "thumbnailUrl": "https://i4.ytimg.com/vi/3OQE7KrC014/hqdefault.jpg",
+      "publishedAt": "2026-12-30T22:00:38.000Z"
+    },
+    {
+      "id": "5BLDwiOeqpc",
+      "channelName": "Dara Denney",
+      "channelId": "UCFF55suuW0LjzXEnzDTNCnA",
+      "favorite": false,
+      "title": "The Only Static Ads Video You'll Ever Need",
+      "url": "https://www.youtube.com/watch?v=5BLDwiOeqpc",
+      "thumbnailUrl": "https://i2.ytimg.com/vi/5BLDwiOeqpc/hqdefault.jpg",
+      "publishedAt": "2026-12-30T21:00:34.000Z"
+    },
+    {
+      "id": "tgvkziY32Fw",
+      "channelName": "Spencer Pawliw",
+      "channelId": "UCy1GQUIGW4ukubK7drCIwDQ",
+      "favorite": true,
+      "title": "How much we pay creators. #ecom",
+      "url": "https://www.youtube.com/shorts/tgvkziY32Fw",
+      "thumbnailUrl": "https://i1.ytimg.com/vi/tgvkziY32Fw/hqdefault.jpg",
+      "publishedAt": "2026-12-30T17:47:53.000Z"
+    },
+    {
       "id": "B6StJRJgLXU",
       "channelName": "Alex Hormozi",
       "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
@@ -24,6 +83,26 @@
       "url": "https://www.youtube.com/shorts/B6StJRJgLXU",
       "thumbnailUrl": "https://i3.ytimg.com/vi/B6StJRJgLXU/hqdefault.jpg",
       "publishedAt": "2026-12-30T16:24:25.000Z"
+    },
+    {
+      "id": "nMiFSmEA0cA",
+      "channelName": "Fraser Cottrell",
+      "channelId": "UC8xkoDqgLjJq_lfi2DBfAQA",
+      "favorite": true,
+      "title": "If I Started a DTC Brand in 2027, I'd Run These 7 Ads",
+      "url": "https://www.youtube.com/watch?v=nMiFSmEA0cA",
+      "thumbnailUrl": "https://i3.ytimg.com/vi/nMiFSmEA0cA/hqdefault.jpg",
+      "publishedAt": "2026-12-30T14:00:24.000Z"
+    },
+    {
+      "id": "038HRqSRkjs",
+      "channelName": "David Perell",
+      "channelId": "UC0a_pO439rhcyHBZq3AKdrw",
+      "favorite": false,
+      "title": "Ghostwriting Is Broken, Here's What Should Replace It (Ron Johnson & Zander Nethercutt Interview)",
+      "url": "https://www.youtube.com/watch?v=038HRqSRkjs",
+      "thumbnailUrl": "https://i1.ytimg.com/vi/038HRqSRkjs/hqdefault.jpg",
+      "publishedAt": "2026-12-30T14:00:14.000Z"
     },
     {
       "id": "H-KAC3uRXYA",
@@ -44,6 +123,26 @@
       "url": "https://www.youtube.com/shorts/aPDZSBoObvY",
       "thumbnailUrl": "https://i2.ytimg.com/vi/aPDZSBoObvY/hqdefault.jpg",
       "publishedAt": "2026-12-30T00:24:40.000Z"
+    },
+    {
+      "id": "QuEUjkRB2Co",
+      "channelName": "Mark Builds Brands",
+      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
+      "favorite": false,
+      "title": "same ad, 4 different fb pages, 4 different results",
+      "url": "https://www.youtube.com/shorts/QuEUjkRB2Co",
+      "thumbnailUrl": "https://i2.ytimg.com/vi/QuEUjkRB2Co/hqdefault.jpg",
+      "publishedAt": "2026-12-30T00:00:10.000Z"
+    },
+    {
+      "id": "Hh1KDvjRPs0",
+      "channelName": "Mark Builds Brands",
+      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
+      "favorite": false,
+      "title": "Is abo testing dead after andromeda?",
+      "url": "https://www.youtube.com/shorts/Hh1KDvjRPs0",
+      "thumbnailUrl": "https://i1.ytimg.com/vi/Hh1KDvjRPs0/hqdefault.jpg",
+      "publishedAt": "2026-12-29T21:00:12.000Z"
     },
     {
       "id": "OnZSGmuf21c",
@@ -336,46 +435,6 @@
       "publishedAt": "2026-12-25T22:30:30.000Z"
     },
     {
-      "id": "RIdRGZ6O0Sw",
-      "channelName": "Mark Builds Brands",
-      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
-      "favorite": false,
-      "title": "every side hustle makes you a slave except one",
-      "url": "https://www.youtube.com/shorts/RIdRGZ6O0Sw",
-      "thumbnailUrl": "https://i3.ytimg.com/vi/RIdRGZ6O0Sw/hqdefault.jpg",
-      "publishedAt": "2026-12-25T21:15:20.000Z"
-    },
-    {
-      "id": "WpIpiRyeGU4",
-      "channelName": "Mark Builds Brands",
-      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
-      "favorite": false,
-      "title": "\"but my landing page is good\"",
-      "url": "https://www.youtube.com/shorts/WpIpiRyeGU4",
-      "thumbnailUrl": "https://i4.ytimg.com/vi/WpIpiRyeGU4/hqdefault.jpg",
-      "publishedAt": "2026-12-25T02:15:16.000Z"
-    },
-    {
-      "id": "pxHA0-Z1JrM",
-      "channelName": "Mark Builds Brands",
-      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
-      "favorite": false,
-      "title": "when to kill the product",
-      "url": "https://www.youtube.com/shorts/pxHA0-Z1JrM",
-      "thumbnailUrl": "https://i1.ytimg.com/vi/pxHA0-Z1JrM/hqdefault.jpg",
-      "publishedAt": "2026-12-24T23:00:07.000Z"
-    },
-    {
-      "id": "AOyZdrhIzuI",
-      "channelName": "Mark Builds Brands",
-      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
-      "favorite": false,
-      "title": "speak another language that's your ecom cheat code",
-      "url": "https://www.youtube.com/shorts/AOyZdrhIzuI",
-      "thumbnailUrl": "https://i2.ytimg.com/vi/AOyZdrhIzuI/hqdefault.jpg",
-      "publishedAt": "2026-12-24T21:00:17.000Z"
-    },
-    {
       "id": "Pq0F6oGs0pI",
       "channelName": "David Perell",
       "channelId": "UC0a_pO439rhcyHBZq3AKdrw",
@@ -420,7 +479,7 @@
       "channelName": "Spencer Pawliw",
       "channelId": "UCy1GQUIGW4ukubK7drCIwDQ",
       "favorite": true,
-      "title": "From $0 to $180,000 per day in 5 months (ecom)",
+      "title": "Organic dropshipping failed him. Now he does $180k/day",
       "url": "https://www.youtube.com/watch?v=DGEz-2KpcJA",
       "thumbnailUrl": "https://i1.ytimg.com/vi/DGEz-2KpcJA/hqdefault.jpg",
       "publishedAt": "2026-12-21T16:00:22.000Z"
@@ -696,16 +755,6 @@
       "publishedAt": "2026-12-10T13:00:23.000Z"
     },
     {
-      "id": "k2vn1WhEcCM",
-      "channelName": "David Perell",
-      "channelId": "UC0a_pO439rhcyHBZq3AKdrw",
-      "favorite": false,
-      "title": "How To Copy Great Writers - Yiyun Li",
-      "url": "https://www.youtube.com/shorts/k2vn1WhEcCM",
-      "thumbnailUrl": "https://i4.ytimg.com/vi/k2vn1WhEcCM/hqdefault.jpg",
-      "publishedAt": "2026-12-10T04:43:39.000Z"
-    },
-    {
       "id": "ZIFgWAdRy-E",
       "channelName": "Spencer Pawliw",
       "channelId": "UCy1GQUIGW4ukubK7drCIwDQ",
@@ -724,16 +773,6 @@
       "url": "https://www.youtube.com/shorts/GtHtypvmbn8",
       "thumbnailUrl": "https://i4.ytimg.com/vi/GtHtypvmbn8/hqdefault.jpg",
       "publishedAt": "2026-12-09T17:30:07.000Z"
-    },
-    {
-      "id": "JXAZ6jfz45E",
-      "channelName": "David Perell",
-      "channelId": "UC0a_pO439rhcyHBZq3AKdrw",
-      "favorite": false,
-      "title": "Princeton Professor: Writing Can't Be Taught (Yiyun Li Interview)",
-      "url": "https://www.youtube.com/watch?v=JXAZ6jfz45E",
-      "thumbnailUrl": "https://i3.ytimg.com/vi/JXAZ6jfz45E/hqdefault.jpg",
-      "publishedAt": "2026-12-09T14:00:39.000Z"
     },
     {
       "id": "wEe6D-z3cYY",
@@ -976,16 +1015,6 @@
       "publishedAt": "2026-11-29T13:00:16.000Z"
     },
     {
-      "id": "unVi_u5fR6g",
-      "channelName": "Spencer Pawliw",
-      "channelId": "UCy1GQUIGW4ukubK7drCIwDQ",
-      "favorite": true,
-      "title": "You need to be doing this. #ecom",
-      "url": "https://www.youtube.com/shorts/unVi_u5fR6g",
-      "thumbnailUrl": "https://i2.ytimg.com/vi/unVi_u5fR6g/hqdefault.jpg",
-      "publishedAt": "2026-11-27T17:49:14.000Z"
-    },
-    {
       "id": "i8cnNGV4rjw",
       "channelName": "D2C Diaries",
       "channelId": "UCaB1dzAwsxDp6vWqaH7ZNLg",
@@ -1136,16 +1165,6 @@
       "publishedAt": "2026-11-17T15:56:25.000Z"
     },
     {
-      "id": "WGdLzIXODdY",
-      "channelName": "Dara Denney",
-      "channelId": "UCFF55suuW0LjzXEnzDTNCnA",
-      "favorite": false,
-      "title": "The most ethical thing you can do as a business owner or manager this month? Redraw your org chart.",
-      "url": "https://www.youtube.com/shorts/WGdLzIXODdY",
-      "thumbnailUrl": "https://i4.ytimg.com/vi/WGdLzIXODdY/hqdefault.jpg",
-      "publishedAt": "2026-11-17T15:00:38.000Z"
-    },
-    {
       "id": "NyhnBwvWMuY",
       "channelName": "Tiana Asperjan",
       "channelId": "UCMGOWVTVf-Ifmqo2o-xhlaw",
@@ -1294,16 +1313,6 @@
       "url": "https://www.youtube.com/watch?v=PAu7xPnW5g8",
       "thumbnailUrl": "https://i1.ytimg.com/vi/PAu7xPnW5g8/hqdefault.jpg",
       "publishedAt": "2026-11-01T13:29:25.000Z"
-    },
-    {
-      "id": "pGxWfP1A7d0",
-      "channelName": "Fraser Cottrell",
-      "channelId": "UC8xkoDqgLjJq_lfi2DBfAQA",
-      "favorite": true,
-      "title": "Claude Just Changed Video Editing Forever",
-      "url": "https://www.youtube.com/watch?v=pGxWfP1A7d0",
-      "thumbnailUrl": "https://i1.ytimg.com/vi/pGxWfP1A7d0/hqdefault.jpg",
-      "publishedAt": "2026-11-01T13:00:27.000Z"
     },
     {
       "id": "pmY9kUvb4lQ",
