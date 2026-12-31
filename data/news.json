@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-30T05:52:41.021Z",
+  "updatedAt": "2026-12-31T05:50:01.345Z",
   "mode": "live",
   "items": [
+    {
+      "id": "106705574455",
+      "source": "Common Thread Collective",
+      "title": "Google Ads Is Pausing Accounts Without Restricted Content Certifications in January 2027: What Ecommerce Brands Must Do Now",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/google-ads-restricted-cert-account-pause-january-2027-ecommerce",
+      "publishedAt": "2026-12-31T02:08:34.000Z",
+      "summary": "On December 30, 2026, Google announced it is expanding its account-pausing policy to include all advertisers running restricted content without required certifications, starting January 2027. For ecommerce brands in categories like supplements, healthcare products, or alcohol, t…"
+    },
+    {
+      "id": "2b1dcc4506d3",
+      "source": "Common Thread Collective",
+      "title": "Google Ads Just Added Automated Bidding at the Ad Group Level. Here Is What Every Ecommerce Brand Running Search Must Do Now.",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/google-ads-just-added-automated-bidding-at-the-ad-group-level-here-is-what-every-ecommerce-brand-running-search-must-do-now",
+      "publishedAt": "2026-12-30T21:05:15.000Z",
+      "summary": "On December 30, 2026, Google Ads rolled out automated bidding at the ad group level, letting Google optimize bids in real time without overriding your campaign-level strategy. For ecommerce brands running Search campaigns, this means you can now apply granular bid logic to indiv…"
+    },
+    {
+      "id": "739360175035",
+      "source": "Common Thread Collective",
+      "title": "Google Ads Just Added Automated Bidding at the Ad Group Level: What Ecommerce Brands Need to Do Now",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/google-ads-just-added-automated-bidding-at-the-ad-group-level-what-ecommerce-brands-need-to-do-now",
+      "publishedAt": "2026-12-30T16:06:01.000Z",
+      "summary": "On December 30, 2026, Google Ads began rolling out automated bidding at the ad group level, giving advertisers the ability to let Google optimize bids independently within each ad group rather than applying a single bidding strategy across an entire campaign. For ecommerce brand…"
+    },
     {
       "id": "71b437239506",
       "source": "Common Thread Collective",
@@ -176,15 +200,15 @@
       "title": "Meta adds more data to help connect ads to conversions",
       "url": "https://www.socialmediatoday.com/news/meta-adds-more-data-to-help-connect-ads-to-conversions/886665/",
       "publishedAt": "2026-12-22T22:05:57.000Z",
-      "summary": "A new option is designed to match ad response events to individual customers across an extended timeframe."
+      "summary": "A new feature is designed to match ad response events to individual customers across an extended time frame."
     },
     {
       "id": "5747b03a0fa7",
       "source": "Social Media Today",
-      "title": "Meta introduces whitepaper series exploring AI for marketers",
+      "title": "Meta introduces white paper series exploring AI for marketers",
       "url": "https://www.socialmediatoday.com/news/meta-introduces-whitepaper-series-exploring-ai-for-marketers/886654/",
       "publishedAt": "2026-12-22T21:22:25.000Z",
-      "summary": "The first publication takes a measured approach to effectively using artificial technology in combination with human expertise."
+      "summary": "The first paper in the &ldquo;From Output to Outcome&rdquo; series looks at Meta’s approach to artificial intelligence development as it relates to marketing science."
     },
     {
       "id": "2ee8eeab3331",
