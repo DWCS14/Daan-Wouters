@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T08:26:30.875Z",
+  "updatedAt": "2027-01-01T05:53:44.975Z",
   "mode": "live",
   "fetchedAt": {
     "UCUyDOdBWhC1MCxEjC46d-zw": "2026-12-31T05:49:59.847Z",
@@ -10,10 +10,40 @@
     "UCFF55suuW0LjzXEnzDTNCnA": "2026-12-31T08:26:28.185Z",
     "UC0a_pO439rhcyHBZq3AKdrw": "2026-12-31T08:26:28.807Z",
     "UCAZElQulz8T_xbaNPIgd8sw": "2026-12-31T08:26:29.359Z",
-    "UCkRbLkvUX5zuwnKOBwFHOjg": "2026-12-31T08:26:29.865Z",
-    "UCaB1dzAwsxDp6vWqaH7ZNLg": "2026-12-31T08:26:30.376Z"
+    "UCkRbLkvUX5zuwnKOBwFHOjg": "2027-01-01T05:52:34.569Z",
+    "UCaB1dzAwsxDp6vWqaH7ZNLg": "2027-01-01T05:52:35.615Z"
   },
   "videos": [
+    {
+      "id": "34kJOSFqSn4",
+      "channelName": "Mark Builds Brands",
+      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
+      "favorite": false,
+      "title": "why you never do the sh*t you say you're going to do",
+      "url": "https://www.youtube.com/shorts/34kJOSFqSn4",
+      "thumbnailUrl": "https://i4.ytimg.com/vi/34kJOSFqSn4/hqdefault.jpg",
+      "publishedAt": "2027-01-01T03:30:38.000Z"
+    },
+    {
+      "id": "1S31OD0Qa4I",
+      "channelName": "Mark Builds Brands",
+      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
+      "favorite": false,
+      "title": "why you still suck at ai it's not the tools",
+      "url": "https://www.youtube.com/shorts/1S31OD0Qa4I",
+      "thumbnailUrl": "https://i2.ytimg.com/vi/1S31OD0Qa4I/hqdefault.jpg",
+      "publishedAt": "2026-12-31T23:45:20.000Z"
+    },
+    {
+      "id": "W42MyWHutXc",
+      "channelName": "Mark Builds Brands",
+      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
+      "favorite": false,
+      "title": "at what age is it too late to get rich",
+      "url": "https://www.youtube.com/shorts/W42MyWHutXc",
+      "thumbnailUrl": "https://i4.ytimg.com/vi/W42MyWHutXc/hqdefault.jpg",
+      "publishedAt": "2026-12-31T21:00:20.000Z"
+    },
     {
       "id": "fhJvtZawRaE",
       "channelName": "Mark Builds Brands",
@@ -355,16 +385,6 @@
       "publishedAt": "2026-12-26T23:00:14.000Z"
     },
     {
-      "id": "NY0FqCXa2X8",
-      "channelName": "Mark Builds Brands",
-      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
-      "favorite": false,
-      "title": "why your new landing page test tells you nothing",
-      "url": "https://www.youtube.com/shorts/NY0FqCXa2X8",
-      "thumbnailUrl": "https://i3.ytimg.com/vi/NY0FqCXa2X8/hqdefault.jpg",
-      "publishedAt": "2026-12-26T21:00:14.000Z"
-    },
-    {
       "id": "Wgk__FmJW-4",
       "channelName": "Spencer Pawliw",
       "channelId": "UCy1GQUIGW4ukubK7drCIwDQ",
@@ -403,26 +423,6 @@
       "url": "https://www.youtube.com/shorts/swFW4qA336o",
       "thumbnailUrl": "https://i4.ytimg.com/vi/swFW4qA336o/hqdefault.jpg",
       "publishedAt": "2026-12-26T08:00:22.000Z"
-    },
-    {
-      "id": "zDetWcs0Pjc",
-      "channelName": "Mark Builds Brands",
-      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
-      "favorite": false,
-      "title": "you raw dogged your new ad account",
-      "url": "https://www.youtube.com/shorts/zDetWcs0Pjc",
-      "thumbnailUrl": "https://i3.ytimg.com/vi/zDetWcs0Pjc/hqdefault.jpg",
-      "publishedAt": "2026-12-26T02:15:19.000Z"
-    },
-    {
-      "id": "2ACVCw2xZgA",
-      "channelName": "Mark Builds Brands",
-      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
-      "favorite": false,
-      "title": "the only funnel a beginner needs",
-      "url": "https://www.youtube.com/shorts/2ACVCw2xZgA",
-      "thumbnailUrl": "https://i3.ytimg.com/vi/2ACVCw2xZgA/hqdefault.jpg",
-      "publishedAt": "2026-12-25T23:30:39.000Z"
     },
     {
       "id": "koV1K1jkJRU",
