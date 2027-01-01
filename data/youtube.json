@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2027-01-01T05:53:44.975Z",
+  "updatedAt": "2027-01-01T08:26:25.112Z",
   "mode": "live",
   "fetchedAt": {
-    "UCUyDOdBWhC1MCxEjC46d-zw": "2026-12-31T05:49:59.847Z",
-    "UC8xkoDqgLjJq_lfi2DBfAQA": "2026-12-31T08:26:26.051Z",
-    "UCMGOWVTVf-Ifmqo2o-xhlaw": "2026-12-31T08:26:26.615Z",
-    "UCy1GQUIGW4ukubK7drCIwDQ": "2026-12-31T08:26:27.126Z",
-    "UCKwfjt_7PU5N_2fTfHemXXg": "2026-12-31T08:26:27.635Z",
-    "UCFF55suuW0LjzXEnzDTNCnA": "2026-12-31T08:26:28.185Z",
-    "UC0a_pO439rhcyHBZq3AKdrw": "2026-12-31T08:26:28.807Z",
-    "UCAZElQulz8T_xbaNPIgd8sw": "2026-12-31T08:26:29.359Z",
+    "UCUyDOdBWhC1MCxEjC46d-zw": "2027-01-01T08:26:24.612Z",
+    "UC8xkoDqgLjJq_lfi2DBfAQA": "2027-01-01T08:26:20.235Z",
+    "UCMGOWVTVf-Ifmqo2o-xhlaw": "2027-01-01T08:26:20.836Z",
+    "UCy1GQUIGW4ukubK7drCIwDQ": "2027-01-01T08:26:21.443Z",
+    "UCKwfjt_7PU5N_2fTfHemXXg": "2027-01-01T08:26:22.043Z",
+    "UCFF55suuW0LjzXEnzDTNCnA": "2027-01-01T08:26:22.629Z",
+    "UC0a_pO439rhcyHBZq3AKdrw": "2027-01-01T08:26:23.276Z",
+    "UCAZElQulz8T_xbaNPIgd8sw": "2027-01-01T08:26:23.958Z",
     "UCkRbLkvUX5zuwnKOBwFHOjg": "2027-01-01T05:52:34.569Z",
     "UCaB1dzAwsxDp6vWqaH7ZNLg": "2027-01-01T05:52:35.615Z"
   },
@@ -25,6 +25,16 @@
       "publishedAt": "2027-01-01T03:30:38.000Z"
     },
     {
+      "id": "dE_nuVWdp1U",
+      "channelName": "Alex Hormozi",
+      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "favorite": false,
+      "title": "If sales drop, before changing your script or offer, read your team all the testimonials that",
+      "url": "https://www.youtube.com/shorts/dE_nuVWdp1U",
+      "thumbnailUrl": "https://i1.ytimg.com/vi/dE_nuVWdp1U/hqdefault.jpg",
+      "publishedAt": "2027-01-01T00:24:26.000Z"
+    },
+    {
       "id": "1S31OD0Qa4I",
       "channelName": "Mark Builds Brands",
       "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
@@ -35,6 +45,16 @@
       "publishedAt": "2026-12-31T23:45:20.000Z"
     },
     {
+      "id": "6xeOboOXO3Q",
+      "channelName": "David Perell",
+      "channelId": "UC0a_pO439rhcyHBZq3AKdrw",
+      "favorite": false,
+      "title": "What Would You Write If You Couldn't Fail? Alain De Botton",
+      "url": "https://www.youtube.com/shorts/6xeOboOXO3Q",
+      "thumbnailUrl": "https://i3.ytimg.com/vi/6xeOboOXO3Q/hqdefault.jpg",
+      "publishedAt": "2026-12-31T21:00:20.000Z"
+    },
+    {
       "id": "W42MyWHutXc",
       "channelName": "Mark Builds Brands",
       "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
@@ -43,6 +63,26 @@
       "url": "https://www.youtube.com/shorts/W42MyWHutXc",
       "thumbnailUrl": "https://i4.ytimg.com/vi/W42MyWHutXc/hqdefault.jpg",
       "publishedAt": "2026-12-31T21:00:20.000Z"
+    },
+    {
+      "id": "9NQzbWbs1J4",
+      "channelName": "Spencer Pawliw",
+      "channelId": "UCy1GQUIGW4ukubK7drCIwDQ",
+      "favorite": true,
+      "title": "Why this ad has ran for 8 years.",
+      "url": "https://www.youtube.com/shorts/9NQzbWbs1J4",
+      "thumbnailUrl": "https://i2.ytimg.com/vi/9NQzbWbs1J4/hqdefault.jpg",
+      "publishedAt": "2026-12-31T18:52:43.000Z"
+    },
+    {
+      "id": "Gqgnjs3nzFI",
+      "channelName": "Alex Hormozi",
+      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "favorite": false,
+      "title": "Hack To Convert More Leads",
+      "url": "https://www.youtube.com/shorts/Gqgnjs3nzFI",
+      "thumbnailUrl": "https://i4.ytimg.com/vi/Gqgnjs3nzFI/hqdefault.jpg",
+      "publishedAt": "2026-12-31T16:24:20.000Z"
     },
     {
       "id": "fhJvtZawRaE",
@@ -395,26 +435,6 @@
       "publishedAt": "2026-12-26T20:48:20.000Z"
     },
     {
-      "id": "jastp6BEDXI",
-      "channelName": "Alex Hormozi",
-      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "favorite": false,
-      "title": "\"My Business Is Seasonal...\"",
-      "url": "https://www.youtube.com/shorts/jastp6BEDXI",
-      "thumbnailUrl": "https://i3.ytimg.com/vi/jastp6BEDXI/hqdefault.jpg",
-      "publishedAt": "2026-12-26T16:24:35.000Z"
-    },
-    {
-      "id": "gTAHK9YBU2s",
-      "channelName": "Alex Hormozi",
-      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "favorite": false,
-      "title": "What We Pay Our Employees",
-      "url": "https://www.youtube.com/shorts/gTAHK9YBU2s",
-      "thumbnailUrl": "https://i4.ytimg.com/vi/gTAHK9YBU2s/hqdefault.jpg",
-      "publishedAt": "2026-12-26T08:24:30.000Z"
-    },
-    {
       "id": "swFW4qA336o",
       "channelName": "David Perell",
       "channelId": "UC0a_pO439rhcyHBZq3AKdrw",
@@ -695,16 +715,6 @@
       "publishedAt": "2026-12-12T19:49:33.000Z"
     },
     {
-      "id": "UDA2Tz-61bk",
-      "channelName": "David Perell",
-      "channelId": "UC0a_pO439rhcyHBZq3AKdrw",
-      "favorite": false,
-      "title": "Read 10 Pages A Week - Yiyun Li",
-      "url": "https://www.youtube.com/shorts/UDA2Tz-61bk",
-      "thumbnailUrl": "https://i2.ytimg.com/vi/UDA2Tz-61bk/hqdefault.jpg",
-      "publishedAt": "2026-12-12T01:14:30.000Z"
-    },
-    {
       "id": "jQmLNntnB3k",
       "channelName": "Dara Denney",
       "channelId": "UCFF55suuW0LjzXEnzDTNCnA",
@@ -973,16 +983,6 @@
       "url": "https://www.youtube.com/watch?v=ZYX-QG9-YTM",
       "thumbnailUrl": "https://i3.ytimg.com/vi/ZYX-QG9-YTM/hqdefault.jpg",
       "publishedAt": "2026-11-30T16:15:16.000Z"
-    },
-    {
-      "id": "xaiIiylirVw",
-      "channelName": "Spencer Pawliw",
-      "channelId": "UCy1GQUIGW4ukubK7drCIwDQ",
-      "favorite": true,
-      "title": "4 years of failure. Now they make $111k/day in ecom",
-      "url": "https://www.youtube.com/watch?v=xaiIiylirVw",
-      "thumbnailUrl": "https://i1.ytimg.com/vi/xaiIiylirVw/hqdefault.jpg",
-      "publishedAt": "2026-11-30T16:00:24.000Z"
     },
     {
       "id": "qr1u6EA7D5Q",
