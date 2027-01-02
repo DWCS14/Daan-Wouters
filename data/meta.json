@@ -1,24 +1,24 @@
 {
-  "lastRun": "2027-01-01T08:26:25.113Z",
+  "lastRun": "2027-01-02T05:38:52.942Z",
   "sources": {
     "trendtrack": {
       "status": "mock",
-      "lastSuccess": "2027-01-01T05:53:46.783Z",
+      "lastSuccess": "2027-01-02T05:38:52.744Z",
       "message": "Geen API-key: voorbeelddata"
     },
     "youtube": {
-      "status": "ok",
+      "status": "error",
       "lastSuccess": "2027-01-01T08:26:25.113Z",
-      "message": "10 kanalen, 150 video's"
+      "message": "Alle kanalen mislukt (HTTP 503); oude data blijft staan"
     },
     "news": {
       "status": "ok",
-      "lastSuccess": "2027-01-01T05:53:46.591Z",
+      "lastSuccess": "2027-01-02T05:38:52.540Z",
       "message": "4 feeds, 170 berichten"
     },
     "metaAdLibrary": {
       "status": "mock",
-      "lastSuccess": "2027-01-01T05:53:46.967Z",
+      "lastSuccess": "2027-01-02T05:38:52.942Z",
       "message": "Geen token: nog niet gekoppeld"
     }
   },
@@ -31,7 +31,7 @@
     "creditsRemaining": null,
     "dailyMaxAds": 200
   },
-  "lastScheduledDate": "2027-01-01",
+  "lastScheduledDate": "2027-01-02",
   "metaAdLibrary": {
     "mode": "mock",
     "date": "2026-12-12",
