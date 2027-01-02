@@ -1,5 +1,5 @@
 {
-  "lastRun": "2027-01-02T05:38:52.942Z",
+  "lastRun": "2027-01-02T08:14:37.536Z",
   "sources": {
     "trendtrack": {
       "status": "mock",
@@ -7,9 +7,9 @@
       "message": "Geen API-key: voorbeelddata"
     },
     "youtube": {
-      "status": "error",
-      "lastSuccess": "2027-01-01T08:26:25.113Z",
-      "message": "Alle kanalen mislukt (HTTP 503); oude data blijft staan"
+      "status": "ok",
+      "lastSuccess": "2027-01-02T08:14:37.536Z",
+      "message": "10 kanalen, 150 video's"
     },
     "news": {
       "status": "ok",

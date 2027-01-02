@@ -1,19 +1,99 @@
 {
-  "updatedAt": "2027-01-01T08:26:25.112Z",
+  "updatedAt": "2027-01-02T08:14:37.534Z",
   "mode": "live",
   "fetchedAt": {
-    "UCUyDOdBWhC1MCxEjC46d-zw": "2027-01-01T08:26:24.612Z",
-    "UC8xkoDqgLjJq_lfi2DBfAQA": "2027-01-01T08:26:20.235Z",
-    "UCMGOWVTVf-Ifmqo2o-xhlaw": "2027-01-01T08:26:20.836Z",
-    "UCy1GQUIGW4ukubK7drCIwDQ": "2027-01-01T08:26:21.443Z",
-    "UCKwfjt_7PU5N_2fTfHemXXg": "2027-01-01T08:26:22.043Z",
-    "UCFF55suuW0LjzXEnzDTNCnA": "2027-01-01T08:26:22.629Z",
-    "UC0a_pO439rhcyHBZq3AKdrw": "2027-01-01T08:26:23.276Z",
-    "UCAZElQulz8T_xbaNPIgd8sw": "2027-01-01T08:26:23.958Z",
-    "UCkRbLkvUX5zuwnKOBwFHOjg": "2027-01-01T05:52:34.569Z",
-    "UCaB1dzAwsxDp6vWqaH7ZNLg": "2027-01-01T05:52:35.615Z"
+    "UCUyDOdBWhC1MCxEjC46d-zw": "2027-01-02T08:14:36.498Z",
+    "UC8xkoDqgLjJq_lfi2DBfAQA": "2027-01-02T08:14:32.171Z",
+    "UCMGOWVTVf-Ifmqo2o-xhlaw": "2027-01-02T08:14:32.714Z",
+    "UCy1GQUIGW4ukubK7drCIwDQ": "2027-01-02T08:14:33.263Z",
+    "UCKwfjt_7PU5N_2fTfHemXXg": "2027-01-02T08:14:33.808Z",
+    "UCFF55suuW0LjzXEnzDTNCnA": "2027-01-02T08:14:34.344Z",
+    "UC0a_pO439rhcyHBZq3AKdrw": "2027-01-02T08:14:34.881Z",
+    "UCAZElQulz8T_xbaNPIgd8sw": "2027-01-02T08:14:35.432Z",
+    "UCkRbLkvUX5zuwnKOBwFHOjg": "2027-01-02T08:14:35.966Z",
+    "UCaB1dzAwsxDp6vWqaH7ZNLg": "2027-01-02T08:14:37.034Z"
   },
   "videos": [
+    {
+      "id": "RQ7BBuMjIyU",
+      "channelName": "Mark Builds Brands",
+      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
+      "favorite": false,
+      "title": "tons of clicks, zero sales check this setting",
+      "url": "https://www.youtube.com/shorts/RQ7BBuMjIyU",
+      "thumbnailUrl": "https://i3.ytimg.com/vi/RQ7BBuMjIyU/hqdefault.jpg",
+      "publishedAt": "2027-01-02T04:15:09.000Z"
+    },
+    {
+      "id": "kg1xIyuExp8",
+      "channelName": "Alex Hormozi",
+      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "favorite": false,
+      "title": "Most people underestimate the things they have to say no to when building.",
+      "url": "https://www.youtube.com/shorts/kg1xIyuExp8",
+      "thumbnailUrl": "https://i4.ytimg.com/vi/kg1xIyuExp8/hqdefault.jpg",
+      "publishedAt": "2027-01-02T00:24:27.000Z"
+    },
+    {
+      "id": "j_h6Hr9bNTs",
+      "channelName": "Mark Builds Brands",
+      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
+      "favorite": false,
+      "title": "how do i train my facebook pixel",
+      "url": "https://www.youtube.com/shorts/j_h6Hr9bNTs",
+      "thumbnailUrl": "https://i3.ytimg.com/vi/j_h6Hr9bNTs/hqdefault.jpg",
+      "publishedAt": "2027-01-02T00:15:30.000Z"
+    },
+    {
+      "id": "-ttyg_4-1S8",
+      "channelName": "Mark Builds Brands",
+      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
+      "favorite": false,
+      "title": "making 13k a month and too exhausted to enjoy it",
+      "url": "https://www.youtube.com/shorts/-ttyg_4-1S8",
+      "thumbnailUrl": "https://i2.ytimg.com/vi/-ttyg_4-1S8/hqdefault.jpg",
+      "publishedAt": "2027-01-01T21:30:23.000Z"
+    },
+    {
+      "id": "iFIg6_g4UHI",
+      "channelName": "Spencer Pawliw",
+      "channelId": "UCy1GQUIGW4ukubK7drCIwDQ",
+      "favorite": true,
+      "title": "How to upsell customers. #ecom",
+      "url": "https://www.youtube.com/shorts/iFIg6_g4UHI",
+      "thumbnailUrl": "https://i2.ytimg.com/vi/iFIg6_g4UHI/hqdefault.jpg",
+      "publishedAt": "2027-01-01T17:41:08.000Z"
+    },
+    {
+      "id": "UDC5_6kSUi0",
+      "channelName": "Alex Hormozi",
+      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "favorite": false,
+      "title": "We Beat Covid",
+      "url": "https://www.youtube.com/shorts/UDC5_6kSUi0",
+      "thumbnailUrl": "https://i2.ytimg.com/vi/UDC5_6kSUi0/hqdefault.jpg",
+      "publishedAt": "2027-01-01T16:24:25.000Z"
+    },
+    {
+      "id": "S53L_Onqscc",
+      "channelName": "Alex Hormozi",
+      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "favorite": false,
+      "title": "If You Want 2027 to Be the Best Year of Your Life, Watch This.",
+      "url": "https://www.youtube.com/watch?v=S53L_Onqscc",
+      "thumbnailUrl": "https://i4.ytimg.com/vi/S53L_Onqscc/hqdefault.jpg",
+      "publishedAt": "2027-01-01T14:19:04.000Z"
+    },
+    {
+      "id": "FQAMBZN40f0",
+      "channelName": "Alex Hormozi",
+      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "favorite": false,
+      "title": "Marketing Mistake To Avoid",
+      "url": "https://www.youtube.com/shorts/FQAMBZN40f0",
+      "thumbnailUrl": "https://i3.ytimg.com/vi/FQAMBZN40f0/hqdefault.jpg",
+      "publishedAt": "2027-01-01T08:24:28.000Z"
+    },
     {
       "id": "34kJOSFqSn4",
       "channelName": "Mark Builds Brands",
@@ -335,16 +415,6 @@
       "publishedAt": "2026-12-28T02:00:39.000Z"
     },
     {
-      "id": "GuYmIygAl0Q",
-      "channelName": "Alex Hormozi",
-      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "favorite": false,
-      "title": "You’ve got to be willing to give up the good for the great.",
-      "url": "https://www.youtube.com/shorts/GuYmIygAl0Q",
-      "thumbnailUrl": "https://i4.ytimg.com/vi/GuYmIygAl0Q/hqdefault.jpg",
-      "publishedAt": "2026-12-28T00:24:29.000Z"
-    },
-    {
       "id": "WphwWck-mWc",
       "channelName": "Mark Builds Brands",
       "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
@@ -363,66 +433,6 @@
       "url": "https://www.youtube.com/shorts/ZdeEWl25nf4",
       "thumbnailUrl": "https://i3.ytimg.com/vi/ZdeEWl25nf4/hqdefault.jpg",
       "publishedAt": "2026-12-27T22:30:25.000Z"
-    },
-    {
-      "id": "u1NNHlLCL9M",
-      "channelName": "Mark Builds Brands",
-      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
-      "favorite": false,
-      "title": "the best ad account you can have",
-      "url": "https://www.youtube.com/shorts/u1NNHlLCL9M",
-      "thumbnailUrl": "https://i2.ytimg.com/vi/u1NNHlLCL9M/hqdefault.jpg",
-      "publishedAt": "2026-12-27T21:15:07.000Z"
-    },
-    {
-      "id": "qX_6O8TbIBo",
-      "channelName": "Alex Hormozi",
-      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "favorite": false,
-      "title": "Volume x leverage = Output",
-      "url": "https://www.youtube.com/shorts/qX_6O8TbIBo",
-      "thumbnailUrl": "https://i2.ytimg.com/vi/qX_6O8TbIBo/hqdefault.jpg",
-      "publishedAt": "2026-12-27T16:24:24.000Z"
-    },
-    {
-      "id": "45uGOkpfAyQ",
-      "channelName": "Alex Hormozi",
-      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "favorite": false,
-      "title": "Access to attention is rarer to than access to capital.",
-      "url": "https://www.youtube.com/shorts/45uGOkpfAyQ",
-      "thumbnailUrl": "https://i1.ytimg.com/vi/45uGOkpfAyQ/hqdefault.jpg",
-      "publishedAt": "2026-12-27T08:24:26.000Z"
-    },
-    {
-      "id": "4N1EovCSK-s",
-      "channelName": "Mark Builds Brands",
-      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
-      "favorite": false,
-      "title": "why you shouldn't steal winning ads",
-      "url": "https://www.youtube.com/shorts/4N1EovCSK-s",
-      "thumbnailUrl": "https://i1.ytimg.com/vi/4N1EovCSK-s/hqdefault.jpg",
-      "publishedAt": "2026-12-27T00:45:29.000Z"
-    },
-    {
-      "id": "xnEDcUXJSoI",
-      "channelName": "Alex Hormozi",
-      "channelId": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "favorite": false,
-      "title": "The reason people don’t start businesses isn’t because they don’t know what to do, it’s because they",
-      "url": "https://www.youtube.com/shorts/xnEDcUXJSoI",
-      "thumbnailUrl": "https://i1.ytimg.com/vi/xnEDcUXJSoI/hqdefault.jpg",
-      "publishedAt": "2026-12-27T00:24:30.000Z"
-    },
-    {
-      "id": "BXBzJCXOJ08",
-      "channelName": "Mark Builds Brands",
-      "channelId": "UCkRbLkvUX5zuwnKOBwFHOjg",
-      "favorite": false,
-      "title": "why your tiktok shop winners flop on facebook",
-      "url": "https://www.youtube.com/shorts/BXBzJCXOJ08",
-      "thumbnailUrl": "https://i3.ytimg.com/vi/BXBzJCXOJ08/hqdefault.jpg",
-      "publishedAt": "2026-12-26T23:00:14.000Z"
     },
     {
       "id": "Wgk__FmJW-4",
@@ -943,16 +953,6 @@
       "url": "https://www.youtube.com/watch?v=kVyVjnUsS7g",
       "thumbnailUrl": "https://i4.ytimg.com/vi/kVyVjnUsS7g/hqdefault.jpg",
       "publishedAt": "2026-12-03T13:00:26.000Z"
-    },
-    {
-      "id": "qIPW6LW8NDc",
-      "channelName": "Spencer Pawliw",
-      "channelId": "UCy1GQUIGW4ukubK7drCIwDQ",
-      "favorite": true,
-      "title": "The only 2 hires you need. #ecom #businessowner",
-      "url": "https://www.youtube.com/shorts/qIPW6LW8NDc",
-      "thumbnailUrl": "https://i2.ytimg.com/vi/qIPW6LW8NDc/hqdefault.jpg",
-      "publishedAt": "2026-12-02T17:03:18.000Z"
     },
     {
       "id": "Dfx58JR4WFI",
